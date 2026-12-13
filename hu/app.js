@@ -115,7 +115,7 @@ const app = $('#app');
 function speedHTML() { return `<div class="speed" title="Playback speed">${[[1, '1×'], [0.5, '½'], [0.25, '¼']].map(([v, l]) => `<button data-speed="${v}" class="${S.speed == v ? 'on' : ''}">${l}</button>`).join('')}</div>`; }
 function navHTML() { return `<nav class="nav"><div>${[['home', '🏠', 'Learn'], ['say', '🗣️', 'Say it'], ['ear', '👂', 'Ear'], ['look', '🔎', 'Look up']].map(([t, i, l]) => `<button data-tab="${t}" class="${tab === t ? 'on' : ''}"><span>${i}</span>${l}</button>`).join('')}</div></nav>`; }
 function shell(title, body, opts = {}) {
-  app.innerHTML = `<div class="top">${opts.back ? '<button class="back" data-act="back" aria-label="Back">‹</button>' : ''}<h1>${title}</h1>${speedHTML()}</div><main>${body}</main>${opts.foot || navHTML()}`;
+  app.innerHTML = `<div class="top">${opts.back ? '<button class="back" data-act="back" aria-label="Back">‹</button>' : ''}<h1>${title}</h1>${opts.back ? '' : '<a class="lang" href="../">🇵🇱 Polski</a>'}${speedHTML()}</div><main>${body}</main>${opts.foot || navHTML()}`;
   if (!opts.keep) window.scrollTo(0, 0);
   document.querySelectorAll('.tw').forEach(t => { if (t.scrollWidth > t.clientWidth + 4) t.insertAdjacentHTML('beforebegin', '<div class="legend" style="text-align:right">swipe table →</div>'); });
 }

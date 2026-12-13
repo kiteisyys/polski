@@ -1,4 +1,4 @@
-const V='polski-0cdc2d672b',AUD='polski-audio',SHELL=["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "audio/index.json"],SKIP="/hu/";
+const V='polski-7557cc41a1',AUD='polski-audio',SHELL=["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "audio/index.json"],SKIP="/hu/";
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('polski-')&&k!==V&&k!==AUD).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 const hit=async r=>{for(const n of [V,AUD]){const m=await (await caches.open(n)).match(r,{ignoreSearch:true});if(m)return m;}};

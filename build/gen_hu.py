@@ -20,6 +20,7 @@ LEG="CAPITALS = stressed syllable (always the first) · aw = short rounded a · 
 s=re.sub(r'CAPITALS = stressed syllable · sh.*?</div>', lambda m: LEG+'</div>', s, count=1)
 s=s.replace("sh' ch' zh' j' = soft, smiling · ⁿ = nasal · kh = rough h ·","aw = dark short a · ö ü = rounded lips · ː = long · dy ty ny = soft ·")
 rep("Cześć, Krystal! 👋","Szia, Krystal! 👋"); rep("Your Polish crash course for the flight","Your Hungarian crash course for the flight")
+rep('''<a class="lang" href="hu/">🇭🇺 Magyar</a>''','''<a class="lang" href="../">🇵🇱 Polski</a>''')
 rep("shell('Polski', h);","shell('Magyar', h);"); rep("Search English or Polish…","Search English or Hungarian…")
 rep("['Świetnie!', 'Dobrze!', 'Brawo!', 'Super!']","['Nagyszerű!', 'Jó!', 'Bravó!', 'Szuper!']"); rep("'Brawo!' : 'Dobra robota!'","'Bravó!' : 'Szép munka!'")
 rep('''href="hu/">🇭🇺 Switch to the Hungarian course</a>''','''href="../">🇵🇱 Switch to the Polish course</a>''')

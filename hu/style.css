@@ -102,3 +102,5 @@ input.search{width:100%;padding:13px 14px;border-radius:14px;border:2px solid va
 .done-emoji{font-size:72px;margin:20px 0 0}
 
 td .chip{padding:5px 8px;margin:2px 1px}
+
+.lang{flex:none;text-decoration:none;font-weight:800;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px;white-space:nowrap}
