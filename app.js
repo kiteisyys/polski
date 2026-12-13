@@ -5,6 +5,7 @@ const norm = s => s.trim().replace(/[.!]+$/, '').toLowerCase();
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
 const WORD = /[a-zA-ZąćęłńóśźżĄĆĘŁŃÓŚŹŻ]+/g;
 
+const LANGS = [['🇵🇱', 'Polski', 'Polish', './'], ['🇭🇺', 'Magyar', 'Hungarian', 'hu/']], CUR = 0;
 /* ---------- state ---------- */
 const S = Object.assign({ done: {}, xp: 0, missed: {}, speed: 1, card: {}, gym: { ok: 0, again: 0 }, ear: { ok: 0, n: 0 }, seenIntro: false }, JSON.parse(localStorage.getItem('polski') || '{}'));
 const save = () => { try { localStorage.setItem('polski', JSON.stringify(S)); } catch (e) { } };
@@ -115,7 +116,7 @@ const app = $('#app');
 function speedHTML() { return `<div class="speed" title="Playback speed">${[[1, '1×'], [0.5, '½'], [0.25, '¼']].map(([v, l]) => `<button data-speed="${v}" class="${S.speed == v ? 'on' : ''}">${l}</button>`).join('')}</div>`; }
 function navHTML() { return `<nav class="nav"><div>${[['home', '🏠', 'Learn'], ['say', '🗣️', 'Say it'], ['ear', '👂', 'Ear'], ['look', '🔎', 'Look up']].map(([t, i, l]) => `<button data-tab="${t}" class="${tab === t ? 'on' : ''}"><span>${i}</span>${l}</button>`).join('')}</div></nav>`; }
 function shell(title, body, opts = {}) {
-  app.innerHTML = `<div class="top">${opts.back ? '<button class="back" data-act="back" aria-label="Back">‹</button>' : ''}<h1>${title}</h1>${opts.back ? '' : '<a class="lang" href="hu/">🇭🇺 Magyar</a>'}${speedHTML()}</div><main>${body}</main>${opts.foot || navHTML()}`;
+  app.innerHTML = `<div class="top">${opts.back ? '<button class="back" data-act="back" aria-label="Back">‹</button>' : ''}${opts.back ? `<h1>${title}</h1>` : `<button class="lang" data-act="langmenu">${LANGS[CUR][0]} ${LANGS[CUR][1]} ▾</button><h1></h1>`}${speedHTML()}</div><main>${body}</main>${opts.foot || navHTML()}`;
   if (!opts.keep) window.scrollTo(0, 0);
   document.querySelectorAll('.tw').forEach(t => { if (t.scrollWidth > t.clientWidth + 4) t.insertAdjacentHTML('beforebegin', '<div class="legend" style="text-align:right">swipe table →</div>'); });
 }
@@ -313,6 +314,7 @@ document.addEventListener('click', e => {
   if ((b = t.closest('[data-chart]'))) { const c = CHART[+b.dataset.chart]; openSheet(c[1], '', `<b>${c[0]}</b> sounds like <b>${esc(c[2])}</b>. Example word below.`); play(c[1], 0.5); return; }
   if ((b = t.closest('[data-act]'))) {
     const a = b.dataset.act;
+    if (a === 'langmenu') { closeSheet(); document.body.insertAdjacentHTML('beforeend', `<div class="sheetbg" data-act="closesheet"><div class="sheet"><button class="x" data-act="closesheet">✕</button><div class="lbl">Choose a course</div>${LANGS.map((l, i) => `<a class="btn ${i === CUR ? '' : 'ghost'}" style="text-decoration:none" href="${l[3]}">${l[0]} ${l[1]} · ${l[2]}${i === CUR ? ' ✓' : ''}</a>`).join('')}</div></div>`); return; }
     if (a === 'closesheet') { if (t === b || t.closest('.x')) closeSheet(); }
     else if (a === 'back') { if (view.name === 'quiz' && sess && sess.total && !confirm('Leave this practice?')) return; history.back(); }
     else if (a === 'next') { view.i = (view.i || 0) + 1; history.replaceState(view, ''); render(); }
