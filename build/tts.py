@@ -2,12 +2,14 @@ import json, sys, os, wave, io, subprocess, re, hashlib
 import numpy as np
 from piper import PiperVoice, SynthesisConfig
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-part,nparts=int(sys.argv[1]),int(sys.argv[2])
-L=json.load(open(ROOT+'/build/audio_list.json'))
-voice=PiperVoice.load('/home/claude/dl/gosia/vits-piper-pl_PL-gosia-medium/pl_PL-gosia-medium.onnx')
-out='/home/claude/audio'; os.makedirs(out+'/n',exist_ok=True); os.makedirs(out+'/s',exist_ok=True)
-SAY={'menu':'meni','wifi':'łifi'}
+part,nparts=int(sys.argv[1]),int(sys.argv[2]); LANG=sys.argv[3] if len(sys.argv)>3 else 'pl'
+HU=LANG=='hu'
+L=json.load(open(ROOT+('/hu' if HU else '')+'/audio_list.json'))
+voice=PiperVoice.load('/home/claude/dl/anna/vits-piper-hu_HU-anna-medium/hu_HU-anna-medium.onnx' if HU else '/home/claude/dl/gosia/vits-piper-pl_PL-gosia-medium/pl_PL-gosia-medium.onnx')
+out='/home/claude/audio_hu' if HU else '/home/claude/audio'; os.makedirs(out+'/n',exist_ok=True); os.makedirs(out+'/s',exist_ok=True)
+SAY={'széchenyi':'Szécsényi','unicum':'Unikum','wifi':'vifi','krystal':'Krisztál','krystalnak':'Krisztálnak'} if HU else {'menu':'meni','wifi':'łifi'}
 EXTRA={'s':2,'ʃ':2,'ɕ':2,'f':2,'x':2,'z':1,'ʒ':1,'ʑ':1,'v':1}
+if HU: EXTRA={'f':1}
 def synth(t,**kw):
     """Piper clips utterance-initial fricatives to ~20-40 ms. Repeating the first phoneme restores a natural onset."""
     out=[]
@@ -21,6 +23,7 @@ def synth(t,**kw):
     with wave.open(buf,'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050); w.writeframes(a.tobytes())
     return buf.getvalue()
 def soft_only(k):
+    if HU: return False
     if len(k.split())>2 or not re.search('ś|ć|ź|si|ci|zi',k): return False
     r=re.sub('dzi|dź|si|ci|zi|ś|ć|ź','',k)
     return not re.search('[szcż]',r)
@@ -39,7 +42,7 @@ def score(wav):
 for i,(k,t) in enumerate(zip(L['keys'],L['text'])):
     if i%nparts!=part: continue
     h=hashlib.md5(k.encode()).hexdigest()[:12]
-    t=re.sub(r'\b(menu|wifi)\b',lambda m:SAY[m.group(1).lower()],t,flags=re.I)
+    t=re.sub(r'\b('+'|'.join(SAY)+r')\b',lambda m:SAY[m.group(1).lower()],t,flags=re.I)
     if t[-1] not in '.!?': t=t+'.'
     for d,ls in (('n',1.1),('s',2.0)):
         f=f'{out}/{d}/{h}.ogg'

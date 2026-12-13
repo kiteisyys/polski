@@ -136,7 +136,7 @@ function vHome() {
     if (u.sec !== sec) { sec = u.sec; h += `<h3 class="sec">${sec}</h3>`; }
     h += `<button class="unit ${S.done[u.id] ? 'done' : ''}" data-unit="${u.id}"><span class="ic">${u.icon}</span><span><b>${esc(u.title)}</b><small>${u.min} min${S.done[u.id] ? ' · best ' + S.done[u.id] + '%' : ''}</small></span><span class="st">${S.done[u.id] ? '✅' : '›'}</span></button>`;
   }
-  h += `<p class="legend center" style="margin-top:20px">Progress is saved on this phone. <button class="pill" data-act="reset">Reset progress</button></p>`;
+  h += `<p class="legend center" style="margin-top:20px">Progress is saved on this phone. <button class="pill" data-act="reset">Reset progress</button></p><p class="center"><a class="pill" style="text-decoration:none;display:inline-block" href="hu/">🇭🇺 Switch to the Hungarian course</a></p>`;
   shell('Polski', h);
 }
 

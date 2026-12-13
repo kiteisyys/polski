@@ -1,0 +1,756 @@
+## g1 | Grammar | How Hungarian works: the big picture | 🗺️ | 15
+# What is different from English
+Hungarian is not related to Polish, German or English. It is a cousin of Finnish. That makes it different, but also very regular.
+**It glues.** Instead of separate little words like "in", "my", "with", Hungarian adds endings to the word. {ház} is house, {házam} is my house, {házamban} is in my house.
+**Vowel harmony.** Most endings come in two or three versions, and the word picks the one that matches its own vowels. {házban} but {kertben}.
+**No gender.** There is no he or she. {ő} is both. Nouns have no gender and adjectives do not change for it.
+**Pronouns are optional.** The verb ending says who. {Értem} means "I understand".
+**Two verb conjugations.** One for "a thing" or no object, one for "the thing". {Kérek egy kávét} but {Kérem a kávét}.
+**No verb "to have".** You say "to me there is": {Van időm}.
+**Word order follows focus.** The most important new information goes right before the verb.
+# Your plan
+Do the Sounds section first. Then alternate one Survival unit and one Grammar unit, with the Say It game in between.
+You do not need to memorize the tables. Read them, tap the examples, do the quiz, and move on. If you are also doing the Polish course, notice the big trap: Hungarian **s** is "sh" and **sz** is "s", the reverse of Polish.
+? What does Hungarian use instead of words like "in" and "with"? :: endings glued to the noun | separate words before the noun | word order only ;; Hungarian is agglutinative: házban = in the house.
+? How many grammatical genders does Hungarian have? :: none | two | three ;; No gender at all. ő means he and she.
+? Which language family is Hungarian in? :: Uralic, with Finnish | Slavic, with Polish | Germanic, with German ;; Hungarian is Uralic.
+
+## g2 | Grammar | I, you, and the verb to be | 🧍 | 20
+# Pronouns
+| Hungarian | English | Listen |
+| én | I | {én} |
+| te | you (one person, informal) | {te} |
+| ő | he, she | {ő} |
+| mi | we | {mi} |
+| ti | you (several, informal) | {ti} |
+| ők | they | {ők} |
+| ön | you (formal, one person) | {ön} |
+| önök | you (formal, several) | {önök} |
+# lenni: to be
+| Person | Form | Listen |
+| én | vagyok | {vagyok} |
+| te | vagy | {vagy} |
+| ő, ön | van | {van} |
+| mi | vagyunk | {vagyunk} |
+| ti | vagytok | {vagytok} |
+| ők, önök | vannak | {vannak} |
+- Krystal vagyok. = I am Krystal.
+- Amerikai vagyok. = I am American.
+- Fáradt vagy? = Are you tired?
+- Itt vagyunk. = We are here.
+- Hol vagytok? = Where are you (all)?
+- Budapesten vagyok. = I am in Budapest.
+# The disappearing "is"
+In the third person, {van} and {vannak} are **dropped** when you say what or what kind someone or something is.
+- Ő tanár. = He (or she) is a teacher. ; no "van"
+- A kávé finom. = The coffee is delicious. ; no "van"
+- Ez drága. = This is expensive.
+- Ők amerikaiak. = They are American.
+But you **keep** {van} for where, how, when, and "there is".
+- A szálloda ott van. = The hotel is there.
+- Hol van a mosdó? = Where is the restroom?
+- Jól van. = He is well.
+- Van wifi. = There is wifi.
+The opposite of {van} is {nincs}. The opposite of {vannak} is {nincsenek}.
+- Nincs wifi. = There is no wifi.
+- Nincs itt. = He is not here.
+# Formal you
+With strangers use {ön} with the **he/she form** of the verb. Usually you drop the pronoun and just use the verb form.
+- Ön amerikai? = Are you American? ; formal
+- Hogy van? = How are you? ; formal
+- Honnan jött? = Where are you from? ; formal
+? Én amerikai ___. // I am American. :: vagyok | vagy | van ;; én → vagyok
+? Te fáradt ___? // Are you tired? :: vagy | vagyok | vagyunk ;; te → vagy
+? Mi itt ___. // We are here. :: vagyunk | vagytok | vannak ;; mi → vagyunk
+? "The coffee is good." :: A kávé jó. | A kávé jó van. | A kávé van jó. ;; "is" is dropped when describing in the third person.
+? Hol ___ a mosdó? // Where is the restroom? :: van | vagy | — ;; For location you keep van.
+? "There is no wifi." :: Nincs wifi. | Nem van wifi. | Nem wifi. ;; The negative of van is nincs.
+? Formal: Hogy ___? // How are you? :: van | vagy | vagyok ;; Formal you uses the he/she form.
+
+## g3 | Grammar | Vowel harmony | 🎼 | 20
+# Back words and front words
+Vowels come in two teams.
+**Back vowels**: a, á, o, ó, u, ú. Made at the back of the mouth.
+**Front vowels**: e, é, i, í, ö, ő, ü, ű. Made at the front.
+A word with back vowels takes back endings. A word with only front vowels takes front endings.
+| Ending means | Back version | Front version | Examples |
+| in | -ban | -ben | {házban} {kertben} |
+| on | -on | -en, -ön | {asztalon} {széken} {földön} |
+| to (a person or thing) | -nak | -nek | {Annának} {Péternek} |
+| with | -val | -vel | {vonattal} {busszal} {kézzel} |
+| from inside | -ból | -ből | {Amerikából} {Bécsből} |
+| into | -ba | -be | {boltba} {étterembe} |
+| plural | -ok, -ak | -ek, -ök | {házak} {asztalok} {kertek} {sörök} |
+# Mixed words
+If a word mixes back vowels with **i, í or é**, the back vowel wins: {taxi} → {taxival}, {kávé} → {kávéval}, {papír} → {papírban}. If the last vowel is **e**, the ending is usually front: {Budapesten}, {Parlamenthez}.
+Words with only i or í are usually front: {víz} → {vízben}. A handful are back for historical reasons: {híd} (bridge) → {hídon}.
+# The third option: ö
+Some endings have a special version for words whose last vowel is ö, ő, ü or ű: {sör} → {sörök}, {föld} → {földön}, {ül} → {ülök}.
+# Practice
+- a házban = in the house
+- a kertben = in the garden
+- a szállodában = in the hotel
+- az étteremben = in the restaurant
+- Budapesten = in Budapest
+- Bécsben = in Vienna
+- az asztalon = on the table
+- a széken = on the chair
+- vonattal = by train
+- busszal = by bus
+- taxival = by taxi
+- Amerikából = from America
+- Lengyelországból = from Poland
+? ház + in :: házban | házben | házbön ;; ház has a back vowel → -ban
+? kert + in :: kertben | kertban | kertbon ;; kert has a front vowel → -ben
+? étterem + in :: étteremben | étteremban | étterembe ;; all front vowels → -ben
+? szálloda + in :: szállodában | szállodáben | szállodaben ;; back vowels → -ban, and final a lengthens to á
+? taxi + with :: taxival | taxivel | taxiban ;; mixed word, back vowel a wins → -val
+? Amerika + from :: Amerikából | Amerikaből | Amerikábel ;; back vowels → -ból
+? sör + plural :: sörök | sörok | sörek ;; ö words take -ök
+? Which is a front vowel? :: ü | u | o ;; Front: e é i í ö ő ü ű
+
+## g4 | Grammar | Present tense | 🏃 | 30
+# One present tense
+{Tanulok} means "I learn", "I am learning" and "I do learn". Endings follow vowel harmony.
+| Person | tanul (learn), back | beszél (speak), front | ül (sit), ö-type |
+| én | {tanulok} | {beszélek} | {ülök} |
+| te | {tanulsz} | {beszélsz} | {ülsz} |
+| ő, ön | {tanul} | {beszél} | {ül} |
+| mi | {tanulunk} | {beszélünk} | {ülünk} |
+| ti | {tanultok} | {beszéltek} | {ültök} |
+| ők | {tanulnak} | {beszélnek} | {ülnek} |
+The dictionary form is the **he/she form**, which has no ending at all. That is your starting brick.
+# Verbs ending in s, sz, z
+After s, sz or z the "you" ending is **-ol, -el, -öl** instead of -sz, because "sz" after "sz" is hard to say.
+| Person | olvas (read) | néz (look) | főz (cook) |
+| én | {olvasok} | {nézek} | {főzök} |
+| te | {olvasol} | {nézel} | {főzöl} |
+| ő | {olvas} | {néz} | {főz} |
+# The -ik verbs
+Many common verbs end in **-ik** in the he/she form. In the I-form they usually take **-m**.
+| Person | eszik (eat) | iszik (drink) | lakik (live) | dolgozik (work) |
+| én | {eszem} | {iszom} | {lakom} | {dolgozom} |
+| te | {eszel} | {iszol} | {laksz} | {dolgozol} |
+| ő | {eszik} | {iszik} | {lakik} | {dolgozik} |
+# Three irregular essentials
+| Person | megy (go) | jön (come) | van (be) |
+| én | {megyek} | {jövök} | {vagyok} |
+| te | {mész} | {jössz} | {vagy} |
+| ő | {megy} | {jön} | {van} |
+| mi | {megyünk} | {jövünk} | {vagyunk} |
+| ti | {mentek} | {jöttök} | {vagytok} |
+| ők | {mennek} | {jönnek} | {vannak} |
+# Sentences
+- Magyarul tanulok. = I'm learning Hungarian.
+- Beszélsz angolul? = Do you speak English?
+- Nem beszélek magyarul. = I don't speak Hungarian.
+- Budapesten lakom. = I live in Budapest.
+- Amerikában dolgozom. = I work in America.
+- Hol laksz? = Where do you live?
+- Mit csinálsz? = What are you doing?
+- Kávét iszom. = I'm drinking coffee.
+- Nem eszem húst. = I don't eat meat.
+- A szállodába megyek. = I'm going to the hotel.
+- Jössz? = Are you coming?
+- Jövök! = I'm coming!
+- Megyünk? = Shall we go?
+- Várok. = I'm waiting.
+- Keresek egy boltot. = I'm looking for a shop.
+- Kártyával fizetek. = I'm paying by card.
+- Sokat utazom. = I travel a lot.
+- Itt ülök. = I'm sitting here.
+? Én magyarul ___. (tanul) :: tanulok | tanulek | tanulsz ;; back vowel + I → -ok
+? Én angolul ___. (beszél) :: beszélek | beszélok | beszélsz ;; front vowel + I → -ek
+? Te angolul ___? (beszél) :: beszélsz | beszélek | beszél ;; te → -sz
+? Mi magyarul ___. (tanul) :: tanulunk | tanulünk | tanultok ;; mi → -unk
+? Te mit ___? (olvas) :: olvasol | olvassz | olvasok ;; after s → -ol
+? Én Budapesten ___. (lakik) :: lakom | lakok | lakik ;; -ik verbs → -m
+? Én kávét ___. (iszik) :: iszom | iszok | iszik ;; -ik verbs → -m
+? Én a szállodába ___. (megy) :: megyek | megyok | mész ;; megy → megyek
+? Te ___? (jön) :: jössz | jönsz | jövök ;; irregular: jössz
+? Ők angolul ___. (beszél) :: beszélnek | beszélnak | beszélünk ;; front → -nek
+
+## g5 | Grammar | A thing or the thing: two conjugations | 🎯 | 30
+# Articles
+| Hungarian | English | Listen |
+| a | the, before a consonant | {a kávé} |
+| az | the, before a vowel | {az alma} |
+| egy | a, an (also "one") | {egy kávé} |
+# The idea
+Every Hungarian verb has two sets of endings.
+**Indefinite**: no object, or an object that is "a / some" thing. {Kérek egy kávét.} I'd like a coffee.
+**Definite**: the object is a specific thing: "the", "this", "that", a name, "it". {Kérem a számlát.} I'd like the bill.
+| Person | Indefinite, back | Definite, back | Indefinite, front | Definite, front |
+| én | {várok} | {várom} | {kérek} | {kérem} |
+| te | {vársz} | {várod} | {kérsz} | {kéred} |
+| ő | {vár} | {várja} | {kér} | {kéri} |
+| mi | {várunk} | {várjuk} | {kérünk} | {kérjük} |
+| ti | {vártok} | {várjátok} | {kértek} | {kéritek} |
+| ők | {várnak} | {várják} | {kérnek} | {kérik} |
+For a first trip, learn the **I** forms: -ok/-ek/-ök for "a thing", -om/-em/-öm for "the thing".
+# Side by side
+- Kérek egy kávét. = I'd like a coffee. ; indefinite
+- Kérem a számlát. = I'd like the bill. ; definite
+- Látok egy házat. = I see a house.
+- Látom a házat. = I see the house.
+- Keresek egy szállodát. = I'm looking for a hotel.
+- Keresem a szállodát. = I'm looking for the hotel.
+- Szeretek utazni. = I like to travel. ; no object noun
+- Szeretem Budapestet. = I love Budapest. ; a name is definite
+- Tudok úszni. = I can swim.
+- Tudom. = I know (it).
+- Nem tudom. = I don't know (it).
+- Értek magyarul. = I understand Hungarian. ; in general
+- Értem. = I understand (it).
+- Nem értem. = I don't understand (it).
+- Ezt kérem. = I'd like this one. ; "this" is definite
+- Várok egy taxit. = I'm waiting for a taxi.
+- Várom a vonatot. = I'm waiting for the train.
+# The special -lak
+When "I" act on "you", there is one special ending: **-lak / -lek**.
+- Szeretlek. = I love you.
+- Látlak. = I see you.
+- Értelek. = I understand you.
+- Várlak. = I'm waiting for you.
+- Kérlek. = Please. ; literally "I ask you"
+? ___ egy kávét. // I'd like a coffee. :: Kérek | Kérem | Kéri ;; "a coffee" is indefinite → kérek
+? ___ a számlát. // I'd like the bill. :: Kérem | Kérek | Kérsz ;; "the bill" is definite → kérem
+? ___ egy szállodát. // I'm looking for a hotel. :: Keresek | Keresem | Keresi ;; indefinite
+? ___ a pályaudvart. // I'm looking for the station. :: Keresem | Keresek | Keresel ;; definite
+? Nem ___. // I don't know (it). :: tudom | tudok | tud ;; "it" is definite
+? ___ úszni. // I can swim. :: Tudok | Tudom | Tudja ;; an infinitive is not a definite object
+? ___ Budapestet. // I love Budapest. :: Szeretem | Szeretek | Szeretlek ;; a name is definite
+? "I love you." :: Szeretlek. | Szeretem. | Szeretek. ;; I → you takes -lak/-lek
+? ___ alma // the apple :: az | a | egy ;; az before a vowel
+? ___ kávé // the coffee :: a | az | egy ;; a before a consonant
+
+## g6 | Grammar | Questions and saying no | ❓ | 20
+# Yes or no questions
+There is no question word like Polish "czy". You only change the melody: the voice rises on the second-to-last syllable and drops on the last.
+- Ez kávé? = Is this coffee?
+- Beszél angolul? = Do you speak English?
+- Van wifi? = Is there wifi?
+- Messze van? = Is it far?
+- Szabad? = May I? / Is it free?
+# Question words
+| Hungarian | English | Listen |
+| mi | what | {mi} |
+| ki | who | {ki} |
+| hol | where | {hol} |
+| hova | where to | {hova} |
+| honnan | where from | {honnan} |
+| mikor | when | {mikor} |
+| hogy, hogyan | how | {hogy} |
+| miért | why | {miért} |
+| mennyi | how much | {mennyi} |
+| hány | how many | {hány} |
+| melyik | which | {melyik} |
+| milyen | what kind of | {milyen} |
+- Mi ez? = What is this?
+- Ki ez? = Who is this?
+- Hol vagy? = Where are you?
+- Hova mész? = Where are you going?
+- Honnan jöttél? = Where are you from?
+- Mikor indul a vonat? = When does the train leave?
+- Hogy vagy? = How are you?
+- Miért nem? = Why not?
+- Mennyibe kerül? = How much does it cost?
+- Hány óra van? = What time is it?
+- Milyen az idő? = What is the weather like?
+- Mit csinálsz holnap? = What are you doing tomorrow?
+The question word sits right before the verb.
+# Negation
+Put {nem} right before the verb (or before the word you are denying).
+- Nem tudom. = I don't know.
+- Nem értem. = I don't understand.
+- Nem beszélek magyarul. = I don't speak Hungarian.
+- Nem kérek. = No, thank you. ; literally "I don't ask for any"
+- Ez nem az enyém. = This is not mine.
+- Nem baj. = It doesn't matter.
+Hungarian uses double negatives. They are required.
+- Nem tudok semmit. = I don't know anything.
+- Senki sem beszél. = Nobody is speaking.
+- Soha nem iszom kávét. = I never drink coffee.
+{Nincs} means "there is no" or "is not (here)". It replaces "nem van".
+- Van kávé. = There is coffee.
+- Nincs kávé. = There is no coffee.
+- Van időm. = I have time.
+- Nincs időm. = I don't have time.
+{Sem} means "neither, not either": {Én sem.} Me neither.
+? ___ jöttél? // Where are you from? :: Honnan | Hova | Mikor ;; honnan = where from
+? ___ kerül? // How much does it cost? :: Mennyibe | Ki | Hol ;; mennyibe kerül = how much does it cost
+? ___ ez? // Who is this? :: Ki | Mi | Hol ;; ki = who
+? ___ indul a vonat? // When does the train leave? :: Mikor | Miért | Hány ;; mikor = when
+? ___ értem. // I don't understand. :: Nem | Nincs | Sem ;; nem goes before the verb
+? ___ kávé. // There is no coffee. :: Nincs | Nem | Sem ;; nincs = there is no
+? Nem tudok ___. // I don't know anything. :: semmit | valamit | mindent ;; double negative is required
+? ___ mész? // Where are you going? :: Hova | Hol | Honnan ;; hova = where to
+
+## g7 | Grammar | The object ending -t | 🎯 | 20
+# Mark the thing you act on
+The direct object always gets **-t**. This is the accusative, the same job as Polish -ę in "kawę".
+| How the word ends | Ending | Examples |
+| vowel | -t | {kávé} → {kávét}, {tea} → {teát}, {alma} → {almát} |
+| most consonants, back | -ot | {vonat} → {vonatot}, {ablak} → {ablakot}, {bolt} → {boltot} |
+| most consonants, front | -et | {jegy} → {jegyet}, {szék} → {széket}, {kert} → {kertet} |
+| ö-type | -öt | {gyümölcs} → {gyümölcsöt}, {főnök} → {főnököt} |
+| some back words | -at | {ház} → {házat}, {toll} → {tollat}, {ágy} → {ágyat} |
+Final **a** and **e** lengthen before any ending: {alma} → {almát}, {teve} → {tevét}.
+After l, r, n, ny, s, sz, z, the -t often attaches directly with no link vowel: {bor} → {bort}, {sör} → {sört}, {pénz} → {pénzt}, {lángos} → {lángost}.
+A few common words shorten: {víz} → {vizet}, {kenyér} → {kenyeret}, {pohár} → {poharat}.
+# Sentences
+- Kérek egy kávét. = I'd like a coffee.
+- Kérek egy teát. = I'd like a tea.
+- Kérek egy sört. = I'd like a beer.
+- Kérek egy pohár bort. = I'd like a glass of wine.
+- Vizet kérek. = Water, please.
+- Kenyeret kérek. = Bread, please.
+- Két jegyet kérek. = Two tickets, please.
+- A számlát kérem. = The bill, please.
+- Szeretem a csokoládét. = I like chocolate.
+- Látom a Dunát. = I see the Danube.
+- Keresem a kulcsot. = I'm looking for the key.
+- Mit kérsz? = What would you like?
+- Ezt kérem. = This one, please.
+- Azt kérem. = That one, please.
+- Köszönöm a segítséget. = Thank you for the help.
+Notice {mit} (what, as object), {ezt} (this, as object), {azt} (that, as object).
+? Kérek egy ___. (kávé) :: kávét | kávé | kávéot ;; after a vowel just -t
+? Kérek egy ___. (tea) :: teát | teat | teaet ;; final a lengthens to á
+? Kérek egy ___. (sör) :: sört | söröt | söret ;; after r, -t attaches directly
+? Két ___ kérek. (jegy) :: jegyet | jegyot | jegyt ;; front vowel → -et
+? A ___ kérem. (számla) :: számlát | számlat | számlaot ;; a → á + t
+? ___ kérek. (víz) :: Vizet | Vízt | Vízot ;; víz shortens: vizet
+? Látom a ___. (ház) :: házat | házot | házt ;; ház takes -at
+? ___ kérsz? // What would you like? :: Mit | Mi | Ki ;; object form of mi is mit
+
+## g8 | Grammar | Where: in, on, at, to, from | 📍 | 30
+# Nine endings in a grid
+Hungarian splits place into three kinds (inside, surface, nearby) and three directions (to, at, from). That gives nine endings, and they are perfectly regular.
+| | To (where to?) | At (where?) | From (where from?) |
+| Inside | -ba, -be | -ban, -ben | -ból, -ből |
+| Surface | -ra, -re | -on, -en, -ön | -ról, -ről |
+| Nearby | -hoz, -hez, -höz | -nál, -nél | -tól, -től |
+| Inside | {a házba} | {a házban} | {a házból} |
+| Surface | {az asztalra} | {az asztalon} | {az asztalról} |
+| Nearby | {a házhoz} | {a háznál} | {a háztól} |
+# Which kind for which place
+**Inside** for buildings, rooms and most foreign countries and cities: {a szállodában}, {az étteremben}, {Amerikában}, {Bécsben}, {Lengyelországban}.
+**Surface** for surfaces, open places, events, and **Hungary and most Hungarian cities**: {az asztalon}, {a repülőtéren}, {a pályaudvaron}, {a piacon}, {Magyarországon}, {Budapesten}, {Szegeden}. A few Hungarian cities ending in -n, -r or -m take the inside ending instead: {Debrecenben}, {Győrben}, {Egerben}.
+**Nearby** for people and for being at someone's place: {az orvosnál} (at the doctor's), {Annánál} (at Anna's).
+# Going, being, coming
+| Going to | Being at | Coming from |
+| {Budapestre megyek.} | {Budapesten vagyok.} | {Budapestről jövök.} |
+| {Amerikába megyek.} | {Amerikában élek.} | {Amerikából jöttem.} |
+| {A szállodába megyek.} | {A szállodában vagyok.} | {A szállodából jövök.} |
+| {A repülőtérre megyek.} | {A repülőtéren vagyok.} | {A repülőtérről jövök.} |
+| {Az orvoshoz megyek.} | {Az orvosnál vagyok.} | {Az orvostól jövök.} |
+# Sentences
+- Magyarországon vagyok. = I'm in Hungary.
+- Budapesten vagyok. = I'm in Budapest.
+- Amerikában élek. = I live in America.
+- A szállodában vagyok. = I'm at the hotel.
+- Az étteremben vagyok. = I'm in the restaurant.
+- A repülőtéren vagyok. = I'm at the airport.
+- A pályaudvaron vagyok. = I'm at the station.
+- Otthon vagyok. = I'm at home.
+- A repülőn vagyok. = I'm on the plane.
+- A vonaton vagyok. = I'm on the train.
+- Budapestre megyek. = I'm going to Budapest.
+- Bécsbe megyek. = I'm going to Vienna.
+- Hazamegyek. = I'm going home.
+- A boltba megyek. = I'm going to the shop.
+- Amerikából jöttem. = I came from America.
+- Találkozzunk a téren. = Let's meet on the square.
+- decemberben = in December
+- télen = in winter
+The same endings work with time: {decemberben} (in December), {hétfőn} (on Monday), {nyolctól tízig} (from eight until ten).
+? Budapest___ vagyok. // I'm in Budapest. :: -en | -ben | -re ;; Hungarian cities take the surface ending: Budapesten
+? Amerika → "in America" :: Amerikában | Amerikán | Amerikába ;; foreign country → inside: -ban
+? A szálloda___ vagyok. // I'm at the hotel. :: -ban | -ba | -ból ;; being inside → -ban
+? A szálloda___ megyek. // I'm going to the hotel. :: -ba | -ban | -ból ;; going inside → -ba
+? Budapest___ megyek. // I'm going to Budapest. :: -re | -en | -ről ;; onto a "surface" city → -re
+? Amerika___ jöttem. // I came from America. :: -ból | -ba | -ban ;; from inside → -ból
+? A repülőtér___ vagyok. // I'm at the airport. :: -en | -ben | -ba ;; open place → surface: repülőtéren
+? Magyarország___ vagyok. // I'm in Hungary. :: -on | -ban | -ra ;; Hungary takes the surface ending
+? Az orvos___ vagyok. // I'm at the doctor's. :: -nál | -ban | -on ;; at a person's → -nál
+? Bécs___ megyek. // I'm going to Vienna. :: -be | -re | -ben ;; foreign city, going inside → -be
+
+## g9 | Grammar | With, for, until, at a time | 🤝 | 20
+# -val / -vel: with, by
+The **v** copies the consonant before it and doubles it. After a vowel it stays v.
+| Word | With | Listen |
+| kávé | kávéval | {kávéval} |
+| autó | autóval | {autóval} |
+| vonat | vonattal | {vonattal} |
+| busz | busszal | {busszal} |
+| tej | tejjel | {tejjel} |
+| cukor | cukorral | {cukorral} |
+| kártya | kártyával | {kártyával} |
+| férjem | férjemmel | {férjemmel} |
+- Kávé tejjel. = Coffee with milk.
+- Tea citrommal. = Tea with lemon.
+- Tea cukorral. = Tea with sugar.
+- Vonattal megyek. = I'm going by train.
+- Busszal megyek. = I'm going by bus.
+- Taxival megyek. = I'm going by taxi.
+- Repülővel megyek. = I'm going by plane.
+- Kártyával fizetek. = I'm paying by card.
+- Készpénzzel fizetek. = I'm paying in cash.
+- A férjemmel vagyok. = I'm with my husband.
+- A családommal vagyok. = I'm with my family.
+# nélkül: without
+"Without" is a separate word that comes **after** the noun. Words like this are called postpositions.
+- cukor nélkül = without sugar
+- tej nélkül = without milk
+- jég nélkül = without ice
+- hús nélkül = without meat
+# -nak / -nek: to, for
+- Annának = to Anna, for Anna
+- Ezt Péternek vettem. = I bought this for Péter.
+- Köszönöm önnek. = I thank you. ; formal
+- Adok neked. = I'll give you some.
+- Tetszik nekem. = I like it. ; literally "it pleases to me"
+# -ig, -kor, -ért
+| Ending | Meaning | Examples |
+| -ig | until, as far as | {hétfőig} {tízig} {a pályaudvarig} |
+| -kor | at (a time) | {nyolckor} {hatkor} {karácsonykor} |
+| -ért | for, in exchange for | {kávéért megyek} {ezer forintért} |
+| -tól ... -ig | from ... until | {nyolctól tízig} {hétfőtől péntekig} |
+- Nyolckor találkozunk. = We meet at eight.
+- Hétfőig maradok. = I'm staying until Monday.
+- Egy hétig maradok. = I'm staying for a week.
+- Hétfőtől péntekig. = From Monday to Friday.
+? Kávé ___. (tej) :: tejjel | tejvel | tejben ;; v copies j: tejjel
+? ___ megyek. (vonat) :: Vonattal | Vonatval | Vonatnak ;; v copies t: vonattal
+? ___ megyek. (busz) :: Busszal | Buszval | Buszban ;; v copies sz: busszal
+? ___ fizetek. (kártya) :: Kártyával | Kártyaval | Kártyát ;; after a vowel -val, and a → á
+? "without sugar" :: cukor nélkül | nélkül cukor | cukorral ;; nélkül comes after the noun
+? ___ találkozunk. // We meet at eight. :: Nyolckor | Nyolcig | Nyolcban ;; -kor = at a time
+? Hétfő___ maradok. // I'm staying until Monday. :: -ig | -kor | -ben ;; -ig = until
+? A ___ vagyok. (férjem) :: férjemmel | férjemvel | férjemnek ;; v copies m: férjemmel
+
+## g10 | Grammar | My, your, and how to say "have" | 🎁 | 25
+# Possession is an ending
+| Owner | Back word | Front word | ö-type |
+| my | {házam} | {kertem} | {söröm} |
+| your | {házad} | {kerted} | {söröd} |
+| his, her | {háza} | {kertje} | {söre} |
+| our | {házunk} | {kertünk} | {sörünk} |
+| your (pl.) | {házatok} | {kertetek} | {sörötök} |
+| their | {házuk} | {kertjük} | {sörük} |
+After a vowel the endings are just -m, -d, -ja/-je: {autó} → {autóm}, {autód}, {autója}. And final a, e lengthen: {táska} → {táskám}.
+- a nevem = my name
+- a férjem = my husband
+- a barátom = my friend
+- a szobám = my room
+- a telefonom = my phone
+- az útlevelem = my passport
+- a jegyem = my ticket
+- a neved = your name
+- a neve = his name, her name
+- a szállodánk = our hotel
+Other endings stack on top: {a szobámban} (in my room), {a férjemmel} (with my husband), {az útlevelemet} (my passport, as object).
+# To have
+There is no verb "have". You say "there is my thing": {van} + the possessed noun. Add {nekem} (to me) for emphasis.
+- Van időm. = I have time.
+- Nincs időm. = I don't have time.
+- Van egy kérdésem. = I have a question.
+- Van foglalásom. = I have a reservation.
+- Van jegyem. = I have a ticket.
+- Nincs jegyem. = I don't have a ticket.
+- Nincs készpénzem. = I don't have cash.
+- Van egy testvérem. = I have a sibling.
+- Van gyereked? = Do you have children?
+- Van térképe? = Do you have a map? ; formal
+- Nekem van. = I have (one).
+# To me, to you
+| Who | to / for | Listen |
+| én | nekem | {nekem} |
+| te | neked | {neked} |
+| ő | neki | {neki} |
+| mi | nekünk | {nekünk} |
+| ti | nektek | {nektek} |
+| ők | nekik | {nekik} |
+- Tetszik nekem. = I like it.
+- Tetszik neked? = Do you like it?
+- Fáj a fejem. = My head hurts. ; literally "hurts the head-my"
+- Segítene nekem? = Would you help me? ; formal
+- Kell nekem egy jegy. = I need a ticket.
+- Ez az enyém. = This is mine.
+- Ez a tiéd? = Is this yours?
+# Me, you as objects
+| Who | Object | With | Listen |
+| én | engem | velem | {engem} {velem} |
+| te | téged | veled | {téged} {veled} |
+| ő | őt | vele | {őt} {vele} |
+| mi | minket | velünk | {minket} {velünk} |
+- Gyere velem. = Come with me.
+- Veled megyek. = I'm going with you.
+- Szeretlek téged. = I love you.
+- Vár engem. = He is waiting for me.
+? "my name" :: a nevem | a neved | a neve ;; my → -m
+? "your name" :: a neved | a nevem | a nevünk ;; your → -d
+? "I have time." :: Van időm. | Én van idő. | Időm vagyok. ;; van + possessed noun
+? "I don't have a ticket." :: Nincs jegyem. | Nem van jegyem. | Nincs jegy én. ;; nincs + possessed noun
+? "my room" (szoba) :: a szobám | a szobam | a szobád ;; a → á + m
+? "in my room" :: a szobámban | a szobában | a szobámon ;; possession first, then the place ending
+? "Come with me." :: Gyere velem. | Gyere nekem. | Gyere engem. ;; velem = with me
+? "I like it." :: Tetszik nekem. | Tetszik engem. | Tetszem. ;; tetszik + nekem
+
+## g11 | Grammar | Past tense | ⏪ | 25
+# One past tense, marked with -t
+Add **-t** or **-tt** to the verb, then a personal ending. There is no gender, so men and women say the same thing.
+| Person | van (be) | tanul (learn) | kér (ask) | megy (go) |
+| én | {voltam} | {tanultam} | {kértem} | {mentem} |
+| te | {voltál} | {tanultál} | {kértél} | {mentél} |
+| ő | {volt} | {tanult} | {kért} | {ment} |
+| mi | {voltunk} | {tanultunk} | {kértünk} | {mentünk} |
+| ti | {voltatok} | {tanultatok} | {kértetek} | {mentetek} |
+| ők | {voltak} | {tanultak} | {kértek} | {mentek} |
+Verbs ending in a vowel + t, and some others, take **-ott, -ett, -ött** in the he/she form: {fizet} → {fizetett}, {lát} → {látott}, {süt} → {sütött}.
+Irregular but vital: {van} → {volt}, {megy} → {ment}, {jön} → {jött}, {eszik} → {evett}, {iszik} → {ivott}, {vesz} → {vett}, {lesz} → {lett}.
+The definite I-form is the same as the indefinite: {láttam} means "I saw" and "I saw it".
+# Sentences
+- Budapesten voltam. = I was in Budapest.
+- Hol voltál? = Where were you?
+- Nagyon finom volt. = It was delicious.
+- Nagyon szép volt. = It was very nice.
+- A téren voltunk. = We were on the square.
+- Volt foglalásom. = I had a reservation.
+- Vettem egy jegyet. = I bought a ticket.
+- Elvesztettem a telefonomat. = I lost my phone.
+- Láttam a Parlamentet. = I saw the Parliament.
+- Ettem lángost. = I ate lángos.
+- Ittam egy kávét. = I drank a coffee.
+- Nem tudtam. = I didn't know.
+- Mit csináltál tegnap? = What did you do yesterday?
+- Megnéztük a várat. = We visited the castle.
+- Ő nagyon kedves volt. = He (or she) was very kind.
+- Esett a hó. = It was snowing.
+- Elfelejtettem. = I forgot.
+- Már fizettem. = I already paid.
+- Tegnap érkeztem. = I arrived yesterday.
+- Amerikából jöttem. = I came from America.
+? Tegnap Budapesten ___. // Yesterday I was in Budapest. :: voltam | vagyok | volt ;; I was → voltam
+? Nagyon finom ___. // It was delicious. :: volt | voltam | van ;; it was → volt
+? ___ egy jegyet. // I bought a ticket. :: Vettem | Veszek | Vett ;; vesz → vettem
+? Hol ___? // Where were you? :: voltál | voltam | vagy ;; you were → voltál
+? Mi a téren ___. // We were on the square. :: voltunk | voltak | voltatok ;; we → -unk
+? ___ a Parlamentet. // I saw the Parliament. :: Láttam | Látok | Látom ;; lát → láttam
+? Amerikából ___. // I came from America. :: jöttem | jövök | jött ;; jön → jöttem
+? Már ___. // I already paid. :: fizettem | fizetek | fizetett ;; fizet → fizettem
+
+## g12 | Grammar | Future, want, can, must | 🔮 | 25
+# Future
+Often the present tense plus a time word is enough: {Holnap megyek.} I'm going tomorrow.
+For a clear future, use {fog} + infinitive. The infinitive ends in **-ni**.
+| Person | fog | Listen |
+| én | fogok | {fogok} |
+| te | fogsz | {fogsz} |
+| ő | fog | {fog} |
+| mi | fogunk | {fogunk} |
+| ti | fogtok | {fogtok} |
+| ők | fognak | {fognak} |
+The future of "to be" has its own verb, {lesz}: {leszek}, {leszel}, {lesz}, {leszünk}.
+- Holnap Budapesten leszek. = Tomorrow I will be in Budapest.
+- Várni fogok. = I will wait.
+- Holnap hideg lesz. = Tomorrow it will be cold.
+- Esni fog. = It's going to rain.
+- Holnap hívlak. = I'll call you tomorrow.
+- Majd meglátjuk. = We'll see.
+- Egy óra múlva jövök. = I'll be back in an hour.
+- Mindjárt jövök. = I'll be right back.
+- Holnap találkozunk. = See you tomorrow.
+# want, can, must
+| Verb | I | you | he, she | Listen |
+| akar (want) | akarok | akarsz | akar | {akarok} {akarsz} {akar} |
+| tud (can, know how) | tudok | tudsz | tud | {tudok} {tudsz} {tud} |
+| szeret (like) | szeretek | szeretsz | szeret | {szeretek} {szeretsz} {szeret} |
+- Aludni akarok. = I want to sleep.
+- Látni akarom a várat. = I want to see the castle.
+- Jegyet akarok venni. = I want to buy a ticket.
+- Tudsz segíteni? = Can you help?
+- Nem találom a szállodát. = I can't find the hotel.
+- Tudok úszni. = I can swim.
+- Nem tudok táncolni. = I can't dance.
+# The polite would like
+{Akarok} is blunt. Say {szeretnék} (I would like).
+- Szeretnék rendelni. = I would like to order.
+- Szeretnék egy kávét. = I would like a coffee.
+- Szeretnék asztalt foglalni. = I would like to book a table.
+- Szeretnék egy jegyet Szegedre. = I would like a ticket to Szeged.
+- Szeretnék fizetni. = I would like to pay.
+# must, may, allowed
+{kell} (must) does not change for person. Say who with {nekem}.
+- Mennem kell. = I have to go.
+- Jegyet kell venni. = You need to buy a ticket.
+- Várni kell. = One has to wait.
+- Nem kell. = It's not needed. / No thanks.
+The ending **-hat / -het** on a verb means "may, can": {fizet} → {fizethetek} (I may pay).
+- Fizethetek kártyával? = Can I pay by card?
+- Bejöhetek? = May I come in?
+- Leülhetek? = May I sit down?
+- Segíthetek? = Can I help?
+- Szabad? = May I?
+- Itt lehet dohányozni? = Is smoking allowed here?
+- Itt nem lehet parkolni. = You can't park here.
+- Tilos. = It's forbidden.
+- Érdemes megnézni. = It's worth seeing.
+? Holnap Budapesten ___. // Tomorrow I will be in Budapest. :: leszek | voltam | fogok ;; future of "be" is leszek
+? ___ egy kávét. // I would like a coffee. :: Szeretnék | Szeretem | Szeretlek ;; szeretnék = I would like
+? Mennem ___. // I have to go. :: kell | fog | tud ;; kell = must
+? ___ kártyával? // Can I pay by card? :: Fizethetek | Fizetek | Fizettem ;; -het = may
+? Holnap hideg ___. // Tomorrow it will be cold. :: lesz | volt | leszek ;; it will be → lesz
+? Várni ___. // I will wait. :: fogok | fogsz | fog ;; fog + infinitive, I → fogok
+? Tudok ___. // I can swim. :: úszni | úszok | úszom ;; after tud use the -ni infinitive
+
+## g13 | Grammar | Verb prefixes and word order | 🧲 | 20
+# Prefixes
+Small prefixes attach to the front of verbs. They give direction or show the action is completed, much like Polish perfective prefixes or English "eat up".
+| Prefix | Meaning | Example |
+| be- | in | {bemegy} goes in |
+| ki- | out | {kimegy} goes out |
+| fel- | up | {felmegy} goes up |
+| le- | down | {leül} sits down |
+| el- | away | {elmegy} goes away |
+| vissza- | back | {visszajön} comes back |
+| át- | across, through | {átszáll} changes (trains) |
+| meg- | completed | {megeszi} eats it up |
+- Eszem. = I'm eating.
+- Megeszem. = I'll eat it (all).
+- Nézem. = I'm watching it.
+- Megnézem. = I'll take a look at it.
+- Iszom egy kávét. = I'm drinking a coffee.
+- Megiszom a kávét. = I'll finish the coffee.
+- Veszek egy jegyet. = I'm buying a ticket.
+- Megveszem. = I'll buy it.
+# The prefix jumps
+In a neutral sentence the prefix stays on the verb. But when something else is in focus (a question word, {nem}, or an emphasized word), the prefix **jumps behind** the verb.
+- Leülök. = I sit down.
+- Nem ülök le. = I'm not sitting down.
+- Hol ülsz le? = Where are you sitting down?
+- Megértem. = I understand it.
+- Nem értem meg. = I don't understand it.
+- Elmegyek. = I'm leaving.
+- Mikor mész el? = When are you leaving?
+- Visszajövök. = I'll come back.
+- Mikor jössz vissza? = When are you coming back?
+- Itt szállok le. = I get off here. ; "itt" is in focus
+- Hol kell átszállni? = Where do I have to change?
+With a helper verb the prefix goes before the helper: {Le szeretnék ülni.} I would like to sit down.
+# Focus
+The slot right before the verb holds the key information. Compare:
+- Kávét kérek. = Coffee is what I'd like.
+- Kérek egy kávét. = I'd like a coffee. ; neutral
+- Én fizetek. = I am the one paying.
+- Holnap megyek Budapestre. = It is tomorrow that I'm going to Budapest.
+- Budapestre megyek holnap. = It is Budapest I'm going to tomorrow.
+You will be understood in any order. Just keep {nem} and question words right before the verb.
+# Commands you will hear
+- Tessék várni. = Please wait.
+- Foglaljon helyet. = Please take a seat.
+- Jöjjön be. = Please come in.
+- Írja alá, kérem. = Sign, please.
+- Kérem az útlevelét. = Your passport, please.
+- Gyere ide. = Come here. ; informal
+- Várj! = Wait! ; informal
+- Nézd! = Look! ; informal
+- Figyelj. = Listen. ; informal
+- Mondd. = Tell me. ; informal
+- Menjünk! = Let's go!
+? "I'm not sitting down." :: Nem ülök le. | Nem leülök. | Leülök nem. ;; After nem the prefix jumps behind the verb.
+? "When are you coming back?" :: Mikor jössz vissza? | Mikor visszajössz? | Visszajössz mikor? ;; After a question word the prefix jumps behind the verb.
+? Which prefix means "out"? :: ki- | be- | fel- ;; ki = out, be = in, fel = up
+? Which prefix shows a completed action? :: meg- | át- | le- ;; meg- marks completion
+? "I'll come back." :: Visszajövök. | Jövök vissza nem. | Megjövök vissza. ;; neutral sentence: prefix stays on the verb
+? Where does the key new information go? :: right before the verb | at the very end | after the verb ;; The focus slot is immediately before the verb.
+
+## g14 | Grammar | Plurals and counting | 🧮 | 15
+# The plural is -k
+| How the word ends | Plural | Examples |
+| vowel | -k | {autó} → {autók}, {alma} → {almák}, {kávé} → {kávék} |
+| consonant, back | -ok, -ak | {vonat} → {vonatok}, {asztal} → {asztalok}, {ház} → {házak} |
+| consonant, front | -ek | {jegy} → {jegyek}, {szék} → {székek}, {gyerek} → {gyerekek} |
+| ö-type | -ök | {sör} → {sörök}, {török} → {törökök} |
+Adjectives take the plural only when they stand alone after the noun: {A házak szépek.} The houses are beautiful. But {szép házak}, beautiful houses.
+# The number rule: stay singular
+After a number or any quantity word, the noun stays **singular**. This is the opposite of Polish and much easier.
+| Hungarian | Literally | Listen |
+| két kávé | two coffee | {két kávé} |
+| három sör | three beer | {három sör} |
+| öt jegy | five ticket | {öt jegy} |
+| sok ember | many person | {sok ember} |
+| néhány nap | a few day | {néhány nap} |
+| tíz perc | ten minute | {tíz perc} |
+| ezer forint | thousand forint | {ezer forint} |
+Use {két} before a noun and {kettő} when counting or standing alone.
+# Ordering by number
+- Egy sört kérek. = One beer, please.
+- Két sört kérek. = Two beers, please.
+- Öt sört kérek. = Five beers, please.
+- Két kávét kérek. = Two coffees, please.
+- Három jegyet kérek. = Three tickets, please.
+- Egy asztalt kérek négy főre. = A table for four, please.
+- Harminc éves vagyok. = I'm thirty years old.
+- két óra múlva = in two hours
+- öt perc múlva = in five minutes
+- három nap = three days
+- hat nap = six days
+- két hét = two weeks
+? Két ___ kérek. (sör) :: sört | söröket | sörök ;; after a number the noun stays singular (plus -t for the object)
+? Three tickets :: három jegy | három jegyek | három jegyeket ;; singular after a number
+? Plural of ház :: házak | házok | házek ;; ház → házak
+? Plural of jegy :: jegyek | jegyok | jegyk ;; front → -ek
+? Plural of autó :: autók | autóok | autóek ;; after a vowel just -k
+? "two" before a noun :: két | kettő | kettőt ;; két kávé
+
+## g15 | Grammar | Postpositions and cheat sheet | 🧷 | 15
+# Words that come after
+Where English puts a word before the noun, Hungarian often puts it after.
+| Postposition | Meaning | Example |
+| mellett | next to | {a szálloda mellett} |
+| előtt | in front of, before | {a ház előtt} |
+| mögött | behind | {a ház mögött} |
+| alatt | under; during | {az asztal alatt} |
+| fölött | above | {a város fölött} |
+| között | between | {a házak között} |
+| után | after | {ebéd után} |
+| nélkül | without | {cukor nélkül} |
+| múlva | in (time from now) | {egy óra múlva} |
+| miatt | because of | {a hó miatt} |
+| felé | toward | {a Duna felé} |
+| szerint | according to | {szerintem} in my opinion |
+# All the endings on one page
+| Ending | Meaning | Example |
+| -t | object | {kávét} |
+| -ban, -ben | in | {a házban} |
+| -ba, -be | into | {a házba} |
+| -ból, -ből | out of | {a házból} |
+| -on, -en, -ön | on | {az asztalon} |
+| -ra, -re | onto | {az asztalra} |
+| -ról, -ről | off, about | {az asztalról} |
+| -nál, -nél | at, by | {az orvosnál} |
+| -hoz, -hez, -höz | to (a person, a point) | {az orvoshoz} |
+| -tól, -től | from (a person, a point) | {az orvostól} |
+| -nak, -nek | to, for | {Annának} |
+| -val, -vel | with | {Annával} |
+| -ért | for | {kávéért} |
+| -ig | until | {hétfőig} |
+| -kor | at (time) | {nyolckor} |
+| -ul, -ül | in a language | {magyarul}, {angolul}, {lengyelül} |
+| -k | plural | {házak} |
+| -m, -d, -ja | my, your, his/her | {házam} |
+# this and that
+{ez} is this, {az} is that. Before a noun they need the article too, and they take the same ending as the noun.
+- ez a ház = this house
+- az a ház = that house
+- ebben a házban = in this house
+- abban a házban = in that house
+- ezt a kávét kérem = I'd like this coffee
+- ez az = this is it; that's right
+? "next to the hotel" :: a szálloda mellett | mellett a szálloda | a szállodában mellett ;; postpositions follow the noun
+? "in an hour" :: egy óra múlva | múlva egy óra | egy órában ;; múlva comes after
+? "in Hungarian" :: magyarul | magyarban | magyarral ;; -ul/-ül for languages
+? "this house" :: ez a ház | ez ház | a ez ház ;; ez + article + noun
+? "after lunch" :: ebéd után | után ebéd | ebédkor ;; után follows the noun

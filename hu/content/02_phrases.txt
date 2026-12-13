@@ -1,0 +1,603 @@
+## p1 | Survival | Hello and goodbye | 👋 | 15
+# Greetings
+Hungarian has a formal and an informal register. With strangers, staff and older people use the formal greetings. With friends and young people use {szia}.
+- Jó napot kívánok! = Good day! ; formal, the safe all-day greeting
+- Jó napot! = Good day! ; shorter
+- Jó reggelt! = Good morning! ; until about 9
+- Jó estét! = Good evening!
+- Jó éjszakát! = Good night!
+- Szia! = Hi! / Bye! ; informal, to one person
+- Sziasztok! = Hi! / Bye! ; informal, to several people
+- Helló! = Hello! / Bye! ; informal
+- Viszontlátásra! = Goodbye! ; formal
+- Viszlát! = Bye! ; shorter
+- Csókolom! = Hello! ; children to adults, or to elderly ladies
+- Szép napot! = Have a nice day!
+- Viszont! = Likewise! / You too!
+- Isten hozott! = Welcome!
+# How are you
+- Hogy vagy? = How are you? ; informal
+- Hogy van? = How are you? ; formal
+- Mi újság? = What's new?
+- Köszönöm, jól. = Fine, thank you.
+- Nagyon jól. = Very well.
+- Megvagyok. = I'm okay. / So-so.
+- Nem rossz. = Not bad.
+- És te? = And you? ; informal
+- És ön? = And you? ; formal
+- Minden rendben. = Everything is fine.
+- Fáradt vagyok. = I am tired.
+- Éhes vagyok. = I am hungry.
+- Szomjas vagyok. = I am thirsty.
+
+## p2 | Survival | Magic words | ✨ | 15
+# Please, thanks, sorry
+- Kérem. = Please. ; formal
+- Légy szíves. = Please. ; informal, literally "be kind"
+- Legyen szíves. = Please. ; formal, also to call a waiter
+- Köszönöm. = Thank you.
+- Köszönöm szépen. = Thank you very much.
+- Köszi! = Thanks! ; informal
+- Szívesen. = You're welcome.
+- Nincs mit. = Don't mention it.
+- Bocsánat. = Sorry. / Excuse me.
+- Elnézést. = Excuse me. ; to get attention or get past
+- Semmi baj. = No problem.
+- Sajnálom. = I'm sorry (to hear that).
+- Tessék. = Here you are. / Go ahead. / Pardon?
+- Egészségedre! = Cheers! / Bless you! ; informal
+- Egészségére! = Cheers! / Bless you! ; formal
+- Jó étvágyat! = Enjoy your meal!
+- Gratulálok! = Congratulations!
+- Sok szerencsét! = Good luck!
+- Boldog karácsonyt! = Merry Christmas!
+- Kellemes ünnepeket! = Happy holidays!
+- Boldog új évet! = Happy New Year!
+# Yes, no, maybe
+- Igen. = Yes.
+- Nem. = No.
+- Talán. = Maybe.
+- Persze. = Of course.
+- Természetesen. = Certainly.
+- Jó. = Good. / Okay.
+- Rendben. = All right.
+- Azt hiszem, igen. = I think so.
+- Nem hiszem. = I don't think so.
+- Nem tudom. = I don't know.
+- Értem. = I understand.
+- Nem értem. = I don't understand.
+- Tényleg? = Really?
+- Szuper! = Great!
+- Nagyszerű! = Excellent!
+- Kár. = That's a pity.
+# When you are lost in the language
+- Nem beszélek magyarul. = I don't speak Hungarian.
+- Csak egy kicsit beszélek magyarul. = I speak only a little Hungarian.
+- Beszél angolul? = Do you speak English? ; formal
+- Beszélsz angolul? = Do you speak English? ; informal
+- Angolul, kérem. = In English, please.
+- Bocsánat, nem beszélek magyarul. = Sorry, I don't speak Hungarian.
+- Kérem, beszéljen lassabban. = Please speak more slowly.
+- Megismételné? = Could you repeat that?
+- Mit jelent ez? = What does this mean?
+- Hogy mondják ezt magyarul? = How do you say this in Hungarian?
+- Hogy kell ezt kiejteni? = How is this pronounced?
+- Le tudná írni? = Could you write it down?
+- Magyarul tanulok. = I am learning Hungarian.
+
+## p3 | Survival | Introducing yourself | 🙋‍♀️ | 20
+# Name
+- Hogy hívnak? = What's your name? ; informal
+- Hogy hívják? = What is your name? ; formal
+- Krystal vagyok. = I'm Krystal.
+- Krystalnak hívnak. = My name is Krystal. ; literally "they call me Krystal"
+- A nevem Krystal. = My name is Krystal.
+- Örülök. = Nice to meet you. ; literally "I'm glad"
+- Nagyon örülök. = Very nice to meet you.
+- Örülök, hogy megismerhetem. = Pleased to meet you. ; formal
+- Ő a férjem. = This is my husband.
+- Ő a barátnőm. = This is my (female) friend.
+# Where from
+- Honnan jöttél? = Where are you from? ; informal
+- Honnan jött? = Where are you from? ; formal
+- Amerikából jöttem. = I'm from America.
+- Az Egyesült Államokból jöttem. = I'm from the United States.
+- Amerikai vagyok. = I'm American.
+- Az Egyesült Államokban élek. = I live in the United States.
+- Hol laksz? = Where do you live? ; informal
+- Turistaként vagyok itt. = I'm here as a tourist.
+- Először vagyok itt. = I'm here for the first time.
+- A férjemmel vagyok itt. = I'm here with my husband.
+# Work and languages
+- Mivel foglalkozol? = What do you do? ; informal
+- Egy technológiai cégnél dolgozom. = I work at a tech company.
+- Termékmenedzser vagyok. = I'm a product manager.
+- Beszélek angolul. = I speak English.
+- Beszélek egy kicsit magyarul. = I speak a little Hungarian.
+- Szeretem Magyarországot. = I like Hungary.
+- Magyarország gyönyörű. = Hungary is gorgeous.
+- Tetszik nekem itt. = I like it here.
+- Hány éves vagy? = How old are you? ; informal
+- Harminc éves vagyok. = I am thirty years old.
+# Mini dialogue
+- Jó napot kívánok! Hogy hívják? = Good day! What is your name?
+- Jó napot! Krystal vagyok. És ön? = Good day! I'm Krystal. And you?
+- Gábor vagyok. Örülök. = I'm Gábor. Nice to meet you.
+- Én is örülök. = Nice to meet you too.
+- Honnan jött? = Where are you from?
+- Amerikából jöttem, de most Magyarországon vagyok. = I'm from America, but now I'm in Hungary.
+- Nagyon jól beszél magyarul! = You speak Hungarian very well!
+- Köszönöm, még tanulok. = Thank you, I'm still learning.
+
+## p4 | Survival | Numbers 0 to 20 | 🔢 | 20
+# Zero to ten
+- nulla = 0
+- egy = 1
+- kettő = 2 ; "két" before a noun: két kávé
+- három = 3
+- négy = 4
+- öt = 5
+- hat = 6
+- hét = 7
+- nyolc = 8
+- kilenc = 9
+- tíz = 10
+# Eleven to twenty
+The teens are {tizen} plus the number. The twenties are {huszon} plus the number.
+- tizenegy = 11
+- tizenkettő = 12
+- tizenhárom = 13
+- tizennégy = 14
+- tizenöt = 15
+- tizenhat = 16
+- tizenhét = 17
+- tizennyolc = 18
+- tizenkilenc = 19
+- húsz = 20
+- huszonegy = 21
+- huszonöt = 25
+~ hat / hét
+~ hét / hat
+~ négy / nagy
+
+## p5 | Survival | Big numbers, prices, time | 💶 | 25
+# Tens and hundreds
+- harminc = 30
+- negyven = 40
+- ötven = 50
+- hatvan = 60
+- hetven = 70
+- nyolcvan = 80
+- kilencven = 90
+- száz = 100
+- kétszáz = 200
+- háromszáz = 300
+- ötszáz = 500
+- hatszáz = 600
+- hétszáz = 700
+- nyolcszáz = 800
+- kilencszáz = 900
+- ezerötszáz = 1500
+- ezer = 1000
+- kétezer = 2000
+- ötezer = 5000
+- tízezer = 10,000
+- harmincöt = 35
+- negyvenkilenc = 49
+- százötven = 150
+- ezerkétszáz = 1200
+- háromezer-ötszáz = 3500
+# Money
+The currency is the {forint}. Prices are big numbers: a coffee can be {ezer forint}. The noun never takes a plural after a number.
+- Mennyibe kerül? = How much does it cost?
+- Mennyit fizetek? = How much do I pay?
+- ezer forint = 1000 forints
+- kétezer-ötszáz forint = 2500 forints
+- tízezer forint = 10,000 forints
+- Ez drága. = This is expensive.
+- Ez olcsó. = This is cheap.
+- Fizethetek kártyával? = Can I pay by card?
+- Kártyával vagy készpénzzel? = Card or cash?
+- Kártyával, kérem. = By card, please.
+- Készpénzzel. = In cash.
+- Kérek egy blokkot. = A receipt, please.
+- Köszönöm, így jó. = Thanks, keep the change. ; literally "it's fine like this"
+# Time
+- Hány óra van? = What time is it?
+- Egy óra van. = It is one o'clock.
+- Két óra van. = It is two o'clock.
+- Fél három. = Half past two. ; literally "half three"
+- Negyed négy. = Quarter past three. ; literally "quarter four"
+- Hánykor? = At what time?
+- Nyolckor. = At eight.
+- Reggel tízkor. = At ten in the morning.
+- reggel = in the morning
+- délben = at noon
+- délután = in the afternoon
+- este = in the evening
+- éjjel = at night
+- most = now
+- később = later
+- mindjárt = in a moment
+- ma = today
+- holnap = tomorrow
+- tegnap = yesterday
+- óra = hour; clock
+- perc = minute
+# Days and months
+- hétfő = Monday
+- kedd = Tuesday
+- szerda = Wednesday
+- csütörtök = Thursday
+- péntek = Friday
+- szombat = Saturday
+- vasárnap = Sunday
+- hétfőn = on Monday
+- szombaton = on Saturday
+- hét = week
+- hónap = month
+- év = year
+- december = December
+- január = January
+- decemberben = in December
+- karácsony = Christmas
+- szilveszter = New Year's Eve
+
+## p6 | Survival | Café and restaurant | ☕ | 30
+# The one phrase that orders anything
+{Kérek} plus the thing with **-t** on the end. It means "I'd like". {Szeretnék} is a touch more polite. The -t is the accusative ending, which you will meet in the grammar section. For now, copy these whole.
+- Kérek egy kávét. = A coffee, please.
+- Kérek egy teát. = A tea, please.
+- Kérek egy pohár vizet. = A glass of water, please.
+- Szénsavmentes vizet kérek. = Still water, please.
+- Szénsavas vizet kérek. = Sparkling water, please.
+- Kérek egy sört. = A beer, please.
+- Kérek egy pohár bort. = A glass of wine, please.
+- Vörösbort kérek. = Red wine, please.
+- Fehérbort kérek. = White wine, please.
+- Kérek egy tejeskávét. = A coffee with milk, please.
+- Cukor nélkül kérem. = Without sugar, please.
+- Egy gulyáslevest kérek. = A goulash soup, please.
+- Egy lángost kérek. = A lángos, please.
+- Forralt bort kérek. = Mulled wine, please.
+- Egy kürtőskalácsot kérek. = A chimney cake, please.
+- Ezt kérem. = This one, please.
+- Még egyet kérek. = One more, please.
+- A számlát kérem. = The bill, please.
+- Kérek egy étlapot. = A menu, please.
+- Szeretnék egy kávét. = I would like a coffee.
+# At the restaurant
+- Egy asztalt kérek két főre. = A table for two, please.
+- Van szabad asztal? = Is there a free table?
+- Van foglalásom. = I have a reservation.
+- Van angol étlap? = Is there an English menu?
+- Mit ajánl? = What do you recommend?
+- Mi ez? = What is this?
+- Ez csípős? = Is this spicy?
+- Nem eszem húst. = I don't eat meat.
+- Vegetáriánus vagyok. = I'm a vegetarian.
+- Hagyma nélkül kérem. = Without onion, please.
+- Jég nélkül kérem. = Without ice, please.
+- Itt fogyasztja vagy elviszi? = For here or to go?
+- Itt fogyasztom. = For here.
+- Elvitelre kérem. = To go, please.
+- Még valamit? = Anything else?
+- Ennyi lesz, köszönöm. = That's all, thank you.
+- Nagyon finom volt. = It was delicious.
+- Nagyon finom! = Very tasty!
+- Hol van a mosdó? = Where is the restroom? ; signs say WC or toalett
+- Fizetni szeretnék. = I'd like to pay.
+- Együtt vagy külön? = Together or separately?
+- Együtt. = Together.
+# Food words
+- kenyér = bread
+- vaj = butter
+- sajt = cheese
+- tojás = egg
+- hús = meat
+- csirke = chicken
+- sertés = pork
+- marha = beef
+- hal = fish
+- leves = soup
+- saláta = salad
+- zöldség = vegetables
+- gyümölcs = fruit
+- krumpli = potato
+- rizs = rice
+- tészta = pasta
+- káposzta = cabbage
+- gomba = mushroom
+- alma = apple
+- süti = cake, pastry
+- fagylalt = ice cream
+- só = salt
+- bors = pepper
+- cukor = sugar
+- reggeli = breakfast
+- ebéd = lunch
+- vacsora = dinner
+- desszert = dessert
+# Drinks
+- kávé = coffee
+- tea = tea
+- víz = water
+- gyümölcslé = fruit juice
+- narancslé = orange juice
+- tej = milk
+- sör = beer
+- bor = wine
+- pálinka = fruit brandy
+- forralt bor = mulled wine
+- forró csoki = hot chocolate
+- jég = ice
+# Mini dialogue: ordering
+- Jó napot! Mit hozhatok? = Good day! What can I bring you?
+- Jó napot! Egy gulyáslevest és egy lángost kérek. = Good day! A goulash soup and a lángos, please.
+- És inni? = And to drink?
+- Egy szénsavmentes vizet és egy sört kérek. = A still water and a beer, please.
+- Tessék. Jó étvágyat! = Here you are. Enjoy your meal!
+- Köszönöm. Elnézést, a számlát kérem. = Thank you. Excuse me, the bill please.
+- Kártyával vagy készpénzzel? = Card or cash?
+- Kártyával. Köszönöm, nagyon finom volt. = Card. Thank you, it was delicious.
+
+## p7 | Survival | Getting around | 🧭 | 25
+# Where is
+- Hol van a mosdó? = Where is the toilet?
+- Hol van a pályaudvar? = Where is the train station?
+- Hol van a megálló? = Where is the stop?
+- Hol van egy bankautomata? = Where is an ATM?
+- Hol van egy gyógyszertár? = Where is a pharmacy?
+- Hol van a belváros? = Where is the city center?
+- Hol van a legközelebbi bolt? = Where is the nearest shop?
+- Hogy jutok el a Parlamenthez? = How do I get to the Parliament?
+- Hogy jutok el a repülőtérre? = How do I get to the airport?
+- Messze van? = Is it far?
+- Közel van? = Is it near?
+- A szállodát keresem. = I'm looking for the hotel.
+- Eltévedtem. = I am lost.
+# Directions you will hear
+- egyenesen = straight ahead
+- balra = to the left
+- jobbra = to the right
+- itt = here
+- ott = there
+- közel = near
+- messze = far
+- a sarkon = on the corner
+- mellett = next to
+- szemben = opposite
+- Menjen egyenesen. = Go straight.
+- Forduljon balra. = Turn left.
+- Forduljon jobbra. = Turn right.
+- Öt percre van innen. = It is five minutes from here.
+- bejárat = entrance
+- kijárat = exit
+- nyitva = open
+- zárva = closed
+- húzni = pull
+- tolni = push
+- vigyázat = caution
+# Transport
+- vonat = train
+- busz = bus
+- villamos = tram
+- metró = subway
+- taxi = taxi
+- repülő = airplane
+- autó = car
+- jegy = ticket
+- vágány = platform, track
+- repülőtér = airport
+- pályaudvar = railway station
+- megálló = stop
+- Egy jegyet kérek Budapestre. = A ticket to Budapest, please.
+- Két jegyet kérek. = Two tickets, please.
+- Csak oda. = One way.
+- Oda-vissza. = Round trip.
+- Mikor indul a vonat? = When does the train leave?
+- Melyik vágányról? = From which platform?
+- Ez a vonat megy Budapestre? = Does this train go to Budapest?
+- Szabad ez a hely? = Is this seat free?
+- A következő megálló. = The next stop.
+- Itt álljon meg, kérem. = Please stop here.
+- A repülőtérre, kérem. = To the airport, please.
+- Mennyibe kerül egy jegy? = How much is a ticket?
+- Itt szállok le. = I'm getting off here.
+
+## p8 | Survival | Hotel and shopping | 🛍️ | 25
+# Hotel
+- Van foglalásom két éjszakára. = I have a reservation for two nights.
+- A kulcsot kérem. = The key, please.
+- szoba = room
+- kétágyas szoba = twin room (two beds)
+- franciaágyas szoba = double room (one big bed)
+- ágy = bed
+- fürdőszoba = bathroom
+- törölköző = towel
+- reggeli = breakfast
+- Hánykor van a reggeli? = What time is breakfast?
+- Mi a wifijelszó? = What is the wifi password?
+- Itt hagyhatom a csomagomat? = Can I leave my luggage here?
+- Nem működik a fűtés. = The heating doesn't work.
+- Túl hideg van. = It is too cold.
+- Túl meleg van. = It is too hot.
+- Szeretnék kijelentkezni. = I'd like to check out.
+- egy éjszakára = for one night
+- három éjszakára = for three nights
+# Shopping
+- bolt = shop
+- piac = market
+- karácsonyi vásár = Christmas market
+- Megnézhetem? = May I see it?
+- Felpróbálhatom? = May I try it on?
+- Csak nézelődöm. = I'm just looking.
+- Ajándékot keresek. = I'm looking for a gift.
+- Van más színben? = Is there another color?
+- Van nagyobb méret? = Is there a bigger size?
+- Van kisebb méret? = Is there a smaller size?
+- Túl drága. = Too expensive.
+- Ezt kérem. = I'll take this.
+- Kérek egy szatyrot. = A bag, please.
+- nyitva nyolctól hatig = open from 8 to 6
+# Colors and sizes
+- fehér = white
+- fekete = black
+- piros = red
+- kék = blue
+- zöld = green
+- sárga = yellow
+- barna = brown
+- szürke = gray
+- kicsi = small
+- nagy = big
+- új = new
+- régi = old (thing)
+- szép = pretty, beautiful
+- gyönyörű = gorgeous
+- olcsó = cheap
+- drága = expensive
+- jó = good
+- rossz = bad
+- meleg = warm
+- hideg = cold
+
+## p9 | Survival | Help, health, weather | 🆘 | 20
+# Emergencies
+- Segítség! = Help!
+- Kérem, segítsen! = Please help me!
+- Orvosra van szükségem. = I need a doctor.
+- Hívjon mentőt! = Call an ambulance!
+- Hívja a rendőrséget! = Call the police!
+- Hol van a kórház? = Where is the hospital?
+- Elvesztettem az útlevelemet. = I lost my passport.
+- Elvesztettem a telefonomat. = I lost my phone.
+- Ellopták a pénztárcámat. = My wallet was stolen.
+- Sürgős. = It is urgent.
+- Vigyázz! = Watch out!
+- A segélyhívó szám száztizenkettő. = The emergency number is 112.
+# Feeling unwell
+- Rosszul vagyok. = I feel unwell.
+- Fáj a fejem. = My head hurts.
+- Fáj a hasam. = My stomach hurts.
+- Fáj a torkom. = My throat hurts.
+- Megfáztam. = I have a cold.
+- Lázam van. = I have a fever.
+- Allergiás vagyok a diófélékre. = I am allergic to tree nuts.
+- Allergiás vagyok a földimogyoróra. = I am allergic to peanuts.
+- Gyógyszerre van szükségem. = I need medicine.
+- Van valami fejfájásra? = Is there something for a headache?
+- tabletta = pill
+- gyógyszertár = pharmacy
+# Weather for a winter trip
+- Milyen az idő? = What is the weather like?
+- Hideg van. = It is cold.
+- Nagyon hideg van. = It is very cold.
+- Meleg van. = It is warm.
+- Esik a hó. = It is snowing.
+- Esik az eső. = It is raining.
+- Süt a nap. = The sun is shining.
+- Csúszik. = It is slippery.
+- Fázom. = I am cold.
+- hó = snow
+- fagy = frost
+- szél = wind
+- sapka = hat
+- sál = scarf
+- kesztyű = gloves
+- kabát = coat
+
+## p10 | Survival | Small talk and opinions | 💬 | 20
+# Likes
+- Szeretem a kávét. = I like coffee.
+- Nem szeretem a telet. = I don't like winter.
+- Nagyon szeretem a lángost. = I really like lángos.
+- Imádom Budapestet. = I adore Budapest.
+- Tetszik ez a város. = I like this city.
+- Ez gyönyörű. = This is gorgeous.
+- Ez érdekes. = This is interesting.
+- Ez nagyon finom. = This is delicious.
+- Szeretek főzni. = I like to cook.
+- Szeretek utazni. = I like to travel.
+- Szeretem a bort. = I like wine.
+- Érdekel a történelem. = I am interested in history.
+# Useful little words
+- és = and
+- de = but
+- vagy = or
+- mert = because
+- tehát = so
+- is = also, too
+- csak = only
+- nagyon = very
+- egy kicsit = a little
+- sok = a lot, many
+- kevés = few, little
+- mindig = always
+- soha = never
+- gyakran = often
+- néha = sometimes
+- már = already
+- még = still, yet, more
+- talán = maybe
+- tényleg = really
+- itt = here
+- ott = there
+- most = now
+- minden = everything
+- semmi = nothing
+- valaki = someone
+- senki = nobody
+- valami = something
+# Questions people will ask you
+- Hogy tetszik Magyarország? = How do you like Hungary?
+- Nagyon tetszik. = I like it a lot.
+- Meddig marad? = How long are you staying? ; formal
+- Egy hétig. = For a week.
+- Két hétig. = For two weeks.
+- Először van Magyarországon? = Is it your first time in Hungary? ; formal
+- Igen, először. = Yes, the first time.
+- Hol tanult magyarul? = Where did you learn Hungarian? ; formal
+- A repülőn! = On the plane!
+
+## p11 | Survival | Stations, signs, and the clock | 🚉 | 20
+# The 24-hour clock
+Timetables use the 24-hour clock. Add **-kor** to say "at" a time.
+- tizenhárom óra = 13:00
+- tizennégy óra harminc = 14:30
+- tizennyolc óra = 18:00
+- húsz óra tizenöt = 20:15
+- huszonkét óra = 22:00
+- tizennégy harminckor = at 14:30
+- hétkor = at seven
+- hét tizenötkor = at 7:15
+- A vonat kilenc negyvenkor indul. = The train leaves at 9:40.
+# Signs at the station
+- indulás = departure
+- érkezés = arrival
+- vágány = track, platform
+- pénztár = ticket office
+- késik = is delayed
+- kocsi = carriage
+- hely = seat, place
+- csomag = luggage
+- jegykezelés = ticket validation
+- nem működik = out of order
+- szabad = vacant, free
+- foglalt = occupied, reserved
+- női = women's
+- férfi = men's
+- információ = information
+- vészkijárat = emergency exit
+- tilos = forbidden
+- dohányozni tilos = no smoking
+- A vonat tíz percet késik. = The train is ten minutes late.
+- Harmadik vágány. = Platform three.
+# Handy questions
+- Van wifi? = Is there wifi?
+- Van szabad hely? = Is there a free seat?
+- Van térképe? = Do you have a map? ; formal
+- Tessék? = Pardon?
+- Hol kell átszállni? = Where do I have to change?
+- Ez a busz megy a belvárosba? = Does this bus go to the center?
+~ hely / hegy

@@ -2,6 +2,8 @@
 """Parse content/*.txt -> app/data.js and build/audio_list.json. Also Polish G2P."""
 import re, json, sys, os, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = ROOT  # language folder: content/ in, data.js + audio_list.json out
+PRON = None
 
 # ---------------- G2P ----------------
 VOW = set('aeiouyóąę')
@@ -146,7 +148,7 @@ def phrase_pron(text):
 # ---------------- content parse ----------------
 def parse():
     units = []; cur = None; card = None
-    for f in sorted(glob.glob(ROOT + '/content/0*.txt')):
+    for f in sorted(glob.glob(OUT + '/content/0*.txt')):
         for line in open(f, encoding='utf8'):
             line = line.rstrip('\n')
             if not line.strip(): continue
@@ -182,6 +184,7 @@ def norm(s):
 
 def quiz_audio(u, q):
     c = q['o'][0]
+    if c.startswith('-'): return None
     if '___' in q['q']:
         s = q['q']
         if ':' in s: s = s.split(':', 1)[1]
@@ -218,20 +221,20 @@ def main():
         if w not in phrases and len(w) > 1: phrases[w] = w
     pron = {}
     for k, t in phrases.items():
-        pron[k] = list(phrase_pron(k))
+        pron[k] = list((PRON or phrase_pron)(k))
     lex = {}
     for u in units:
         for c in u['cards']:
             for b in c['b']:
                 if b['t'] == 'i' and len(WORD.findall(b['pl'])) == 1:
                     lex.setdefault(norm(b['pl']), b['en'])
-    for line in open(ROOT + '/content/lex.txt', encoding='utf8'):
+    for line in open(OUT + '/content/lex.txt', encoding='utf8'):
         if '=' in line:
             a, b = line.strip().split('=', 1); lex[a.strip().lower()] = b.strip()
     keys = sorted(phrases)
-    json.dump({'keys': keys, 'text': [phrases[k] for k in keys]}, open(ROOT + '/build/audio_list.json', 'w', encoding='utf8'), ensure_ascii=False)
+    json.dump({'keys': keys, 'text': [phrases[k] for k in keys]}, open(OUT + '/audio_list.json', 'w', encoding='utf8'), ensure_ascii=False)
     data = {'units': units, 'pron': pron, 'lex': lex}
-    with open(ROOT + '/data.js', 'w', encoding='utf8') as f:
+    with open(OUT + '/data.js', 'w', encoding='utf8') as f:
         f.write('window.DATA=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
     items = sum(1 for u in units for c in u['cards'] for b in c['b'] if b['t'] == 'i')
     print('units', len(units), 'items', items, 'quiz', sum(len(u['quiz']) for u in units), 'pairs', sum(len(u['pairs']) for u in units), 'audio keys', len(keys), 'minutes', sum(u['min'] for u in units))
