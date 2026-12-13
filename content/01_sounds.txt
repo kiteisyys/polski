@@ -5,7 +5,7 @@ Three golden rules:
 **1.** Read every letter. Nothing is silent.
 **2.** Stress the second-to-last syllable: {kawa}, {herbata}, {czekolada}.
 **3.** Vowels are short and pure. They never slide the way English vowels do.
-Tap any blue word to hear it. Use the turtle buttons to slow it to half or quarter speed.
+Tap any blue word to hear it. Use the 1× ½ ¼ buttons at the top to slow the voice to half or quarter speed.
 # The six plain vowels
 | Letter | Sounds like | Listen |
 | a | "a" in father | {tak} {mama} {kawa} |
@@ -65,7 +65,7 @@ Before s, z, sz, ż, ś, ź, f, w, ch they stay truly nasal: {wąski} {mąż} {j
 Before most consonants the nasal vowel simply becomes a vowel plus **m** or **n**. This makes them easy.
 | Before | ą sounds like | ę sounds like | Listen |
 | p, b | om | em | {ząb} {kąpać} {zęby} {dęby} |
-| t, d, c, dz, cz | on | en | {kąt} {piątek} {pięć} {ręce} |
+| t, d, c, dz, cz | on | en | {kąt} {piątek} {święto} {ręce} |
 | k, g | ong | eng | {mąka} {pociąg} {ręka} {Węgry} |
 | ć, dź | oń | eń | {pięć} {dziesięć} {zdjęcie} |
 | l, ł | plain o | plain e | {wziął} {wzięli} |
@@ -169,7 +169,7 @@ These are made with the tongue tip curled slightly **back** and **up**, lips pus
 | dż | dark **j**, as in jam | {dżem} {dżungla} {dżinsy} |
 **ż** and **rz** are one sound with two spellings, just like u and ó. {może} (maybe) and {morze} (sea) sound identical.
 # Mouth position
-Say English "sh". Now curl the tongue tip back a little and round your lips as if for "oo". Keep the tongue low and flat in the middle. That hollow sound is **sz**. Add voice and you have **ż**. Start with a t and you have **cz**.
+Say English "sh". Now curl the tongue tip back a little and round your lips as if for "oo". Keep the tongue low and flat in the middle. That hollow sound is **sz**. Add voice and you have **ż**. Start with a t and you have **cz**. Add voice to cz and you have **dż**.
 Syllable drill. Play each one slowly and copy it:
 {sza} {sze} {szy} {szo} {szu}
 {ża} {że} {ży} {żo} {żu}
@@ -212,7 +212,7 @@ Syllable drill. Play each one slowly and copy it:
 - dżungla = jungle
 ~ sok / szok
 ~ kasa / kasza
-~ cas / czas
+~ płacę / płaczę
 ~ zebra / żebra
 ~ nos / nosz
 
@@ -232,7 +232,7 @@ Before a vowel, the accent mark is replaced by the letter **i**. The i is not pr
 | zi + vowel | ź | {zielony} {ziemia} {zioło} |
 | ci + vowel | ć | {ciepło} {ciasto} {babcia} |
 | dzi + vowel | dź | {dzień} {dziecko} {dziadek} |
-| ni + vowel | ń | {nie} {niebo} {pani} |
+| ni + vowel | ń | {nie} {niebo} {Ania} |
 When si, zi, ci, dzi, ni come before a consonant or at the end, the consonant is soft and the i is also heard: {siła} {zima} {cicho} {dziki} {nic}.
 # Mouth position
 Smile. Put the tip of your tongue down behind your bottom teeth. Raise the middle of the tongue toward the roof of your mouth and say "sh". That bright sound is **ś**.
@@ -285,7 +285,7 @@ This is the hardest part of Polish pronunciation and the most rewarding. There a
 | n {pan} | | ń {pań} |
 **Hard:** tongue tip back, lips rounded, dark and hollow.
 **Soft:** tongue middle up, lips smiling, bright and hissy.
-If you only remember one trick: round your lips for the hard ones and smile for the soft ones.
+If you only remember one trick: round your lips for the hard ones and smile for the soft ones. A few entries in this table are sound samples, not real words.
 # Famous triplets
 - kasa = cash register
 - kasza = groats
@@ -309,7 +309,6 @@ Listen to each triplet at quarter speed and watch for the change in the middle.
 ~ ziarno / żarno
 ~ pan / pań
 ~ dzień / dżem
-~ ciało / czało
 ~ siny / szyny
 ~ kosi / koszy
 ~ Zosia / zorza
@@ -424,7 +423,6 @@ Use quarter speed on every word in this unit. Then half. Then full.
 - oszczędzać = to save (money)
 # prz, trz, krz, chrz
 - przepraszam = excuse me
-- proszę = please
 - przyjemność = pleasure
 - przez = through
 - przed = in front of
@@ -472,9 +470,9 @@ Play each step slowly and repeat it before moving on.
 {stko} ... {szystko} ... {wszystko}
 {chrzą} ... {chrząszcz}
 {kuję} ... {dziękuję}
-{cie} ... {widzenia} ... {do widzenia}
+{nia} ... {widzenia} ... {do widzenia}
 {dziesiąt} ... {pięćdziesiąt}
-{skie} ... {polskie} ... {po polsku}
+{sku} ... {polsku} ... {po polsku}
 
 ## s9 | Sounds | Stress and rhythm | 🥁 | 10
 # Second from the end

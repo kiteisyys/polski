@@ -5,17 +5,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # ---------------- G2P ----------------
 VOW = set('aeiouyóąę')
-SPELL = {'wifi': 'łifi', 'menu': 'meni', 'pizza': 'picca', 'jabłko': 'japko', 'jabłek': 'jabłek'}
+SPELL = {'wifi': 'łifi', 'pizza': 'picca', 'jabłko': 'japko', 'piętnaście': 'pietnaście', 'dziewiętnaście': 'dziewietnaście', 'pięćset': 'pieńcet'}
+FIXED = {'menu': ('mɛ.ˈni', 'meh-NEE')}
+ANTE = ('muzyk', 'matematyk', 'fizyk', 'ameryk', 'polityk', 'gramatyk', 'afryk', 'czterysta', 'osiemset', 'siedemset')
 AU = ('auto', 'restaur', 'sauna', 'pauz', 'laur')
 VOICED = {'b': 'p', 'd': 't', 'g': 'k', 'v': 'f', 'z': 's', 'Z': 'S', 'ʑ': 'ɕ', 'dz': 'ts', 'dZ': 'tS', 'dʑ': 'tɕ'}
 UNVOICED = {v: k for k, v in VOICED.items()}
 VL = set(UNVOICED) | {'x'}
 OBS = set(VOICED) | VL
 SON = {'m', 'n', 'ɲ', 'ŋ', 'l', 'r', 'j', 'w'}
+LIQ = {'r', 'l', 'w', 'j', 'v'}
 PV = {'a', 'e', 'i', 'o', 'u', 'y', 'ą', 'ę'}
 
 def tokens(w):
     w = SPELL.get(w, w)
+    if re.search(r'[^aeiouyóąę]ł$', w): w = w[:-1]
     au = any(a in w for a in AU)
     ph = []; rz = set(); i = 0; n = len(w)
     def nxt(k): return w[i + k] if i + k < n else ''
@@ -63,7 +67,7 @@ def tokens(w):
             elif nx in ('l', 'w'): out.append(base)
             else: out.append(p)
         else: out.append(p)
-    ph = out
+    ph = ['ŋ' if p == 'n' and k + 1 < len(out) and out[k + 1] in ('k', 'g') else p for k, p in enumerate(out)]
     # progressive devoicing of w / rz
     for k in range(1, len(ph)):
         if (ph[k] == 'v' or k in rz2) and ph[k - 1] in VL: ph[k] = VOICED[ph[k]]
@@ -86,9 +90,9 @@ def syllables(ph):
         run = list(range(a + 1, b)); k = len(run)
         if k <= 1: cut = a + 1
         elif k == 2 and ph[run[1]] == 'j': cut = a + 1
-        elif k >= 3: cut = b - 2 if (ph[b - 1] in SON and ph[b - 2] not in SON) else b - 1
+        elif k >= 3: cut = b - 2 if (ph[b - 1] in LIQ and ph[b - 2] not in SON) else b - 1
         elif ph[run[0]] in SON: cut = a + 2
-        elif ph[run[1]] in SON: cut = a + 1
+        elif ph[run[1]] in LIQ: cut = a + 1
         else: cut = a + 2
         bounds.append(cut)
     bounds.append(len(ph))
@@ -100,13 +104,15 @@ RESP = {'a': 'ah', 'e': 'eh', 'i': 'ee', 'o': 'oh', 'u': 'oo', 'y': 'ih', 'ą': 
 
 def stress_index(w, n):
     if n <= 1: return 0
-    if n >= 3 and (re.search(r'(yka|ika)$', w) or re.search(r'(liśmy|łyśmy|liście|łyście)$', w)): return n - 3
+    if n >= 3 and (any(w.startswith(a) for a in ANTE) or re.search(r'(liśmy|łyśmy|liście|łyście)$', w)): return n - 3
     return n - 2
 
 def word_pron(w, final_voiceless=True):
     w = w.lower()
-    ph = voice(tokens(w), final_voiceless)
-    ph = [p for k, p in enumerate(ph) if not (k and p == ph[k - 1] and len(p) > 1)]
+    if w in FIXED: return FIXED[w]
+    tk = tokens(w)
+    ph = voice(tk, final_voiceless and any(p in PV for p in tk))
+    ph = [p for k, p in enumerate(ph) if not (k and p == ph[k - 1] and p in ('dʑ', 'tɕ'))]
     syl = syllables(ph)
     has_v = any(p in PV for p in ph)
     st = stress_index(w, len(syl)) if has_v else -1

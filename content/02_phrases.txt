@@ -134,7 +134,7 @@ Polish has a formal and an informal register. With strangers, staff and older pe
 - dziewięć = 9
 - dziesięć = 10
 # Eleven to twenty
-The teens end in **-naście**. Listen to how the middle shrinks: {piętnaście} sounds like "pietnaście", and {sześćdziesiąt} squeezes too.
+The teens end in **-naście**. Listen to how the middle shrinks: {piętnaście} sounds like "pietnaście" and {dziewiętnaście} like "dziewietnaście".
 - jedenaście = 11
 - dwanaście = 12
 - trzynaście = 13
@@ -256,7 +256,8 @@ The currency is the {złoty}, with 100 {groszy}. The plural changes with the num
 - Poproszę pierogi. = Pierogi, please.
 - Poproszę żurek. = Żurek, please.
 - Poproszę to. = This one, please.
-- Poproszę jeszcze jedno. = One more, please.
+- Poproszę jeszcze jedno. = One more, please. ; for piwo, wino
+- Poproszę jeszcze jedną. = One more, please. ; for kawa, herbata
 - Poproszę rachunek. = The bill, please.
 - Poproszę menu. = The menu, please.
 # At the restaurant
@@ -403,7 +404,7 @@ The currency is the {złoty}, with 100 {groszy}. The plural changes with the num
 
 ## p8 | Survival | Hotel and shopping | 🛍️ | 25
 # Hotel
-- Mam rezerwację na nazwisko Krystal. = I have a reservation under the name Krystal.
+- Mam rezerwację na dwie noce. = I have a reservation for two nights.
 - Poproszę klucz. = The key, please.
 - pokój = room
 - pokój dwuosobowy = double room
@@ -554,3 +555,59 @@ The currency is the {złoty}, with 100 {groszy}. The plural changes with the num
 - Tak, pierwszy raz. = Yes, the first time.
 - Gdzie się pani nauczyła polskiego? = Where did you learn Polish? ; to a woman
 - W samolocie! = On the plane!
+
+## p11 | Survival | Stations, signs, and the clock | 🚉 | 20
+# The 24-hour clock
+Timetables use the 24-hour clock. Hours are feminine ordinal numbers: {pierwsza} is "the first (hour)", so one o'clock. After {o} (at) the ending changes to **-ej**: {o pierwszej}.
+- pierwsza = 1:00
+- druga = 2:00
+- trzecia = 3:00
+- czwarta = 4:00
+- piąta = 5:00
+- szósta = 6:00
+- siódma = 7:00
+- ósma = 8:00
+- dziewiąta = 9:00
+- dziesiąta = 10:00
+- jedenasta = 11:00
+- dwunasta = 12:00
+- trzynasta = 13:00
+- czternasta = 14:00
+- osiemnasta = 18:00
+- dwudziesta = 20:00
+- dwudziesta druga = 22:00
+- o czternastej trzydzieści = at 14:30
+- o siódmej piętnaście = at 7:15
+- o dwudziestej = at 20:00
+- Pociąg odjeżdża o dziewiątej czterdzieści. = The train leaves at 9:40.
+# Signs at the station
+- odjazdy = departures
+- przyjazdy = arrivals
+- peron = platform
+- tor = track
+- kasa = ticket office
+- opóźniony = delayed
+- wagon = carriage
+- miejsce = seat, place
+- bagaż = luggage
+- odprawa = check-in
+- nieczynne = out of order
+- wolne = vacant
+- zajęte = occupied
+- damska = ladies' (toilet), often marked with a circle
+- męska = men's (toilet), often marked with a triangle
+- informacja = information
+- wyjście awaryjne = emergency exit
+- Pociąg jest opóźniony. = The train is delayed.
+- Peron trzeci, tor drugi. = Platform three, track two.
+# Handy questions
+- Czy jest wifi? = Is there wifi?
+- Czy są wolne miejsca? = Are there free seats?
+- Czy ma pan bilety? = Do you have tickets? ; to a man
+- Czy ma pani mapę? = Do you have a map? ; to a woman
+- Słucham? = Pardon? / Yes? (also how people answer the phone)
+- Jestem uczulona na orzechy. = I am allergic to nuts. ; said by a woman
+- Numer alarmowy to sto dwanaście. = The emergency number is 112.
+~ pierwsza / pierwszej
+~ wolne / wolny
+~ dziewiąta / dziesiąta

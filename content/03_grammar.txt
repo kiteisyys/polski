@@ -82,7 +82,7 @@ The adjective takes a different ending for each gender. Masculine **-y** or **-i
 - piękna pogoda = beautiful weather
 - mały problem = a small problem
 - duża pizza = a large pizza
-# this and that
+# this, my, one
 | Masculine | Feminine | Neuter |
 | {ten} | {ta} | {to} |
 | {ten dom} | {ta ulica} | {to miasto} |
@@ -114,7 +114,7 @@ Polish has only one present tense. {Czytam} means "I read", "I am reading" and "
 | my | {mamy} | {czytamy} | {rozumiemy} |
 | wy | {macie} | {czytacie} | {rozumiecie} |
 | oni | {mają} | {czytają} | {rozumieją} |
-Also in this family: {znać} (know a person or place), {mieszkać} (live), {szukać} (look for), {czekać} (wait), {pytać} (ask), {kochać} (love), {przepraszać} (apologize), {jeść} → {jem} (eat), {wiedzieć} → {wiem} (know a fact).
+Also in this family: {znać} (know a person or place), {mieszkać} (live), {szukać} (look for), {czekać} (wait), {pytać} (ask), {kochać} (love), {przepraszać} (apologize), {jeść} → {jem} (eat), {wiedzieć} → {wiem} (know a fact). These last two are irregular in the they-form: {jedzą}, {wiedzą}.
 # Family 2: -ę, -isz or -ysz
 | Person | mówić (speak) | lubić (like) | robić (do) |
 | ja | {mówię} | {lubię} | {robię} |
@@ -137,7 +137,7 @@ Verbs ending in **-ować** always go -uję, -ujesz, -uje.
 # The pattern across all families
 | Person | Ending | Tip |
 | ja | -m or -ę | {mam} {lubię} {chcę} |
-| ty | -sz | always, no exceptions |
+| ty | -sz | always (only {jesteś} differs) |
 | on, ona | drop the -sz | {masz} → {ma} |
 | my | -my | he-form + my |
 | wy | -cie | he-form + cie |
@@ -300,13 +300,13 @@ So the only everyday change is feminine **-a → -ę**. Remember that final ę s
 - Idę na kawę. = I'm going for a coffee.
 - Dziękuję za pomoc. = Thank you for the help.
 # Accusative after motion
-{na} and {w} take the accusative when there is movement toward something: {Idę na pocztę} (I'm going to the post office), {Jadę na lotnisko} (I'm going to the airport), {w sobotę} (on Saturday), {w lewo} (to the left).
-? Poproszę ___. (kawa) :: kawę | kawa | kawy ;; feminine -a → -ę
+{na} and {w} take the accusative when there is movement toward something: {Idę na pocztę} (I'm going to the post office), {Jadę na lotnisko} (I'm going to the airport), {w lewo} (to the left). Days of the week also take it: {w sobotę} (on Saturday).
+? Poproszę ___. (kawa) :: kawę | kawa | kawą ;; feminine -a → -ę
 ? Poproszę ___. (herbata) :: herbatę | herbata | herbatą ;; feminine -a → -ę
-? Poproszę ___. (piwo) :: piwo | piwę | piwa ;; neuter does not change
+? Poproszę ___. (piwo) :: piwo | piwę | piwem ;; neuter does not change
 ? Mam ___. (bilet) :: bilet | bileta | biletę ;; masculine thing does not change
 ? Mam ___. (brat) :: brata | brat | bratę ;; masculine person adds -a
-? Lubię ___. (zupa) :: zupę | zupa | zupy ;; feminine -a → -ę
+? Lubię ___. (zupa) :: zupę | zupa | zupą ;; feminine -a → -ę
 ? Poproszę ___ kawę. (czarna) :: czarną | czarna | czarne ;; feminine adjective -a → -ą
 ? Piję ___. (woda) :: wodę | woda | wodą ;; feminine -a → -ę
 ? Mam ___. (rezerwacja) :: rezerwację | rezerwacja | rezerwacji ;; feminine -a → -ę
@@ -408,7 +408,7 @@ Most nouns take **-e**, and the consonant before it softens. This softening is t
 | {ulica} | {na ulicy} | -y |
 | {Wrocław} | {we Wrocławiu} | soft ending -iu |
 | {Poznań} | {w Poznaniu} | soft ending -iu |
-Rule of thumb: hard consonant → soften + **e**. After k, g, ch and soft sounds, masculine and neuter take **-u**, feminine takes **-i** or **-y**.
+Rule of thumb: hard consonant → soften + **e**. After k, g, ch, masculine and neuter take **-u**, while feminine changes k → ce, g → dze, ch → sze ({Polska} → {w Polsce}). After soft and hushing sounds (c, cz, sz, ż, rz, l, j), masculine and neuter take **-u** and feminine takes **-i** or **-y**.
 # w or na
 {w} is "inside": {w hotelu}, {w sklepie}, {w Polsce}. {na} is "on" or for open places and events: {na lotnisku} (at the airport), {na dworcu} (at the station), {na rynku} (on the square), {na ulicy} (on the street), {na koncercie} (at a concert), {na wakacjach} (on vacation).
 # Sentences
@@ -548,10 +548,10 @@ When you address someone directly, feminine names in -a change to **-o**, and ma
 - Proszę pani! = Excuse me, ma'am!
 - Szanowni Państwo! = Ladies and gentlemen!
 ? Dziękuję ___. // Thank you (informal). :: ci | ty | cię ;; dziękować takes the dative: ci
-? Miło ___. // Nice to meet you. :: mi | ja | mnie ;; dative: pleasant to me
+? Miło ___. // Nice to meet you. :: mi | ja | mną ;; dative: pleasant to me
 ? Kocham ___. // I love you. :: cię | ci | ty ;; direct object → accusative: cię
 ? Chodź ze ___. // Come with me. :: mną | mnie | mi ;; z (with) + instrumental
-? Zimno ___. // I'm cold. :: mi | mnie | ja ;; feelings use the dative
+? Zimno ___. // I'm cold. :: mi | mną | ja ;; feelings use the dative
 ? To jest dla ___. // This is for you. :: ciebie | ci | ty ;; dla + genitive, long form after a preposition
 ? ___, gdzie jesteś? // Mom, where are you? :: Mamo | Mama | Mamę ;; vocative: -a → -o
 
@@ -561,7 +561,8 @@ Take the infinitive, drop **-ć**, add **-ł** plus a gender ending plus a perso
 | Person | Man says | Woman says |
 | ja | {byłem} | {byłam} |
 | ty | {byłeś} | {byłaś} |
-| on, ona, ono | {był} | {była} / {było} |
+| on, ona | {był} | {była} |
+| ono (it) | {było} | {było} |
 | my | {byliśmy} | {byłyśmy} |
 | wy | {byliście} | {byłyście} |
 | oni, one | {byli} | {były} |
@@ -718,7 +719,7 @@ These take an infinitive, just like English.
 - Trzeba czekać. = One has to wait.
 - Warto zobaczyć. = It's worth seeing.
 - Nie wolno. = It's not allowed.
-? Jutro ___ w Krakowie. // Tomorrow I will be in Kraków. :: będę | byłam | jestem ;; future of być: będę
+? Jutro ___ w Krakowie. // Tomorrow I will be in Kraków. :: będę | byłam | będzie ;; future of być: będę
 ? Krystal says politely: ___ kawę. // I would like a coffee. :: Chciałabym | Chciałbym | Chcesz ;; A woman says chciałabym.
 ? ___ iść. // I have to go. :: Muszę | Mogę | Umiem ;; musieć = must
 ? Czy ___ zapłacić kartą? // Can I pay by card? :: mogę | muszę | chcę ;; móc = can
@@ -766,7 +767,7 @@ This is strange but regular.
 **1** takes the singular: {jedno piwo}, {jedna kawa}, {jeden bilet}.
 **2, 3, 4** take the normal plural: {dwa piwa}, {trzy kawy}, {cztery bilety}.
 **5 and up** take the genitive plural: {pięć piw}, {pięć kaw}, {pięć biletów}.
-The same again for 22 to 24 (plural), 25 to 31 (genitive plural), and so on.
+The teens 12 to 14 and numbers ending in 1 like 21 also take the genitive plural. Then 22 to 24 take the plural again, 25 to 31 the genitive plural, and so on.
 | 1 | 2 to 4 | 5 and up |
 | {jedno piwo} | {dwa piwa} | {pięć piw} |
 | {jedna kawa} | {dwie kawy} | {pięć kaw} |
@@ -823,7 +824,7 @@ Before a word starting with a difficult cluster, {w} and {z} grow an e: {we Wroc
 | your (informal) | {twój} | {twoja} | {twoje} |
 | our | {nasz} | {nasza} | {nasze} |
 | your (plural) | {wasz} | {wasza} | {wasze} |
-{jego} (his), {jej} (her) and {ich} (their) never change. For formal "your", say {pana} or {pani} after the noun: {paszport pana} (your passport, sir).
+{jego} (his), {jej} (her) and {ich} (their) never change. For formal "your", say {pana} or {pani} after the noun: {pana paszport} (your passport, sir).
 - mój mąż = my husband
 - moja walizka = my suitcase
 - moje imię = my first name

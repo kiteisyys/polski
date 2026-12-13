@@ -8,7 +8,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;paddin
 .top h1{font-size:18px;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .back{width:40px;height:40px;border-radius:12px;font-size:22px;background:var(--card);border:1px solid var(--line)}
 .speed{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.speed button{padding:7px 11px;font-weight:700;font-size:14px;color:var(--mute);min-width:42px}
+.speed button{padding:10px 12px;font-weight:700;font-size:14px;color:var(--mute);min-width:42px}
 .speed button.on{background:var(--red);color:#fff}
 main{flex:1;padding:14px 14px 96px}
 .nav{position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center}
@@ -38,13 +38,13 @@ h3.sec{margin:22px 4px 8px;font-size:14px;letter-spacing:.08em;text-transform:up
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
 .card h2{margin:0 0 8px;font-size:21px}
 .card p{margin:8px 0}
-.chip{display:inline-block;background:var(--blue-bg);color:var(--blue);font-weight:700;border-radius:9px;padding:1px 8px;margin:2px 1px;line-height:1.5}
+.chip{display:inline-block;background:var(--blue-bg);color:var(--blue);font-weight:700;border-radius:10px;padding:6px 11px;margin:3px 2px;line-height:1.4}
 .chip:active,.chip.playing{background:var(--blue);color:#fff}
 .item{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:7px 0;background:var(--bg)}
 .item.playing{border-color:var(--blue);background:var(--blue-bg)}
 .item .tx{flex:1;min-width:0}.item .pl{font-weight:800;font-size:18px;color:var(--ink);display:block}
 .item .en{color:var(--mute);font-size:15px;display:block}.item .nt{color:var(--gold);font-size:13px;display:block}
-.item .more{flex:none;width:38px;height:38px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:800;color:var(--blue)}
+.item .more{flex:none;width:46px;height:46px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:800;color:var(--blue)}
 .tw{overflow-x:auto;margin:10px -4px}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
@@ -100,3 +100,5 @@ input.search{width:100%;padding:13px 14px;border-radius:14px;border:2px solid va
 .grid button small{display:block;font-size:11px;color:var(--mute);font-weight:600}
 .legend{font-size:14px;color:var(--mute)}
 .done-emoji{font-size:72px;margin:20px 0 0}
+
+td .chip{padding:5px 8px;margin:2px 1px}

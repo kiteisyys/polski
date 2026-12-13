@@ -81,13 +81,13 @@ function blockHTML(b) {
   return '';
 }
 const TIPS = [[/szcz/, 'szcz', 'sz + cz, like "fre<b>sh ch</b>eese" said fast'], [/prz/, 'prz', '"psh": after p the rz turns into sz'], [/trz/, 'trz', '"tsh": t + sz'], [/krz/, 'krz', '"ksh": k + sz'], [/chrz/, 'chrz', '"kh-sh": ch + sz'],
-[/sz/, 'sz', 'dark "sh": tongue tip back, lips rounded'], [/cz/, 'cz', 'dark "ch": tongue tip back, lips rounded'], [/rz|ż/, 'ż / rz', 'dark "zh" like the s in measure. ż and rz are the same sound'], [/dż/, 'dż', 'dark "j" as in jam'],
-[/ś|si/, 'ś / si', 'bright "sh\'": smile, middle of tongue up'], [/ć|ci/, 'ć / ci', 'bright "ch\'": smile, middle of tongue up'], [/ź|zi/, 'ź / zi', 'bright "zh\'": smile, middle of tongue up'], [/dź|dzi/, 'dź / dzi', 'bright "j\'": smile, middle of tongue up'], [/ń|ni/, 'ń / ni', '"ny" as in canyon'],
+[/sz/, 'sz', 'dark "sh": tongue tip back, lips rounded'], [/cz/, 'cz', 'dark "ch": tongue tip back, lips rounded'], [/(?<![ptk]|ch)rz|ż/, 'ż / rz', 'dark "zh" like the s in measure. ż and rz are the same sound'], [/dż/, 'dż', 'dark "j" as in jam'],
+[/ś|si/, 'ś / si', 'bright "sh\'": smile, middle of tongue up'], [/ć|ci/, 'ć / ci', 'bright "ch\'": smile, middle of tongue up'], [/ź|(?<!d)zi/, 'ź / zi', 'bright "zh\'": smile, middle of tongue up'], [/dź|dzi/, 'dź / dzi', 'bright "j\'": smile, middle of tongue up'], [/ń|ni/, 'ń / ni', '"ny" as in canyon'],
 [/ł/, 'ł', 'English w'], [/w/, 'w', 'English v (f at the end of a word or next to a voiceless sound)'], [/ch|h/, 'ch / h', 'rough h, like Scottish "loch"'], [/c(?![hiz])/, 'c', '"ts" as in cats'], [/j/, 'j', 'English y'], [/ó/, 'ó', '"oo", same as u'], [/y/, 'y', 'short "i" as in bit, tongue pulled back'], [/ą/, 'ą', 'nasal "o". Before a consonant it becomes om / on'], [/ę/, 'ę', 'nasal "e". At the end of a word, plain e'], [/[bdgzż]$|rz$|dź$/, 'last letter', 'voiced consonants go voiceless at the end: b→p, d→t, g→k, z→s, ż/rz→sz']];
 function respHTML(r) { return esc(r).replace(/[A-Z][A-Z'ⁿ]+/g, m => `<u>${m}</u>`); }
 
 /* ---------- pronunciation sheet ---------- */
-function openSheet(text, en, extra) {
+function openSheet(text, en, extra, parent) {
   const k = norm(text), pr = D.pron[k] || ['', ''];
   const words = (text.match(WORD) || []);
   const multi = words.length > 1;
@@ -95,14 +95,14 @@ function openSheet(text, en, extra) {
   const lexOf = w => D.lex[w.toLowerCase()] || '';
   const h = `<div class="sheetbg" data-act="closesheet"><div class="sheet">
   <button class="x" data-act="closesheet">✕</button>
-  ${extra ? `<div class="tip">${extra}</div>` : ''}
-  <div class="bigpl">${multi ? text.replace(WORD, w => `<button data-info="${w}">${w}</button>`) : esc(text)}</div>
+  ${parent ? `<button class="pill" data-info="${esc(parent[0])}" data-en="${esc(parent[1])}">‹ ${esc(parent[0].length > 26 ? parent[0].slice(0, 26) + '…' : parent[0])}</button>` : ''}${extra ? `<div class="tip">${extra}</div>` : ''}
+  <div class="bigpl">${multi ? text.replace(WORD, w => `<button data-info="${w}" data-parent="${esc(text)}" data-pen="${esc(en || '')}">${w}</button>`) : esc(text)}</div>
   <div class="sub">${esc(en || lexOf(k) || '')}</div>
   ${has(k) ? `<div class="plays"><button data-p="${esc(text)}" data-s="1">▶ Normal</button><button data-p="${esc(text)}" data-s="0.5">🐢 Half</button><button data-p="${esc(text)}" data-s="0.25">🐌 Quarter</button></div>` : ''}
   <div class="lbl">Say it like (English-style)</div><div class="resp">${respHTML(pr[1])}</div>
-  <div class="legend">CAPITALS = stressed syllable · sh' ch' zh' j' = soft, smiling · ⁿ = through the nose · kh = rough h</div>
+  <div class="legend">CAPITALS = stressed syllable · sh' ch' zh' j' = soft, smiling · ⁿ = through the nose · kh = rough h · oh = short o as in "more", no glide · ih = i as in "bit"</div>
   <div class="lbl">IPA</div><div class="ipa">/${esc(pr[0])}/</div>
-  ${multi ? `<div class="lbl">Word by word (tap a word)</div>` + words.map(w => { const p = D.pron[w.toLowerCase()] || ['', '']; return `<div class="wrow"><div><b>${esc(w)}</b> <span class="r">${esc(p[1])}</span><small>${esc(lexOf(w))}</small></div>${has(w) ? `<button data-p="${esc(w)}" data-s="0.5">🐢</button>` : ''}</div>`; }).join('') : ''}
+  ${multi ? `<div class="lbl">Word by word (tap a word)</div>` + words.map(w => { const p = D.pron[w.toLowerCase()] || ['', '']; return `<div class="wrow"><div><b>${esc(w)}</b> <span class="r">${esc(p[1])}</span><small>${esc(lexOf(w))}</small></div>${has(w) ? `<button data-p="${esc(w)}" data-s="0.5">🐢</button><button data-p="${esc(w)}" data-s="0.25" style="margin-left:0">🐌</button>` : ''}</div>`; }).join('') : ''}
   ${tips.length ? `<div class="lbl">Tricky bits in here</div>` + tips.map(t => `<div class="tip"><b>${t[1]}</b> — ${t[2]}</div>`).join('') : ''}
   </div></div>`;
   closeSheet(); document.body.insertAdjacentHTML('beforeend', h);
@@ -117,6 +117,7 @@ function navHTML() { return `<nav class="nav"><div>${[['home', '🏠', 'Learn'],
 function shell(title, body, opts = {}) {
   app.innerHTML = `<div class="top">${opts.back ? '<button class="back" data-act="back" aria-label="Back">‹</button>' : ''}<h1>${title}</h1>${speedHTML()}</div><main>${body}</main>${opts.foot || navHTML()}`;
   if (!opts.keep) window.scrollTo(0, 0);
+  document.querySelectorAll('.tw').forEach(t => { if (t.scrollWidth > t.clientWidth + 4) t.insertAdjacentHTML('beforebegin', '<div class="legend" style="text-align:right">swipe table →</div>'); });
 }
 function go(v, push = true) { view = v; if (push) history.pushState(v, ''); render(); }
 window.addEventListener('popstate', e => { if ($('.sheetbg')) { closeSheet(); history.pushState(view, ''); return; } view = e.state || { name: 'home' }; if (['home', 'say', 'ear', 'look'].includes(view.name)) tab = view.name; render(); });
@@ -151,10 +152,12 @@ function vUnit() {
 /* ---------- quiz session ---------- */
 function distract(pool, item, field, n) {
   const out = [], seen = new Set([item[field], item.en]);
-  for (const x of shuffle(pool)) { if (!seen.has(x[field]) && x.en !== item.en && x.pl !== item.pl) { seen.add(x[field]); out.push(x[field]); if (out.length === n) break; } }
+  const wc = z => z.split(' ').length, tw = wc(item[field]);
+  for (const x of shuffle(pool).sort((a, b) => Math.abs(wc(a[field]) - tw) - Math.abs(wc(b[field]) - tw))) { if (!seen.has(x[field]) && x.en !== item.en && x.pl !== item.pl) { seen.add(x[field]); out.push(x[field]); if (out.length === n) break; } }
   return out;
 }
 function buildSession(u, items) {
+  if (u && items.length < 8) { const prev = ALL.filter(x => U.findIndex(z => z.id === x.u) < U.indexOf(u)); items = items.concat(shuffle(prev.length >= 8 ? prev : ALL).slice(0, 10 - items.length)); }
   const pool = items.length >= 6 ? items : items.concat(shuffle(ALL).slice(0, 12));
   const qs = [];
   if (u) {
@@ -165,7 +168,7 @@ function buildSession(u, items) {
   shuffle(items).slice(0, want).forEach((it, j) => {
     const words = it.pl.match(WORD) || [], t = j % 5;
     if (t === 3 && words.length >= 3 && words.length <= 7) {
-      const extra = shuffle(ALL.flatMap(x => x.pl.match(WORD) || [])).filter(w => !words.includes(w)).slice(0, 2);
+      const extra = shuffle(ALL.flatMap(x => x.pl.match(WORD) || [])).filter(w => !words.includes(w) && !/^pan/i.test(w)).slice(0, 2);
       qs.push({ k: 'build', label: 'Build the sentence', prompt: it.en, tiles: shuffle(words.concat(extra)), ans: words.join(' '), audio: it.pl, item: it });
     } else if (t === 0 && has(it.pl)) qs.push({ k: 'listen', label: 'What does this mean?', audio: it.pl, opts: shuffle([it.en, ...distract(pool, it, 'en', 2)]), ans: it.en, item: it, show: it.pl });
     else if (t === 1 || t === 3) qs.push({ k: 'mc', label: 'How do you say it?', prompt: it.en, opts: shuffle([it.pl, ...distract(pool, it, 'pl', 2)]), ans: it.pl, audio: it.pl, item: it });
@@ -191,7 +194,7 @@ function vQuiz() {
 }
 function check() {
   const q = sess.qs[sess.i]; if (sess.answered) return; let ok;
-  if (q.k === 'build') ok = sess.built.map(j => q.tiles[j]).join(' ').toLowerCase() === q.ans.toLowerCase();
+  if (q.k === 'build') { const srt = a => a.map(x => x.toLowerCase()).sort().join(' '); ok = srt(sess.built.map(j => q.tiles[j])) === srt(q.ans.split(' ')); }
   else ok = q.opts[sess.sel] === q.ans;
   finishQ(ok);
 }
@@ -240,10 +243,11 @@ function vSay() {
   <div class="card"><div class="flash" ${gym.rev ? 'style="min-height:110px"' : ''}><div class="w">${esc(b.pl)}</div><p class="sub">${esc(b.en)}</p>${gym.rev ? '' : '<p class="legend">1. Say it out loud. 2. Reveal. 3. Copy the slow voice.</p>'}</div>`;
   if (gym.rev) h += `<div class="lbl">Say it like</div><div class="resp">${respHTML(pr[1])}</div><div class="lbl">IPA</div><div class="ipa">/${esc(pr[0])}/</div>
   <div class="plays"><button data-p="${esc(b.pl)}" data-s="0.25">🐌 Quarter</button><button data-p="${esc(b.pl)}" data-s="0.5">🐢 Half</button><button data-p="${esc(b.pl)}" data-s="1">▶ Normal</button></div>
+  <div class="row2" style="margin-bottom:12px"><button class="btn ghost" data-act="gymagain">🔁 Again later</button><button class="btn green" data-act="gymok">✅ Nailed it</button></div>
   ${tips.map(t => `<div class="tip"><b>${t[1]}</b> — ${t[2]}</div>`).join('')}<div class="legend">sh' ch' zh' j' = soft, smiling · ⁿ = nasal · kh = rough h · <button class="chip" data-info="${esc(b.pl)}" data-en="${esc(b.en)}">more</button></div>`;
   h += `</div>`;
-  h += gym.rev ? `<div class="row2"><button class="btn ghost" data-act="gymagain">🔁 Again later</button><button class="btn green" data-act="gymok">✅ Nailed it</button></div>` : `<button class="btn" data-act="gymreveal">Reveal how to say it</button><button class="btn ghost" data-p="${esc(b.pl)}" data-s="1">🔊 Just let me hear it</button>`;
-  h += `<p class="legend center" style="margin-top:14px">Nailed ${S.gym.ok} · practicing ${S.gym.again}</p>`;
+  h += gym.rev ? '' : `<button class="btn" data-act="gymreveal">Reveal how to say it</button><button class="btn ghost" data-p="${esc(b.pl)}" data-s="1">🔊 Just let me hear it</button>`;
+  h += `<p class="legend center" style="margin-top:14px">Nailed ${S.gym.ok} · marked again ${S.gym.again}</p>`;
   shell('Say it', h, { keep: gym.rev });
   $('.speed').style.display = 'none';
 }
@@ -251,7 +255,7 @@ function vSay() {
 /* ---------- Ear trainer ---------- */
 const PAIRS = U.flatMap(u => u.pairs);
 let ear = { cur: null, ans: null, picked: null };
-function earNext() { ear.cur = PAIRS[Math.random() * PAIRS.length | 0]; ear.ans = ear.cur[Math.random() * ear.cur.length | 0]; ear.picked = null; }
+function earNext() { let c; do { c = PAIRS[Math.random() * PAIRS.length | 0]; } while (c === ear.cur && PAIRS.length > 1); ear.cur = c; ear.ans = ear.cur[Math.random() * ear.cur.length | 0]; ear.picked = null; }
 function vEar() {
   tab = 'ear'; if (!ear.cur) earNext();
   const d = ear.picked != null;
@@ -291,7 +295,7 @@ document.addEventListener('input', e => { if (e.target.id === 'q') { lookQ = e.t
 document.addEventListener('click', e => {
   const t = e.target; let b;
   if (longFired) { longFired = false; return; }
-  if ((b = t.closest('[data-info]'))) { e.stopPropagation(); openSheet(b.dataset.info, b.dataset.en || ''); return; }
+  if ((b = t.closest('[data-info]'))) { e.stopPropagation(); const par = b.dataset.parent; openSheet(b.dataset.info, b.dataset.en || '', '', par ? [par, b.dataset.pen] : null); if (par) play(b.dataset.info, 0.5); return; }
   if ((b = t.closest('[data-p]'))) { play(b.dataset.p, +(b.dataset.s || 1), b.classList.contains('big-play') ? null : b); return; }
   if ((b = t.closest('.chip[data-k]'))) { if (!play(b.dataset.k, null, b) && !A.err && A.ready) openSheet(b.dataset.k, ''); return; }
   if ((b = t.closest('.item[data-k]'))) { play(b.dataset.k, null, b); return; }
