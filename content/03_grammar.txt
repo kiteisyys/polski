@@ -1,0 +1,853 @@
+## g1 | Grammar | How Polish works: the big picture | 🗺️ | 15
+# What is different from English
+**No articles.** There is no "a" or "the". {kawa} means coffee, a coffee, or the coffee.
+**Pronouns are optional.** The verb ending already says who. {Jestem} means "I am". You only add {ja} for emphasis.
+**Nouns have gender.** Masculine, feminine or neuter. Adjectives must match.
+**Nouns change their endings.** These are the seven cases. English does this only in "he / him / his". Polish does it to every noun.
+**Verbs come in pairs.** One for ongoing action, one for completed action. This is called aspect.
+**Word order is flexible.** Because endings show who does what, words can move around for emphasis.
+It sounds like a lot. But for a first trip you need only a few patterns, and they repeat constantly.
+# Your 14-hour plan
+Do the Sounds section first, all of it. Pronunciation is half the battle and it makes everything else stick.
+Then alternate: one Survival unit, one Grammar unit. Use the Say It game between units to rest your brain.
+You do not need to memorize the tables. Read them, tap the examples, do the quiz, and move on. The Review button brings back what you missed.
+
+## g2 | Grammar | I, you, and the verb to be | 🧍 | 20
+# Pronouns
+| Polish | English | Listen |
+| ja | I | {ja} |
+| ty | you (one person, informal) | {ty} |
+| on | he | {on} |
+| ona | she | {ona} |
+| ono | it | {ono} |
+| my | we | {my} |
+| wy | you (several people) | {wy} |
+| oni | they (group with at least one man) | {oni} |
+| one | they (no men in the group) | {one} |
+# być: to be
+| Person | Form | Listen |
+| ja | jestem | {jestem} |
+| ty | jesteś | {jesteś} |
+| on, ona, ono | jest | {jest} |
+| my | jesteśmy | {jesteśmy} |
+| wy | jesteście | {jesteście} |
+| oni, one | są | {są} |
+- Jestem Krystal. = I am Krystal.
+- Jestem w Polsce. = I am in Poland.
+- Jesteś miły. = You are nice. ; to a man
+- Jesteś miła. = You are nice. ; to a woman
+- On jest wysoki. = He is tall.
+- Ona jest z Polski. = She is from Poland.
+- To jest dobre. = This is good.
+- Jesteśmy w hotelu. = We are in the hotel.
+- Jesteście gotowi? = Are you (all) ready?
+- Oni są tutaj. = They are here.
+- Gdzie jesteś? = Where are you?
+# Formal you: pan and pani
+With strangers you do not say {ty}. You say {pan} (sir) or {pani} (ma'am) and use the **he/she form** of the verb, as if talking about the person.
+- Czy pan jest z Polski? = Are you from Poland? ; to a man
+- Czy pani jest z Polski? = Are you from Poland? ; to a woman
+- Jak się pan ma? = How are you? ; to a man
+- Czy państwo są razem? = Are you (ladies and gentlemen) together?
+? Ja ___ Krystal. // I am Krystal. :: jestem | jest | jesteś ;; ja → jestem
+? Ty ___ z Polski? // Are you from Poland? :: jesteś | jestem | są ;; ty → jesteś
+? Ona ___ w hotelu. // She is in the hotel. :: jest | są | jesteś ;; on/ona/ono → jest
+? My ___ w Krakowie. // We are in Kraków. :: jesteśmy | jesteście | jestem ;; my → jesteśmy
+? Oni ___ tutaj. // They are here. :: są | jest | jesteśmy ;; oni → są
+? Czy pani ___ z Ameryki? // Are you from America, ma'am? :: jest | jesteś | jestem ;; Formal you uses the she-form: jest.
+
+## g3 | Grammar | Gender: he-words, she-words, it-words | 🚻 | 20
+# Look at the last letter
+You can usually tell the gender from how the word ends in its dictionary form.
+| Gender | Typical ending | Examples |
+| Masculine | a consonant | {dom} {stół} {pies} {brat} {telefon} |
+| Feminine | -a (sometimes -i) | {kawa} {woda} {mama} {ulica} {pani} |
+| Neuter | -o, -e, -ę, -um | {okno} {piwo} {morze} {imię} {muzeum} |
+A few traps: {mężczyzna} (man), {tata} (dad) and {kolega} (male friend) end in -a but are masculine. {noc} (night), {rzecz} (thing) and {sól} (salt) end in a consonant but are feminine.
+# Adjectives agree
+The adjective takes a different ending for each gender. Masculine **-y** or **-i**, feminine **-a**, neuter **-e**.
+| Masculine | Feminine | Neuter |
+| {dobry dom} | {dobra kawa} | {dobre piwo} |
+| {nowy telefon} | {nowa książka} | {nowe okno} |
+| {duży pies} | {duża ulica} | {duże miasto} |
+| {polski chleb} | {polska wódka} | {polskie wino} |
+| {tani hotel} | {tania restauracja} | {tanie mieszkanie} |
+- dobry dzień = a good day
+- dobra kawa = good coffee
+- dobre wino = good wine
+- zimne piwo = cold beer
+- gorąca herbata = hot tea
+- stare miasto = old town
+- nowy rok = new year
+- piękna pogoda = beautiful weather
+- mały problem = a small problem
+- duża pizza = a large pizza
+# this and that
+| Masculine | Feminine | Neuter |
+| {ten} | {ta} | {to} |
+| {ten dom} | {ta ulica} | {to miasto} |
+| {mój mąż} | {moja mama} | {moje dziecko} |
+| {twój telefon} | {twoja kawa} | {twoje imię} |
+| {jeden bilet} | {jedna kawa} | {jedno piwo} |
+- Ten hotel jest drogi. = This hotel is expensive.
+- Ta kawa jest dobra. = This coffee is good.
+- To piwo jest zimne. = This beer is cold.
+- To jest mój mąż. = This is my husband.
+- To jest moja walizka. = This is my suitcase.
+? ___ kawa (good coffee) :: dobra | dobry | dobre ;; kawa ends in -a → feminine → dobra
+? ___ piwo (cold beer) :: zimne | zimny | zimna ;; piwo ends in -o → neuter → zimne
+? ___ hotel (new hotel) :: nowy | nowa | nowe ;; hotel ends in a consonant → masculine → nowy
+? ___ ulica (this street) :: ta | ten | to ;; ulica is feminine → ta
+? ___ miasto (this city) :: to | ten | ta ;; miasto is neuter → to
+? ___ bilet (one ticket) :: jeden | jedna | jedno ;; bilet is masculine → jeden
+? ___ herbata (my tea) :: moja | mój | moje ;; herbata is feminine → moja
+? Which word is feminine? :: noc | dom | okno ;; noc (night) is a feminine word ending in a consonant.
+
+## g4 | Grammar | Present tense: three verb families | 🏃 | 30
+# One present tense
+Polish has only one present tense. {Czytam} means "I read", "I am reading" and "I do read". Verbs fall into three families by their I and you endings.
+# Family 1: -m, -sz
+| Person | mieć (have) | czytać (read) | rozumieć (understand) |
+| ja | {mam} | {czytam} | {rozumiem} |
+| ty | {masz} | {czytasz} | {rozumiesz} |
+| on, ona | {ma} | {czyta} | {rozumie} |
+| my | {mamy} | {czytamy} | {rozumiemy} |
+| wy | {macie} | {czytacie} | {rozumiecie} |
+| oni | {mają} | {czytają} | {rozumieją} |
+Also in this family: {znać} (know a person or place), {mieszkać} (live), {szukać} (look for), {czekać} (wait), {pytać} (ask), {kochać} (love), {przepraszać} (apologize), {jeść} → {jem} (eat), {wiedzieć} → {wiem} (know a fact).
+# Family 2: -ę, -isz or -ysz
+| Person | mówić (speak) | lubić (like) | robić (do) |
+| ja | {mówię} | {lubię} | {robię} |
+| ty | {mówisz} | {lubisz} | {robisz} |
+| on, ona | {mówi} | {lubi} | {robi} |
+| my | {mówimy} | {lubimy} | {robimy} |
+| wy | {mówicie} | {lubicie} | {robicie} |
+| oni | {mówią} | {lubią} | {robią} |
+Also: {widzieć} → {widzę} (see), {płacić} → {płacę} (pay), {uczyć się} → {uczę się} (learn), {słyszeć} → {słyszę} (hear), {myśleć} → {myślę} (think), {prosić} → {proszę} (ask for).
+# Family 3: -ę, -esz
+| Person | pisać (write) | chcieć (want) | móc (can) |
+| ja | {piszę} | {chcę} | {mogę} |
+| ty | {piszesz} | {chcesz} | {możesz} |
+| on, ona | {pisze} | {chce} | {może} |
+| my | {piszemy} | {chcemy} | {możemy} |
+| wy | {piszecie} | {chcecie} | {możecie} |
+| oni | {piszą} | {chcą} | {mogą} |
+Also: {iść} → {idę} (go on foot), {jechać} → {jadę} (go by vehicle), {pić} → {piję} (drink), {pracować} → {pracuję} (work), {dziękować} → {dziękuję} (thank), {kupować} → {kupuję} (buy), {potrzebować} → {potrzebuję} (need), {brać} → {biorę} (take).
+Verbs ending in **-ować** always go -uję, -ujesz, -uje.
+# The pattern across all families
+| Person | Ending | Tip |
+| ja | -m or -ę | {mam} {lubię} {chcę} |
+| ty | -sz | always, no exceptions |
+| on, ona | drop the -sz | {masz} → {ma} |
+| my | -my | he-form + my |
+| wy | -cie | he-form + cie |
+| oni | -ą | {mają} {lubią} {chcą} |
+# Sentences
+- Mam pytanie. = I have a question.
+- Masz czas? = Do you have time?
+- Nie mam czasu. = I don't have time.
+- Mówię po angielsku. = I speak English.
+- Lubię Polskę. = I like Poland.
+- Co robisz? = What are you doing?
+- Chcę kawę. = I want coffee.
+- Czy mogę? = May I?
+- Nie mogę. = I can't.
+- Idę do hotelu. = I'm going (walking) to the hotel.
+- Jadę do Krakowa. = I'm going (riding) to Kraków.
+- Pracuję w Ameryce. = I work in America.
+- Wiem. = I know.
+- Nie wiem. = I don't know.
+- Rozumiesz? = Do you understand?
+- Widzę morze. = I see the sea.
+- Piję herbatę. = I'm drinking tea.
+- Jem śniadanie. = I'm eating breakfast.
+- Płacę kartą. = I'm paying by card.
+- Czekam na autobus. = I'm waiting for the bus.
+- Szukam dworca. = I'm looking for the station.
+- Kocham cię. = I love you.
+- Uczę się polskiego. = I'm learning Polish.
+- Potrzebuję pomocy. = I need help.
+? Ja ___ pytanie. // I have a question. :: mam | masz | ma ;; ja → -m: mam
+? Ty ___ po polsku? // Do you speak Polish? :: mówisz | mówię | mówi ;; ty → -sz
+? Ona ___ kawę. // She wants coffee. :: chce | chcę | chcesz ;; she → drop -sz from chcesz
+? My ___ pierogi. // We like pierogi. :: lubimy | lubicie | lubią ;; my → -my
+? Oni ___ w Polsce. // They live in Poland. :: mieszkają | mieszka | mieszkam ;; oni → -ą
+? Ja ___ w firmie. // I work at a company. :: pracuję | pracuje | pracujesz ;; -ować verbs → -uję
+? Czy ja ___ zapłacić kartą? // Can I pay by card? :: mogę | może | możesz ;; ja → mogę
+? Wy ___ czas? // Do you (all) have time? :: macie | mamy | mają ;; wy → -cie
+? Ja nie ___. // I don't understand. :: rozumiem | rozumie | rozumiesz ;; ja → rozumiem
+? Dokąd ty ___? // Where are you going (on foot)? :: idziesz | idę | idzie ;; ty → idziesz
+
+## g5 | Grammar | Questions and saying no | ❓ | 20
+# Yes or no questions
+Put {czy} in front of a statement. Or just raise your voice at the end.
+- Czy to jest kawa? = Is this coffee?
+- Czy mówisz po angielsku? = Do you speak English?
+- Czy jest wifi? = Is there wifi?
+- Czy mogę tu usiąść? = May I sit here?
+- To jest daleko? = Is it far?
+# Question words
+| Polish | English | Listen |
+| co | what | {co} |
+| kto | who | {kto} |
+| gdzie | where | {gdzie} |
+| dokąd | where to | {dokąd} |
+| skąd | where from | {skąd} |
+| kiedy | when | {kiedy} |
+| jak | how | {jak} |
+| dlaczego | why | {dlaczego} |
+| ile | how much, how many | {ile} |
+| który, która, które | which | {który} |
+| jaki, jaka, jakie | what kind of | {jaki} |
+| czyj, czyja, czyje | whose | {czyj} |
+- Co to jest? = What is this?
+- Kto to jest? = Who is this?
+- Gdzie jesteś? = Where are you?
+- Dokąd idziesz? = Where are you going?
+- Skąd jesteś? = Where are you from?
+- Kiedy jest pociąg? = When is the train?
+- Jak się masz? = How are you?
+- Dlaczego nie? = Why not?
+- Ile to kosztuje? = How much is this?
+- Która godzina? = What time is it?
+- Jaka jest pogoda? = What is the weather like?
+- Co robisz jutro? = What are you doing tomorrow?
+# Negation
+Put {nie} right before the verb. That is all.
+- Nie wiem. = I don't know.
+- Nie rozumiem. = I don't understand.
+- Nie mówię po polsku. = I don't speak Polish.
+- Nie chcę. = I don't want to.
+- To nie jest moje. = This is not mine.
+- Nie ma problemu. = No problem.
+Polish loves double negatives. They are correct, not sloppy.
+- Nic nie wiem. = I know nothing. ; literally "nothing not I-know"
+- Nikt nie mówi. = Nobody is speaking.
+- Nigdy nie piję kawy. = I never drink coffee.
+{Nie ma} means "there is no". It is the opposite of {jest}.
+- Jest kawa. = There is coffee.
+- Nie ma kawy. = There is no coffee.
+- Jest czas. = There is time.
+- Nie ma czasu. = There is no time.
+? ___ jesteś? // Where are you from? :: Skąd | Dokąd | Kiedy ;; skąd = where from
+? ___ to kosztuje? // How much is it? :: Ile | Kto | Jak ;; ile = how much
+? ___ to jest? // Who is this? :: Kto | Co | Gdzie ;; kto = who
+? ___ jest pociąg? // When is the train? :: Kiedy | Dlaczego | Ile ;; kiedy = when
+? Ja ___ rozumiem. // I don't understand. :: nie | nic | nikt ;; nie goes before the verb
+? ___ mówisz po angielsku? // Do you speak English? :: Czy | Co | Kto ;; czy opens a yes/no question
+? Nic ___ wiem. // I know nothing. :: nie | tak | jest ;; Double negative is required.
+
+## g6 | Grammar | Cases: the map | 🧩 | 15
+# Why endings change
+In English, word order tells you who does what. "Dog bites man" is not "Man bites dog". In Polish, the **ending** tells you. So nouns, adjectives and pronouns change shape depending on their job in the sentence. Each job is a case.
+| Case | Job | Typical trigger | kawa becomes |
+| Nominative | the subject, the dictionary form | {to jest} ... | {kawa} |
+| Accusative | the direct object | {mam}, {lubię}, {poproszę} | {kawę} |
+| Genitive | of, none of, from | {nie ma}, {do}, {z}, {bez}, {dla} | {kawy} |
+| Locative | location | {w}, {na}, {o} | {kawie} |
+| Instrumental | with, by means of | {z} (with), {jestem} + job | {kawą} |
+| Dative | to, for someone | {dziękuję}, {daj} | {kawie} |
+| Vocative | calling someone | {Mamo!} | {kawo} |
+# One word, many shapes
+- To jest kawa. = This is coffee. ; nominative
+- Poproszę kawę. = Coffee, please. ; accusative
+- Nie ma kawy. = There is no coffee. ; genitive
+- W kawie jest cukier. = There is sugar in the coffee. ; locative
+- Ciasto z kawą. = Cake with coffee. ; instrumental
+# How to survive this
+You will not learn all the endings on a plane, and you do not need to. Learn the cases in this order, because that is how useful they are: **accusative, genitive, locative, instrumental**. Dative and vocative can wait.
+People will understand you with wrong endings. Aim to recognize them first, produce them second.
+? Which case is the dictionary form? :: Nominative | Accusative | Genitive ;; Nominative is the subject and the dictionary form.
+? Which case follows "poproszę" and "mam"? :: Accusative | Locative | Instrumental ;; Direct objects take the accusative.
+? Which case follows "nie ma"? :: Genitive | Nominative | Dative ;; Absence takes the genitive.
+? Which case follows "w" when it means "in"? :: Locative | Accusative | Vocative ;; Location takes the locative.
+? Which case means "with" something? :: Instrumental | Genitive | Nominative ;; z + instrumental = with.
+
+## g7 | Grammar | Accusative: the thing you want | 🎯 | 25
+# The direct object
+Use it for the thing you have, want, like, see, eat, drink, buy or order.
+| Gender | Change | Nominative → Accusative |
+| Feminine | -a → **-ę** | {kawa} → {kawę}, {herbata} → {herbatę}, {woda} → {wodę} |
+| Neuter | no change | {piwo} → {piwo}, {wino} → {wino} |
+| Masculine thing | no change | {bilet} → {bilet}, {sok} → {sok}, {chleb} → {chleb} |
+| Masculine person or animal | add **-a** | {brat} → {brata}, {pies} → {psa}, {kot} → {kota} |
+So the only everyday change is feminine **-a → -ę**. Remember that final ę sounds like plain e.
+# Adjectives in the accusative
+| Gender | Change | Example |
+| Feminine | -a → **-ą** | {czarna kawa} → {czarną kawę} |
+| Neuter | no change | {zimne piwo} → {zimne piwo} |
+| Masculine thing | no change | {nowy bilet} → {nowy bilet} |
+| Masculine person | -y → **-ego** | {dobry lekarz} → {dobrego lekarza} |
+# Sentences
+- Mam siostrę. = I have a sister.
+- Mam brata. = I have a brother.
+- Mam psa. = I have a dog.
+- Mam rezerwację. = I have a reservation.
+- Lubię zupę. = I like soup.
+- Lubię czekoladę. = I like chocolate.
+- Lubię polską kuchnię. = I like Polish cuisine.
+- Piję wodę. = I drink water.
+- Jem rybę. = I'm eating fish.
+- Poproszę czarną kawę. = A black coffee, please.
+- Poproszę zieloną herbatę. = A green tea, please.
+- Poproszę duże piwo. = A large beer, please.
+- Poproszę jedną kawę i jedno piwo. = One coffee and one beer, please.
+- Kupuję bilet. = I'm buying a ticket.
+- Widzę Wisłę. = I see the Vistula.
+- Znam Annę. = I know Anna.
+- Kocham mamę. = I love my mom.
+- Czekam na taksówkę. = I'm waiting for a taxi.
+- Idę na kawę. = I'm going for a coffee.
+- Dziękuję za pomoc. = Thank you for the help.
+# Accusative after motion
+{na} and {w} take the accusative when there is movement toward something: {Idę na pocztę} (I'm going to the post office), {Jadę na lotnisko} (I'm going to the airport), {w sobotę} (on Saturday), {w lewo} (to the left).
+? Poproszę ___. (kawa) :: kawę | kawa | kawy ;; feminine -a → -ę
+? Poproszę ___. (herbata) :: herbatę | herbata | herbatą ;; feminine -a → -ę
+? Poproszę ___. (piwo) :: piwo | piwę | piwa ;; neuter does not change
+? Mam ___. (bilet) :: bilet | bileta | biletę ;; masculine thing does not change
+? Mam ___. (brat) :: brata | brat | bratę ;; masculine person adds -a
+? Lubię ___. (zupa) :: zupę | zupa | zupy ;; feminine -a → -ę
+? Poproszę ___ kawę. (czarna) :: czarną | czarna | czarne ;; feminine adjective -a → -ą
+? Piję ___. (woda) :: wodę | woda | wodą ;; feminine -a → -ę
+? Mam ___. (rezerwacja) :: rezerwację | rezerwacja | rezerwacji ;; feminine -a → -ę
+? Widzę ___. (pies) :: psa | pies | psę ;; masculine animal adds -a, and pies loses its "ie"
+
+## g8 | Grammar | Genitive: of, from, none | 🕳️ | 30
+# The busiest case
+The genitive does five everyday jobs.
+**1. Possession ("of").** {dom brata} (the brother's house), {kieliszek wina} (a glass of wine).
+**2. Negation.** A negated object switches from accusative to genitive. {Mam czas} → {Nie mam czasu}.
+**3. Absence.** {Nie ma kawy} (there is no coffee).
+**4. After prepositions** {do} (to), {z} (from), {od} (from, since), {bez} (without), {dla} (for), {u} (at someone's), {koło} (near).
+**5. Quantities.** {dużo czasu} (a lot of time), {trochę mleka} (a little milk), {butelka wody} (a bottle of water), {pięć piw} (five beers).
+# Endings
+| Gender | Change | Nominative → Genitive |
+| Feminine | -a → **-y** or **-i** | {kawa} → {kawy}, {woda} → {wody}, {Polska} → {Polski}, {ulica} → {ulicy} |
+| Neuter | -o, -e → **-a** | {piwo} → {piwa}, {mleko} → {mleka}, {miasto} → {miasta} |
+| Masculine person or animal | add **-a** | {brat} → {brata}, {pan} → {pana} |
+| Masculine thing | add **-u** or **-a** | {cukier} → {cukru}, {czas} → {czasu}, {hotel} → {hotelu}, {chleb} → {chleba} |
+Feminine takes **-i** after k, g and soft consonants: {matka} → {matki}, {Ameryka} → {Ameryki}, {restauracja} → {restauracji}.
+Adjectives: feminine **-ej**, masculine and neuter **-ego**. {dobrej kawy}, {dobrego wina}.
+# Going places with do
+Cities and most places: {do} + genitive.
+- Jadę do Krakowa. = I'm going to Kraków.
+- Jadę do Warszawy. = I'm going to Warsaw.
+- Jadę do Gdańska. = I'm going to Gdańsk.
+- Jadę do Polski. = I'm going to Poland.
+- Idę do hotelu. = I'm going to the hotel.
+- Idę do sklepu. = I'm going to the shop.
+- Idę do restauracji. = I'm going to the restaurant.
+- Idę do domu. = I'm going home.
+- Bilet do Wrocławia. = A ticket to Wrocław.
+# From, without, for
+- Jestem z Ameryki. = I'm from America.
+- Jestem z Polski. = I'm from Poland.
+- Kawa bez cukru. = Coffee without sugar.
+- Herbata bez mleka. = Tea without milk.
+- Woda bez gazu. = Water without bubbles.
+- To jest dla pana. = This is for you, sir.
+- To jest dla mamy. = This is for mom.
+- Prezent dla męża. = A gift for my husband.
+- od poniedziałku do piątku = from Monday to Friday
+- blisko hotelu = near the hotel
+# None and not
+- Nie mam czasu. = I don't have time.
+- Nie mam biletu. = I don't have a ticket.
+- Nie mam gotówki. = I don't have cash.
+- Nie lubię kawy. = I don't like coffee.
+- Nie piję alkoholu. = I don't drink alcohol.
+- Nie jem mięsa. = I don't eat meat.
+- Nie ma problemu. = No problem.
+- Nie ma wody. = There is no water.
+- Nie ma mnie. = I'm not here.
+# Quantities
+- butelka wody = a bottle of water
+- kieliszek wina = a glass of wine
+- filiżanka kawy = a cup of coffee
+- szklanka soku = a glass of juice
+- kawałek ciasta = a piece of cake
+- dużo ludzi = a lot of people
+- trochę cukru = a little sugar
+- kilo jabłek = a kilo of apples
+? Jadę do ___. (Kraków) :: Krakowa | Kraków | Krakowie ;; do + genitive, masculine adds -a
+? Jadę do ___. (Warszawa) :: Warszawy | Warszawę | Warszawa ;; do + genitive, feminine -a → -y
+? Jestem z ___. (Ameryka) :: Ameryki | Ameryka | Amerykę ;; z (from) + genitive, -i after k
+? Nie mam ___. (czas) :: czasu | czas | czasa ;; negated object → genitive
+? Kawa bez ___. (cukier) :: cukru | cukier | cukrem ;; bez + genitive
+? Nie ma ___. (kawa) :: kawy | kawa | kawę ;; nie ma + genitive
+? Butelka ___. (woda) :: wody | woda | wodę ;; quantity + genitive
+? Kieliszek ___. (wino) :: wina | wino | winem ;; neuter -o → -a
+? Idę do ___. (hotel) :: hotelu | hotel | hotela ;; masculine thing, -u
+? Nie lubię ___. (herbata) :: herbaty | herbatę | herbata ;; negation turns accusative into genitive
+? To jest dla ___. (mama) :: mamy | mama | mamę ;; dla + genitive
+? Jestem z ___. (Polska) :: Polski | Polska | Polskę ;; -i after k
+
+## g9 | Grammar | Locative: where you are | 📍 | 25
+# Only after prepositions
+The locative never appears alone. It follows {w} (in), {na} (on, at), {o} (about), {po} (after, around), {przy} (by, next to).
+# Endings
+Most nouns take **-e**, and the consonant before it softens. This softening is the tricky part, so learn common places as fixed phrases.
+| Nominative | Locative | What happened |
+| {Warszawa} | {w Warszawie} | w → wie |
+| {Kraków} | {w Krakowie} | w → wie |
+| {sklep} | {w sklepie} | p → pie |
+| {dom} | {w domu} | irregular -u |
+| {kawa} | {w kawie} | w → wie |
+| {miasto} | {w mieście} | st → ście, a → e |
+| {restauracja} | {w restauracji} | -ja → -ji |
+| {Polska} | {w Polsce} | k → c |
+| {Ameryka} | {w Ameryce} | k → c |
+| {hotel} | {w hotelu} | -u after l |
+| {pokój} | {w pokoju} | -u after j |
+| {lotnisko} | {na lotnisku} | -u after k |
+| {Gdańsk} | {w Gdańsku} | -u after k |
+| {stół} | {na stole} | ł → le |
+| {teatr} | {w teatrze} | r → rze |
+| {biuro} | {w biurze} | r → rze |
+| {praca} | {w pracy} | -y |
+| {ulica} | {na ulicy} | -y |
+| {Wrocław} | {we Wrocławiu} | soft ending -iu |
+| {Poznań} | {w Poznaniu} | soft ending -iu |
+Rule of thumb: hard consonant → soften + **e**. After k, g, ch and soft sounds, masculine and neuter take **-u**, feminine takes **-i** or **-y**.
+# w or na
+{w} is "inside": {w hotelu}, {w sklepie}, {w Polsce}. {na} is "on" or for open places and events: {na lotnisku} (at the airport), {na dworcu} (at the station), {na rynku} (on the square), {na ulicy} (on the street), {na koncercie} (at a concert), {na wakacjach} (on vacation).
+# Sentences
+- Jestem w Polsce. = I'm in Poland.
+- Jestem w Krakowie. = I'm in Kraków.
+- Jestem w Warszawie. = I'm in Warsaw.
+- Mieszkam w Ameryce. = I live in America.
+- Jestem w hotelu. = I'm at the hotel.
+- Jestem w restauracji. = I'm in a restaurant.
+- Jestem na lotnisku. = I'm at the airport.
+- Jestem na dworcu. = I'm at the station.
+- Jestem w domu. = I'm at home.
+- Jestem w pracy. = I'm at work.
+- Jestem w samolocie. = I'm on the plane.
+- Jestem w pociągu. = I'm on the train.
+- Spotkajmy się na rynku. = Let's meet on the square.
+- Mówimy o Polsce. = We are talking about Poland.
+- Po śniadaniu idziemy na spacer. = After breakfast we go for a walk.
+- w grudniu = in December
+- w zimie = in winter
+# Motion versus location
+Compare where you are going with where you are.
+| Going there | Being there |
+| {Jadę do Krakowa.} | {Jestem w Krakowie.} |
+| {Jadę do Polski.} | {Jestem w Polsce.} |
+| {Idę do hotelu.} | {Jestem w hotelu.} |
+| {Jadę na lotnisko.} | {Jestem na lotnisku.} |
+| {Idę do restauracji.} | {Jestem w restauracji.} |
+? Jestem w ___. (Polska) :: Polsce | Polski | Polskę ;; w + locative: Polska → Polsce
+? Jestem w ___. (Kraków) :: Krakowie | Krakowa | Kraków ;; w + locative: -ie
+? Jestem w ___. (Warszawa) :: Warszawie | Warszawy | Warszawę ;; w + locative: -ie
+? Jestem w ___. (hotel) :: hotelu | hotele | hotela ;; -u after l
+? Jestem na ___. (lotnisko) :: lotnisku | lotnisko | lotniska ;; -u after k
+? Mieszkam w ___. (Ameryka) :: Ameryce | Ameryki | Amerykę ;; k → c + e
+? Jestem w ___. (dom) :: domu | domie | doma ;; irregular: w domu
+? Jestem w ___. (restauracja) :: restauracji | restauracje | restauracją ;; -ja → -ji
+? Jadę ___ Krakowa. // I'm going to Kraków. :: do | w | na ;; motion to a city: do + genitive
+? Jestem ___ Krakowie. // I'm in Kraków. :: w | do | z ;; location: w + locative
+
+## g10 | Grammar | Instrumental: with and by | 🤝 | 20
+# Four uses
+**1. "With"** after {z}: {kawa z mlekiem} (coffee with milk).
+**2. Means of transport**, with no preposition: {jadę pociągiem} (I'm going by train).
+**3. After "to be" + a noun** for jobs, nationalities, roles: {jestem turystką} (I am a tourist).
+**4. After** {za} (behind), {przed} (in front of), {nad} (above), {pod} (under), {między} (between).
+# Endings
+| Gender | Change | Example |
+| Masculine, neuter | add **-em** | {mleko} → {mlekiem}, {cukier} → {cukrem}, {pociąg} → {pociągiem}, {mąż} → {mężem} |
+| Feminine | -a → **-ą** | {kawa} → {kawą}, {mama} → {mamą}, {karta} → {kartą} |
+Adjectives: feminine **-ą**, masculine and neuter **-ym** or **-im**. {z dobrą kawą}, {z dobrym winem}.
+# Sentences
+- Kawa z mlekiem. = Coffee with milk.
+- Herbata z cytryną. = Tea with lemon.
+- Herbata z cukrem. = Tea with sugar.
+- Pierogi z mięsem. = Pierogi with meat.
+- Pierogi z kapustą i grzybami. = Pierogi with cabbage and mushrooms.
+- Chleb z masłem. = Bread with butter.
+- Jestem z mężem. = I'm with my husband.
+- Jestem z rodziną. = I'm with my family.
+- Jadę pociągiem. = I'm going by train.
+- Jadę autobusem. = I'm going by bus.
+- Jadę taksówką. = I'm going by taxi.
+- Lecę samolotem. = I'm flying by plane.
+- Płacę kartą. = I'm paying by card.
+- Płacę gotówką. = I'm paying in cash.
+- Jestem turystką. = I'm a tourist. ; said by a woman
+- Jestem Amerykanką. = I'm American. ; said by a woman
+- On jest lekarzem. = He is a doctor.
+- Ona jest nauczycielką. = She is a teacher.
+- Interesuję się sztuką. = I'm interested in art.
+- przed hotelem = in front of the hotel
+- za rogiem = around the corner
+- pod stołem = under the table
+Notice two different **z**: {z Polski} (from Poland, genitive) and {z mlekiem} (with milk, instrumental).
+? Kawa z ___. (mleko) :: mlekiem | mleka | mleko ;; z (with) + instrumental, -em
+? Herbata z ___. (cytryna) :: cytryną | cytryny | cytrynę ;; feminine -ą
+? Jadę ___. (pociąg) :: pociągiem | pociągu | pociąg ;; transport takes instrumental
+? Płacę ___. (karta) :: kartą | kartę | karty ;; by means of → instrumental
+? Jestem z ___. (mąż) :: mężem | męża | mąż ;; with my husband
+? Jestem ___. (turystka) :: turystką | turystka | turystkę ;; być + noun → instrumental
+? Jadę ___. (taksówka) :: taksówką | taksówkę | taksówki ;; feminine -ą
+? Pierogi z ___. (mięso) :: mięsem | mięsa | mięso ;; neuter -em
+? Which z means "with"? :: z mlekiem | z Polski | z Ameryki ;; z + instrumental = with; z + genitive = from
+
+## g11 | Grammar | Dative, vocative, and pronoun forms | 🎁 | 20
+# Dative: to or for someone
+You will mostly meet the dative in pronouns. These little words are everywhere.
+| Who | Dative | Example |
+| ja | {mi} | {Daj mi.} Give me. |
+| ty | {ci} | {Dziękuję ci.} Thank you. |
+| on | {mu} | {Pomóż mu.} Help him. |
+| ona | {jej} | {Powiedz jej.} Tell her. |
+| my | {nam} | {Daj nam.} Give us. |
+| wy | {wam} | {Dziękuję wam.} Thank you all. |
+| pan, pani | {panu}, {pani} | {Dziękuję panu.} Thank you, sir. |
+Many feelings use the dative: something happens "to me".
+- Miło mi. = Nice to meet you. ; literally "pleasant to me"
+- Zimno mi. = I'm cold.
+- Gorąco mi. = I'm hot.
+- Przykro mi. = I'm sorry.
+- Podoba mi się. = I like it. ; literally "it pleases me"
+- Smakuje mi. = I like the taste.
+- Chce mi się pić. = I'm thirsty.
+- Chce mi się spać. = I'm sleepy.
+- Proszę mi pomóc. = Please help me.
+- Proszę mi dać menu. = Please give me the menu.
+- Dziękuję pani. = Thank you, ma'am.
+- Ile panu płacę? = How much do I owe you, sir?
+# Pronouns in other cases
+| Who | Accusative (me) | Genitive (of me) | Instrumental (with me) |
+| ja | {mnie} | {mnie} | {ze mną} |
+| ty | {cię} | {cię} | {z tobą} |
+| on | {go} | {go} | {z nim} |
+| ona | {ją} | {jej} | {z nią} |
+| my | {nas} | {nas} | {z nami} |
+| wy | {was} | {was} | {z wami} |
+| oni | {ich} | {ich} | {z nimi} |
+- Kocham cię. = I love you.
+- Lubię go. = I like him.
+- Znam ją. = I know her.
+- Rozumiesz mnie? = Do you understand me?
+- Chodź ze mną. = Come with me.
+- Idę z tobą. = I'm going with you.
+- Czekam na ciebie. = I'm waiting for you.
+- To jest dla ciebie. = This is for you.
+- Boli mnie głowa. = My head hurts. ; literally "the head hurts me"
+# Vocative: calling people
+When you address someone directly, feminine names in -a change to **-o**, and many masculine names add **-e** or **-u**.
+- Mamo! = Mom!
+- Tato! = Dad!
+- Anno! = Anna!
+- Kasiu! = Kasia! ; affectionate names take -u
+- Marku! = Marek!
+- Panie Adamie! = Mr. Adam!
+- Pani Mario! = Ms. Maria!
+- Proszę pana! = Excuse me, sir!
+- Proszę pani! = Excuse me, ma'am!
+- Szanowni Państwo! = Ladies and gentlemen!
+? Dziękuję ___. // Thank you (informal). :: ci | ty | cię ;; dziękować takes the dative: ci
+? Miło ___. // Nice to meet you. :: mi | ja | mnie ;; dative: pleasant to me
+? Kocham ___. // I love you. :: cię | ci | ty ;; direct object → accusative: cię
+? Chodź ze ___. // Come with me. :: mną | mnie | mi ;; z (with) + instrumental
+? Zimno ___. // I'm cold. :: mi | mnie | ja ;; feelings use the dative
+? To jest dla ___. // This is for you. :: ciebie | ci | ty ;; dla + genitive, long form after a preposition
+? ___, gdzie jesteś? // Mom, where are you? :: Mamo | Mama | Mamę ;; vocative: -a → -o
+
+## g12 | Grammar | Past tense: it knows your gender | ⏪ | 25
+# The ł tense
+Take the infinitive, drop **-ć**, add **-ł** plus a gender ending plus a person ending. The verb shows whether the speaker is male or female.
+| Person | Man says | Woman says |
+| ja | {byłem} | {byłam} |
+| ty | {byłeś} | {byłaś} |
+| on, ona, ono | {był} | {była} / {było} |
+| my | {byliśmy} | {byłyśmy} |
+| wy | {byliście} | {byłyście} |
+| oni, one | {byli} | {były} |
+As a woman you say {byłam}, {miałam}, {chciałam}, {robiłam}. Groups with at least one man use -li. All-female groups use -ły.
+# More verbs
+| Infinitive | I (woman) | I (man) | he | she |
+| {mieć} have | {miałam} | {miałem} | {miał} | {miała} |
+| {robić} do | {robiłam} | {robiłem} | {robił} | {robiła} |
+| {mówić} speak | {mówiłam} | {mówiłem} | {mówił} | {mówiła} |
+| {chcieć} want | {chciałam} | {chciałem} | {chciał} | {chciała} |
+| {widzieć} see | {widziałam} | {widziałem} | {widział} | {widziała} |
+| {kupić} buy | {kupiłam} | {kupiłem} | {kupił} | {kupiła} |
+| {jeść} eat | {jadłam} | {jadłem} | {jadł} | {jadła} |
+| {iść} go | {szłam} | {szedłem} | {szedł} | {szła} |
+| {móc} can | {mogłam} | {mogłem} | {mógł} | {mogła} |
+Verbs in -eć swap e for a before ł: {mieć} → {miał}, but the plural for men goes back: {mieli}.
+# Sentences
+- Byłam w Krakowie. = I was in Kraków. ; woman speaking
+- Byłem w Krakowie. = I was in Kraków. ; man speaking
+- Gdzie byłaś? = Where were you? ; to a woman
+- Gdzie byłeś? = Where were you? ; to a man
+- To było pyszne. = That was delicious.
+- Było bardzo miło. = It was very nice.
+- Byliśmy na rynku. = We were on the square.
+- Miałam rezerwację. = I had a reservation. ; woman speaking
+- Kupiłam bilet. = I bought a ticket. ; woman speaking
+- Zgubiłam telefon. = I lost my phone. ; woman speaking
+- Widziałam zamek. = I saw the castle. ; woman speaking
+- Zjadłam pierogi. = I ate pierogi. ; woman speaking
+- Nie wiedziałam. = I didn't know. ; woman speaking
+- Co robiłaś wczoraj? = What did you do yesterday? ; to a woman
+- Zwiedzaliśmy stare miasto. = We toured the old town.
+- On był bardzo miły. = He was very nice.
+- Ona była w pracy. = She was at work.
+- Padał śnieg. = It was snowing.
+- Zapomniałam. = I forgot. ; woman speaking
+- Już zapłaciłam. = I already paid. ; woman speaking
+? Krystal says: Wczoraj ___ w Krakowie. // Yesterday I was in Kraków. :: byłam | byłem | była ;; A woman says byłam.
+? A man says: ___ w Warszawie. // I was in Warsaw. :: Byłem | Byłam | Był ;; A man says byłem.
+? To ___ pyszne. // That was delicious. :: było | był | była ;; "to" is neuter → było
+? Krystal says: ___ bilet. // I bought a ticket. :: Kupiłam | Kupiłem | Kupiła ;; woman, I → -łam
+? My (mixed group) ___ na rynku. // We were on the square. :: byliśmy | byłyśmy | byli ;; mixed group → -liśmy
+? Ona ___ rezerwację. // She had a reservation. :: miała | miał | miałam ;; she → -ła
+? On ___ po polsku. // He was speaking Polish. :: mówił | mówiła | mówiłem ;; he → -ł
+? To a woman: Gdzie ___? // Where were you? :: byłaś | byłeś | byłam ;; you, female → -łaś
+
+## g13 | Grammar | Aspect: doing versus done | ✅ | 25
+# Two verbs for every action
+Nearly every Polish verb comes as a pair.
+**Imperfective**: the action as a process, a habit, or unfinished. "I was reading", "I read every day".
+**Perfective**: the action as one completed whole. "I read it (and finished)".
+| Imperfective (process) | Perfective (done) | Meaning |
+| {robić} | {zrobić} | do, make |
+| {pisać} | {napisać} | write |
+| {czytać} | {przeczytać} | read |
+| {jeść} | {zjeść} | eat |
+| {pić} | {wypić} | drink |
+| {płacić} | {zapłacić} | pay |
+| {kupować} | {kupić} | buy |
+| {dawać} | {dać} | give |
+| {brać} | {wziąć} | take |
+| {mówić} | {powiedzieć} | say |
+| {widzieć} | {zobaczyć} | see |
+| {iść} | {pójść} | go on foot |
+| {jechać} | {pojechać} | go by vehicle |
+| {zamawiać} | {zamówić} | order |
+| {uczyć się} | {nauczyć się} | learn |
+| {pomagać} | {pomóc} | help |
+Most perfectives are the imperfective plus a prefix: z-, na-, prze-, wy-, za-, po-.
+# In the past
+- Czytałam książkę. = I was reading a book. ; process, maybe not finished
+- Przeczytałam książkę. = I read the book. ; finished it
+- Jadłam obiad. = I was eating lunch.
+- Zjadłam obiad. = I ate lunch. ; all of it
+- Pisałam mejla. = I was writing an email.
+- Napisałam mejla. = I wrote the email. ; it is done
+- Kupowałam prezenty. = I was buying gifts.
+- Kupiłam prezent. = I bought a gift.
+- Płaciłam kartą. = I used to pay by card. / I was paying by card.
+- Zapłaciłam. = I paid.
+# The key trick
+A perfective verb has **no present tense**. An action cannot be both complete and happening right now. So when you conjugate a perfective verb with present endings, it means the **future**.
+- Robię to. = I am doing it. ; imperfective, present
+- Zrobię to. = I will do it. ; perfective, future
+- Płacę. = I'm paying.
+- Zapłacę. = I will pay.
+- Kupuję bilet. = I'm buying a ticket.
+- Kupię bilet. = I will buy a ticket.
+- Piszę. = I'm writing.
+- Napiszę. = I will write.
+- Idę. = I'm going.
+- Pójdę. = I will go.
+- Biorę to. = I'm taking it.
+- Wezmę to. = I'll take it.
+? "I was reading a book (and didn't finish)." :: Czytałam książkę. | Przeczytałam książkę. | Przeczytam książkę. ;; Process → imperfective.
+? "I ate the pierogi (all gone)." :: Zjadłam pierogi. | Jadłam pierogi. | Jem pierogi. ;; Completed → perfective.
+? "I will pay." :: Zapłacę. | Płacę. | Płaciłam. ;; Perfective + present endings = future.
+? "I am paying (right now)." :: Płacę. | Zapłacę. | Zapłaciłam. ;; Right now → imperfective present.
+? "I'll take it." :: Wezmę to. | Biorę to. | Brałam to. ;; wziąć is perfective → future
+? Which is the perfective partner of robić? :: zrobić | robiłam | robię ;; robić → zrobić
+? Which is the perfective partner of kupować? :: kupić | kupuję | kupowałam ;; kupować → kupić
+? "I read every day." :: Czytam codziennie. | Przeczytam codziennie. | Przeczytałam codziennie. ;; Habit → imperfective.
+
+## g14 | Grammar | Future, want, can, must | 🔮 | 25
+# Two futures
+**Completed future**: perfective verb with present endings. {Zrobię} (I will do it, and finish).
+**Ongoing future**: {będę} + infinitive of an imperfective verb. {Będę robić} (I will be doing).
+| Person | będę | Listen |
+| ja | będę | {będę} |
+| ty | będziesz | {będziesz} |
+| on, ona | będzie | {będzie} |
+| my | będziemy | {będziemy} |
+| wy | będziecie | {będziecie} |
+| oni | będą | {będą} |
+- Będę w Krakowie w sobotę. = I will be in Kraków on Saturday.
+- Będę czekać. = I will be waiting.
+- Będziemy zwiedzać. = We will be sightseeing.
+- Jutro będzie zimno. = Tomorrow it will be cold.
+- Będzie padać. = It's going to rain.
+- Zadzwonię jutro. = I will call tomorrow.
+- Zobaczymy. = We'll see.
+- Wrócę za godzinę. = I'll be back in an hour.
+- Zaraz wracam. = I'll be right back.
+- Do zobaczenia jutro. = See you tomorrow.
+# want, can, must
+These take an infinitive, just like English.
+| Verb | I | you | he, she | Listen |
+| chcieć (want) | chcę | chcesz | chce | {chcę} {chcesz} {chce} |
+| móc (can) | mogę | możesz | może | {mogę} {możesz} {może} |
+| musieć (must) | muszę | musisz | musi | {muszę} {musisz} {musi} |
+| umieć (know how) | umiem | umiesz | umie | {umiem} {umiesz} {umie} |
+- Chcę spać. = I want to sleep.
+- Chcę zobaczyć zamek. = I want to see the castle.
+- Chcę kupić bilet. = I want to buy a ticket.
+- Mogę zapłacić kartą? = Can I pay by card?
+- Możesz mi pomóc? = Can you help me?
+- Nie mogę znaleźć hotelu. = I can't find the hotel.
+- Muszę iść. = I have to go.
+- Muszę kupić prezent. = I have to buy a gift.
+- Umiem pływać. = I can swim.
+- Nie umiem tańczyć. = I can't dance.
+# The polite would like
+{Chcę} is blunt. To be polite, say {chciałabym} (woman) or {chciałbym} (man).
+- Chciałabym zamówić. = I would like to order. ; woman speaking
+- Chciałabym kawę. = I would like a coffee. ; woman speaking
+- Chciałabym zarezerwować stolik. = I would like to book a table. ; woman speaking
+- Chciałabym kupić bilet do Gdańska. = I would like to buy a ticket to Gdańsk. ; woman speaking
+- Chciałbym zapłacić. = I would like to pay. ; man speaking
+# Impersonal helpers
+- Można? = May I? / Is it allowed?
+- Czy można tu palić? = Is smoking allowed here?
+- Tu nie można parkować. = You can't park here.
+- Trzeba kupić bilet. = You need to buy a ticket.
+- Trzeba czekać. = One has to wait.
+- Warto zobaczyć. = It's worth seeing.
+- Nie wolno. = It's not allowed.
+? Jutro ___ w Krakowie. // Tomorrow I will be in Kraków. :: będę | byłam | jestem ;; future of być: będę
+? Krystal says politely: ___ kawę. // I would like a coffee. :: Chciałabym | Chciałbym | Chcesz ;; A woman says chciałabym.
+? ___ iść. // I have to go. :: Muszę | Mogę | Umiem ;; musieć = must
+? Czy ___ zapłacić kartą? // Can I pay by card? :: mogę | muszę | chcę ;; móc = can
+? Jutro ___ zimno. // Tomorrow it will be cold. :: będzie | będę | było ;; it will be → będzie
+? ___ kupić bilet. // You need to buy a ticket. :: Trzeba | Można | Warto ;; trzeba = it is necessary
+
+## g15 | Grammar | Going: iść, jechać, and friends | 🚶 | 15
+# On foot or on wheels
+Polish has no single word for "go". You must choose.
+| Verb | Meaning | I | you | he, she |
+| {iść} | go on foot, right now | {idę} | {idziesz} | {idzie} |
+| {jechać} | go by vehicle, right now | {jadę} | {jedziesz} | {jedzie} |
+| {lecieć} | fly | {lecę} | {lecisz} | {leci} |
+| {chodzić} | walk regularly, go habitually | {chodzę} | {chodzisz} | {chodzi} |
+| {jeździć} | ride regularly | {jeżdżę} | {jeździsz} | {jeździ} |
+- Idę do sklepu. = I'm walking to the shop.
+- Jadę do Warszawy. = I'm traveling to Warsaw.
+- Lecę do Polski. = I'm flying to Poland.
+- Dokąd idziesz? = Where are you going?
+- Idziemy na piwo. = We're going for a beer.
+- Jedziemy taksówką. = We're going by taxi.
+- Chodzę do pracy pieszo. = I walk to work.
+- Często jeżdżę pociągiem. = I often travel by train.
+- Chodź! = Come! ; informal
+- Chodźmy! = Let's go!
+- Idziemy? = Shall we go?
+- Proszę wejść. = Please come in.
+- Wracam do hotelu. = I'm going back to the hotel.
+- Przyjechałam wczoraj. = I arrived yesterday. ; woman speaking
+- Wyjeżdżam w niedzielę. = I'm leaving on Sunday.
+? ___ do sklepu. // I'm walking to the shop. :: Idę | Jadę | Lecę ;; on foot → iść
+? ___ do Warszawy pociągiem. // I'm going to Warsaw by train. :: Jadę | Idę | Chodzę ;; by vehicle → jechać
+? ___ do Polski samolotem. // I'm flying to Poland. :: Lecę | Idę | Jadę ;; by plane → lecieć
+? ___! // Let's go! :: Chodźmy | Chodzę | Idzie ;; chodźmy = let's go
+
+## g16 | Grammar | Plurals and counting things | 🧮 | 20
+# Basic plurals
+| Type | Change | Examples |
+| Masculine things | add **-y** or **-i** | {bilet} → {bilety}, {sklep} → {sklepy}, {pociąg} → {pociągi} |
+| Feminine | -a → **-y** or **-i** | {kawa} → {kawy}, {mama} → {mamy}, {książka} → {książki} |
+| Neuter | -o, -e → **-a** | {piwo} → {piwa}, {okno} → {okna}, {miasto} → {miasta} |
+| Soft endings | **-e** | {hotel} → {hotele}, {pokój} → {pokoje}, {restauracja} → {restauracje} |
+# The number rule
+This is strange but regular.
+**1** takes the singular: {jedno piwo}, {jedna kawa}, {jeden bilet}.
+**2, 3, 4** take the normal plural: {dwa piwa}, {trzy kawy}, {cztery bilety}.
+**5 and up** take the genitive plural: {pięć piw}, {pięć kaw}, {pięć biletów}.
+The same again for 22 to 24 (plural), 25 to 31 (genitive plural), and so on.
+| 1 | 2 to 4 | 5 and up |
+| {jedno piwo} | {dwa piwa} | {pięć piw} |
+| {jedna kawa} | {dwie kawy} | {pięć kaw} |
+| {jeden bilet} | {dwa bilety} | {pięć biletów} |
+| {jeden złoty} | {dwa złote} | {pięć złotych} |
+| {jedna godzina} | {dwie godziny} | {pięć godzin} |
+| {jeden dzień} | {dwa dni} | {pięć dni} |
+| {jeden rok} | {dwa lata} | {pięć lat} |
+| {jedna osoba} | {dwie osoby} | {pięć osób} |
+"Two" is {dwa} for masculine and neuter, and {dwie} for feminine.
+# Ordering by number
+- Poproszę jedno piwo. = One beer, please.
+- Poproszę dwa piwa. = Two beers, please.
+- Poproszę pięć piw. = Five beers, please.
+- Poproszę dwie kawy. = Two coffees, please.
+- Poproszę trzy bilety. = Three tickets, please.
+- Stolik dla czterech osób. = A table for four.
+- Mam trzydzieści lat. = I'm thirty years old.
+- za dwie godziny = in two hours
+- za pięć minut = in five minutes
+- trzy dni = three days
+- sześć dni = six days
+- dwa tygodnie = two weeks
+? Poproszę dwa ___. (piwo) :: piwa | piwo | piw ;; 2 to 4 → plural
+? Poproszę pięć ___. (piwo) :: piw | piwa | piwo ;; 5 and up → genitive plural
+? Poproszę ___ kawy. (2) :: dwie | dwa | dwóch ;; kawa is feminine → dwie
+? Poproszę jeden ___. :: bilet | bilety | biletów ;; 1 → singular
+? Dwadzieścia ___. (złoty) :: złotych | złote | złoty ;; 5 and up → złotych
+? Trzy ___. (złoty) :: złote | złotych | złoty ;; 2 to 4 → złote
+
+## g17 | Grammar | Prepositions and possessives cheat sheet | 🧷 | 15
+# Prepositions and their cases
+| Preposition | Meaning | Case | Example |
+| do | to | genitive | {do Krakowa} |
+| z | from | genitive | {z Polski} |
+| z | with | instrumental | {z mlekiem} |
+| bez | without | genitive | {bez cukru} |
+| dla | for | genitive | {dla mamy} |
+| od | from, since | genitive | {od rana} |
+| w | in | locative | {w hotelu} |
+| na | on, at | locative | {na lotnisku} |
+| na | onto, to, for | accusative | {na lotnisko}, {na kawę} |
+| o | about | locative | {o Polsce} |
+| o | at (time) | locative | {o ósmej} |
+| po | after | locative | {po obiedzie} |
+| przed | before, in front of | instrumental | {przed hotelem} |
+| za | behind; in (time) | instrumental; accusative | {za rogiem}, {za godzinę} |
+| przez | through, for (duration) | accusative | {przez park} |
+| obok | next to | genitive | {obok hotelu} |
+Before a word starting with a difficult cluster, {w} and {z} grow an e: {we Wrocławiu}, {ze Stanów}, {ze mną}, {we wtorek}.
+# My, your, our
+| | Masculine | Feminine | Neuter |
+| my | {mój} | {moja} | {moje} |
+| your (informal) | {twój} | {twoja} | {twoje} |
+| our | {nasz} | {nasza} | {nasze} |
+| your (plural) | {wasz} | {wasza} | {wasze} |
+{jego} (his), {jej} (her) and {ich} (their) never change. For formal "your", say {pana} or {pani} after the noun: {paszport pana} (your passport, sir).
+- mój mąż = my husband
+- moja walizka = my suitcase
+- moje imię = my first name
+- nasz hotel = our hotel
+- nasz pokój = our room
+- jego brat = his brother
+- jej siostra = her sister
+- ich dom = their house
+- twoja kolej = your turn
+# Commands you will hear
+- Proszę czekać. = Please wait.
+- Proszę usiąść. = Please sit down.
+- Proszę wejść. = Please come in.
+- Proszę podpisać. = Please sign.
+- Proszę pokazać paszport. = Please show your passport.
+- Daj mi to. = Give me that. ; informal
+- Chodź tu. = Come here. ; informal
+- Poczekaj! = Wait! ; informal
+- Zobacz! = Look! ; informal
+- Słuchaj. = Listen. ; informal
+- Powiedz mi. = Tell me. ; informal
+? Kawa ___ cukru. // Coffee without sugar. :: bez | z | dla ;; bez = without
+? Prezent ___ mamy. // A gift for mom. :: dla | do | od ;; dla = for
+? Jestem ___ Wrocławiu. :: we | w | z ;; w becomes we before the cluster wr-
+? ___ walizka (my suitcase) :: moja | mój | moje ;; walizka is feminine
+? ___ hotel (our hotel) :: nasz | nasza | nasze ;; hotel is masculine
+? Spotkajmy się ___ ósmej. // Let's meet at eight. :: o | w | na ;; o + time
