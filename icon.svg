@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#d7263d"/><rect y="0" width="512" height="256" fill="#fff8f1"/><text x="256" y="330" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="250" text-anchor="middle" fill="#1f2340">Ł</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#fff8f1"/>
+<!-- PL top-left -->
+<rect x="0" y="0" width="256" height="128" fill="#ffffff"/><rect x="0" y="128" width="256" height="128" fill="#dc143c"/>
+<!-- CZ top-right -->
+<rect x="256" y="0" width="256" height="128" fill="#ffffff"/><rect x="256" y="128" width="256" height="128" fill="#d7141a"/><polygon points="256,0 384,128 256,256" fill="#11457e"/>
+<!-- SK bottom-left -->
+<rect x="0" y="256" width="256" height="86" fill="#ffffff"/><rect x="0" y="342" width="256" height="85" fill="#0b4ea2"/><rect x="0" y="427" width="256" height="85" fill="#ee1c25"/>
+<!-- HU bottom-right -->
+<rect x="256" y="256" width="256" height="86" fill="#ce2939"/><rect x="256" y="342" width="256" height="85" fill="#ffffff"/><rect x="256" y="427" width="256" height="85" fill="#477050"/>
+<rect x="250" y="0" width="12" height="512" fill="#1f2340"/><rect x="0" y="250" width="512" height="12" fill="#1f2340"/>
+<circle cx="256" cy="256" r="118" fill="#1f2340"/>
+<text x="256" y="300" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="128" text-anchor="middle" fill="#fff8f1">V4</text>
+</svg>

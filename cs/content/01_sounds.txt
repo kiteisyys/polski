@@ -1,0 +1,332 @@
+## s1 | Sounds | Vowels and the golden rules | 🔤 | 15
+# Good news first
+Czech spelling is honest. Every letter makes the same sound every time. It is a close cousin of Polish, so a lot will feel familiar, but the spelling uses little hooks instead of letter pairs.
+Three golden rules:
+**1.** Stress the **first** syllable of every word. {děkuji}, {dobrý den}, {nashledanou}.
+**2.** An accent mark (á, é, í) or a ring (ů) means the vowel is **long**, not stressed.
+**3.** Read every letter. Nothing is silent.
+Tap any blue word to hear it. Use the 1× ½ ¼ buttons at the top to slow the voice down.
+# Short and long vowels
+| Short | Long | Sounds like | Listen |
+| a | á | "a" in father | {mapa} {máma} |
+| e | é | "e" in bed | {den} {mléko} |
+| i, y | í, ý | "i" in bit; long "ee" | {pivo} {víno} {byt} {bílý} |
+| o | ó | "o" in more | {voda} {gól} |
+| u | ú, ů | "oo" in book; long "oo" in moon | {ruka} {dům} {úterý} |
+**i** and **y** sound the same in Czech. This is different from Polish. **ú** and **ů** are also the same sound.
+The diphthong **ou** is "oh-oo" said fast, like "oh" in a posh English accent: {mouka}, {dlouhý}, {jdou}.
+# Length changes meaning
+- byt = apartment
+- být = to be
+- pas = passport
+- pás = belt
+- dal = he gave
+- dál = further
+- vila = villa
+- víla = fairy
+- rada = advice
+- ráda = glad (said by a woman)
+~ byt / být
+~ pas / pás
+~ dal / dál
+~ vila / víla
+~ rada / ráda
+# Vowel practice words
+- ano = yes
+- ne = no
+- voda = water
+- pivo = beer
+- víno = wine
+- káva = coffee
+- čaj = tea
+- mléko = milk
+- dům = house
+- den = day
+- dobrý = good
+- malý = small
+- velký = big
+- dlouhý = long
+- máma = mom
+- táta = dad
+
+## s2 | Sounds | The hooks: č, š, ž, and c, j, ch | 🪝 | 20
+# One hook, one sound
+The little hook (háček) turns a hissing sound into a hushing one. Czech has only one hushing series, so this is easier than Polish.
+| Letter | Sounds like | Polish cousin | Listen |
+| š | **sh** in ship | sz | {škola} {šest} {náš} |
+| č | **ch** in church | cz | {čaj} {český} {klíč} |
+| ž | **zh**, the s in measure | ż | {žena} {život} {muži} |
+| c | **ts** in cats | c | {co} {cena} {noc} |
+| j | **y** in yes | j | {já} {jeden} {můj} |
+| ch | rough **h**, like Scottish "loch" | ch | {chléb} {chci} {ucho} |
+| h | a voiced, breathy **h** | | {hora} {hlava} {Praha} |
+| w | not used; **v** is English v | w | {voda} {víno} |
+**ch** counts as one letter and comes after h in the dictionary. **h** and **ch** are different sounds, unlike in Polish.
+# š, č, ž words
+- škola = school
+- šest = six
+- náš = our
+- děkuji = thank you
+- čaj = tea
+- český = Czech
+- Česko = Czechia
+- čtyři = four
+- klíč = key
+- účet = bill
+- žena = woman, wife
+- život = life
+- muž = man, husband
+- může = he can
+- že = that (conjunction)
+- už = already
+- také = also
+~ sok / šok
+~ zebra / žebra
+~ kos / koš
+# c, j, ch, h words
+- co = what
+- cena = price
+- noc = night
+- cukr = sugar
+- ulice = street
+- práce = work
+- já = I
+- jeden = one
+- jídlo = food
+- můj = my
+- chléb = bread
+- chci = I want
+- ucho = ear
+- hora = mountain
+- hlava = head
+- Praha = Prague
+- hotel = hotel
+~ hodit / chodit
+~ hlad / chlad
+~ co / to
+
+## s3 | Sounds | Soft ď, ť, ň and the letter ě | 🪶 | 20
+# Three soft consonants
+Press the flat middle of your tongue to the roof of your mouth.
+| Letter | Sounds like | Listen |
+| ň | **ny** in canyon | {kůň} {daň} {Plzeň} |
+| ď | soft **dy**, like d in British "during" | {teď} {loď} {ďábel} |
+| ť | soft **ty**, like t in British "tune" | {chuť} {labuť} {ťukat} |
+# i and ě soften the letter before
+Before **i, í** and **ě**, the letters d, t, n are automatically soft. No hook is written.
+| Written | Said as | Listen |
+| di, dí | ďi | {divadlo} {díky} |
+| ti, tí | ťi | {ticho} {tisíc} |
+| ni, ní | ňi | {nic} {není} |
+| dě | ďe | {děkuji} {děti} {děda} |
+| tě | ťe | {tělo} {těžký} |
+| ně | ňe | {něco} {německy} |
+Before **y, ý** they stay hard: {ty} (hard t) versus {ti} (soft ť).
+# ě after other letters
+After b, p, v, f, the letter **ě** means "ye". After m it means "nye".
+| Written | Said as | Listen |
+| bě | bye | {běžet} {oběd} |
+| pě | pye | {pět} {pěkný} |
+| vě | vye | {věc} {člověk} |
+| mě | mnye | {město} {měsíc} {mě} |
+# Soft practice words
+- děkuji = thank you
+- díky = thanks
+- děti = children
+- teď = now
+- ticho = silence
+- tisíc = thousand
+- nic = nothing
+- není = is not
+- něco = something
+- kůň = horse
+- pět = five
+- devět = nine
+- deset = ten
+- oběd = lunch
+- město = city
+- měsíc = month; moon
+- člověk = person
+- věc = thing
+- pěkný = nice
+- těžký = heavy; difficult
+~ ty / ti
+~ dýky / díky
+~ tyká / tiká
+~ ne / ně
+~ hody / hodí
+
+## s4 | Sounds | The famous ř, and syllables without vowels | 🦁 | 25
+# ř
+This is the sound Czech is famous for. It is a rolled **r** and **ž** said at the same moment. No other major language has it, and Czech children often need help to learn it.
+How to get there: say "rž" quickly. Then try to make the tongue tip flutter while your teeth are close together and you are buzzing "ž". If you say "rzh" you will be understood perfectly.
+After p, t, k and at the end of a word it loses its voice and sounds like "rsh": {tři}, {při}, {křeslo}, {lékař}.
+Syllable drill:
+{ře} {ři} {řa} {řo} {řu}
+- řeka = river
+- říct = to say
+- tři = three
+- čtyři = four
+- dobře = well, okay
+- prosím = please
+- při = at, during
+- přítel = friend
+- přes = across
+- křeslo = armchair
+- lékař = doctor
+- pekař = baker
+- moře = sea
+- dveře = door
+- Dvořák = Dvořák
+- Jiří = George
+- řízek = schnitzel
+- hřiště = playground
+- třicet = thirty
+~ rada / řada
+~ hrát / hřát
+~ rvát / řvát
+# Words with no vowels
+In Czech, **r** and **l** can act as the vowel of a syllable. It looks impossible but it is easy: just hum on the r or l.
+| Word | Bricks | Listen |
+| krk | k-r-k, like "kirk" with no vowel | {krk} |
+| prst | p-r-st | {prst} |
+| vlk | v-l-k | {vlk} |
+| Brno | Br-no | {Brno} |
+| Plzeň | Pl-zeň | {Plzeň} |
+| čtvrtek | čtvr-tek | {čtvrtek} |
+| zmrzlina | zmrz-li-na | {zmrzlina} |
+| Vltava | Vl-ta-va | {Vltava} |
+- krk = neck
+- prst = finger
+- vlk = wolf
+- srdce = heart
+- čtvrtek = Thursday
+- zmrzlina = ice cream
+- smrt = death
+- vrch = hill
+- plný = full
+- mlha = fog
+- Strč prst skrz krk. = Stick a finger through your throat. ; a whole sentence with no vowels
+
+## s5 | Sounds | Voicing and clusters | 🔇 | 20
+# Final devoicing
+As in Polish, voiced consonants lose their voice at the end of a word.
+| Written | Said as | Listen |
+| chléb | "chlép" | {chléb} |
+| hrad | "hrat" | {hrad} |
+| nůž | "nůš" | {nůž} |
+| muž | "muš" | {muž} |
+| Václav | "Václaf" | {Václav} |
+| dub | "dup" | {dub} |
+| sníh | "sních" | {sníh} |
+# Neighbors copy each other
+Inside a cluster, the last consonant decides whether all are voiced or voiceless.
+| Written | Said as | Listen |
+| vstup | "fstup" | {vstup} |
+| všechno | "fšechno" | {všechno} |
+| včera | "fčera" | {včera} |
+| obchod | "opchot" | {obchod} |
+| tužka | "tuška" | {tužka} |
+| kdo | "gdo" | {kdo} |
+| kde | "gde" | {kde} |
+| dětský | "ďecký" | {dětský} |
+| na shledanou | "na s-chledanou" | {na shledanou} |
+# Cluster practice
+Split, say each piece slowly, then glue.
+{stup} ... {vstup}
+{chno} ... {všechno}
+{tek} ... {čtvrtek}
+{danou} ... {shledanou} ... {na shledanou}
+{kuji} ... {děkuji}
+{rý} ... {dobrý} ... {dobrý den}
+- vstup = entrance
+- výstup = exit (from a vehicle)
+- všechno = everything
+- včera = yesterday
+- obchod = shop
+- kdo = who
+- kde = where
+- kdy = when
+- zmrzlina = ice cream
+- čtvrt = quarter
+- skvělý = great
+- zítra = tomorrow
+- dnes = today
+- vždy = always
+- jsem = I am ; the j is very weak: "sem"
+- jsme = we are
+- jmenuji se = my name is
+- hřbitov = cemetery
+- pstruh = trout
+- zvláštní = strange, special
+? Where is the stress in "děkuji"? :: DĚ-ku-ji | dě-KU-ji | dě-ku-JI ;; Always the first syllable.
+? What does the accent on á mean? :: the vowel is long | the vowel is stressed | the vowel is nasal ;; Accents and the ring mark length only.
+? How is "chléb" pronounced at the end? :: with a final p | with a final b | with a final v ;; Final devoicing: b → p.
+? How is "kde" pronounced? :: gde | kde with a hard k | de ;; k becomes g before voiced d.
+? Which two letters sound the same? :: i and y | h and ch | s and š ;; i and y are the same vowel sound in Czech.
+? How is "dě" in děkuji pronounced? :: soft dy + e | d + e | j + e ;; ě softens d to ď.
+
+## s6 | Sounds | Boss level: places, names, food, tongue twisters | 🐉 | 20
+# Places
+- Česko = Czechia
+- Česká republika = Czech Republic
+- Praha = Prague
+- Brno = Brno
+- Ostrava = Ostrava
+- Plzeň = Pilsen
+- Olomouc = Olomouc
+- Český Krumlov = Český Krumlov
+- Karlovy Vary = Karlovy Vary
+- Kutná Hora = Kutná Hora
+- České Budějovice = České Budějovice
+- Vltava = the Vltava river
+- Karlův most = Charles Bridge
+- Pražský hrad = Prague Castle
+- Staroměstské náměstí = Old Town Square
+- Václavské náměstí = Wenceslas Square
+- Malá Strana = Lesser Town
+- Hlavní nádraží = Main Station
+- Vyšehrad = Vyšehrad
+- Morava = Moravia
+# Names
+- Jiří = George
+- Václav = Wenceslas
+- Ondřej = Andrew
+- Tomáš = Thomas
+- Lukáš = Luke
+- Kateřina = Catherine
+- Tereza = Theresa
+- Lucie = Lucy
+- Zdeňka = Zdeňka
+- Antonín Dvořák = Antonín Dvořák
+- Bedřich Smetana = Bedřich Smetana
+- Václav Havel = Václav Havel
+- Franz Kafka = Franz Kafka
+# Food you will order
+- svíčková = beef sirloin in cream sauce
+- guláš = goulash
+- knedlíky = dumplings
+- vepřo knedlo zelo = roast pork, dumplings, sauerkraut
+- smažený sýr = fried cheese
+- řízek = schnitzel
+- kulajda = creamy dill and mushroom soup
+- česnečka = garlic soup
+- bramboráky = potato pancakes
+- chlebíčky = open sandwiches
+- trdelník = chimney cake
+- koláč = sweet pastry
+- palačinky = crepes
+- utopenec = pickled sausage
+- klobása = sausage
+- svařené víno = mulled wine
+- svařák = mulled wine (casual)
+- Plzeňský Prazdroj = Pilsner Urquell
+- Becherovka = Becherovka (herbal liqueur)
+- slivovice = plum brandy
+- kofola = Czech cola
+# Tongue twisters
+- Strč prst skrz krk. = Stick a finger through your throat.
+- Třistatřicettři stříbrných stříkaček stříkalo přes třistatřicettři stříbrných střech. = 333 silver fire engines sprayed over 333 silver roofs.
+- Šel pštros s pštrosicí a pštrosáčaty pštrosí ulicí. = An ostrich walked with his ostrich wife and chicks down Ostrich Street.
+- Nesnese se se sestrou. = He can't stand his sister.
+- Kmotře Petře, nepřepepřete mi toho vepře. = Godfather Peter, don't over-pepper that pork for me.

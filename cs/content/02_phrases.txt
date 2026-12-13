@@ -1,0 +1,530 @@
+## p1 | Survival | Hello and goodbye | 👋 | 10
+# Greetings
+With strangers, staff and older people use the formal greetings. With friends use {ahoj}.
+- Dobrý den. = Good day. / Hello. ; formal, all day
+- Dobré ráno. = Good morning.
+- Dobrý večer. = Good evening.
+- Dobrou noc. = Good night.
+- Ahoj! = Hi! / Bye! ; informal
+- Čau! = Hi! / Bye! ; informal
+- Na shledanou. = Goodbye. ; formal
+- Nashle! = Bye! ; shorter
+- Hezký den! = Have a nice day!
+- Vám také. = You too. ; formal
+- Vítejte! = Welcome!
+# How are you
+- Jak se máš? = How are you? ; informal
+- Jak se máte? = How are you? ; formal
+- Děkuji, dobře. = Fine, thank you.
+- Velmi dobře. = Very well.
+- Jde to. = So-so. / It's okay.
+- A ty? = And you? ; informal
+- A vy? = And you? ; formal
+- Všechno v pořádku. = Everything is fine.
+- Jsem unavená. = I am tired. ; said by a woman
+- Mám hlad. = I am hungry.
+- Mám žízeň. = I am thirsty.
+
+## p2 | Survival | Magic words | ✨ | 15
+# Please, thanks, sorry
+- Prosím. = Please. / Here you are. / You're welcome. / Pardon?
+- Děkuji. = Thank you.
+- Děkuju. = Thank you. ; everyday spoken form
+- Děkuji mockrát. = Thank you very much.
+- Díky! = Thanks! ; informal
+- Není zač. = You're welcome.
+- Promiňte. = Excuse me. / I'm sorry. ; formal
+- Pardon. = Sorry. / Excuse me.
+- S dovolením. = Excuse me. ; to get past someone
+- To nevadí. = It doesn't matter.
+- To je mi líto. = I'm sorry (to hear that).
+- Na zdraví! = Cheers! / Bless you!
+- Dobrou chuť! = Enjoy your meal!
+- Gratuluji! = Congratulations!
+- Hodně štěstí! = Good luck!
+- Veselé Vánoce! = Merry Christmas!
+- Šťastný nový rok! = Happy New Year!
+# Yes, no, maybe
+- Ano. = Yes.
+- Jo. = Yeah. ; informal
+- Ne. = No.
+- Možná. = Maybe.
+- Samozřejmě. = Of course.
+- Dobře. = Okay. / Good.
+- Jasně. = Sure.
+- Myslím, že ano. = I think so.
+- Nevím. = I don't know.
+- Rozumím. = I understand.
+- Nerozumím. = I don't understand.
+- Opravdu? = Really?
+- Super! = Great!
+- Výborně! = Excellent!
+- To je škoda. = That's a pity.
+# When you are lost in the language
+- Nemluvím česky. = I don't speak Czech.
+- Mluvím jen trochu česky. = I speak only a little Czech.
+- Mluvíte anglicky? = Do you speak English? ; formal
+- Mluvíš anglicky? = Do you speak English? ; informal
+- Anglicky, prosím. = In English, please.
+- Mluvte pomalu, prosím. = Please speak slowly.
+- Můžete to zopakovat? = Can you repeat that?
+- Co to znamená? = What does this mean?
+- Jak se to řekne česky? = How do you say this in Czech?
+- Jak se to vyslovuje? = How is this pronounced?
+- Můžete mi to napsat? = Can you write it down for me?
+- Učím se česky. = I am learning Czech.
+
+## p3 | Survival | Introducing yourself | 🙋‍♀️ | 15
+# Name
+- Jak se jmenuješ? = What's your name? ; informal
+- Jak se jmenujete? = What is your name? ; formal
+- Jmenuji se Krystal. = My name is Krystal.
+- Jsem Krystal. = I'm Krystal.
+- Těší mě. = Nice to meet you.
+- Mě také. = Me too.
+- To je můj manžel. = This is my husband.
+- To je moje kamarádka. = This is my (female) friend.
+# Where from
+- Odkud jsi? = Where are you from? ; informal
+- Odkud jste? = Where are you from? ; formal
+- Jsem z Ameriky. = I'm from America.
+- Jsem ze Spojených států. = I'm from the United States.
+- Jsem Američanka. = I'm American. ; said by a woman
+- Bydlím ve Spojených státech. = I live in the United States.
+- Kde bydlíš? = Where do you live? ; informal
+- Jsem tu na dovolené. = I'm here on vacation.
+- Jsem tu poprvé. = I'm here for the first time.
+- Jsem tu s manželem. = I'm here with my husband.
+# Work and languages
+- Co děláš? = What do you do? ; informal
+- Pracuji v technologické firmě. = I work at a tech company.
+- Jsem produktová manažerka. = I'm a product manager. ; said by a woman
+- Mluvím anglicky. = I speak English.
+- Mluvím trochu česky. = I speak a little Czech.
+- Mám ráda Česko. = I like Czechia. ; said by a woman
+- Praha je krásná. = Prague is beautiful.
+- Líbí se mi tady. = I like it here.
+- Kolik je ti let? = How old are you? ; informal
+- Je mi třicet let. = I am thirty years old.
+# Mini dialogue
+- Dobrý den! Jak se jmenujete? = Hello! What is your name?
+- Dobrý den. Jmenuji se Krystal. A vy? = Hello. My name is Krystal. And you?
+- Já jsem Petr. Těší mě. = I'm Petr. Nice to meet you.
+- Mě také. = Me too.
+- Odkud jste? = Where are you from?
+- Jsem z Ameriky, ale teď jsem v Praze. = I'm from America, but now I'm in Prague.
+- Mluvíte výborně česky! = You speak Czech excellently!
+- Děkuji, učím se. = Thank you, I'm learning.
+
+## p4 | Survival | Numbers | 🔢 | 20
+# Zero to ten
+- nula = 0
+- jedna = 1
+- dva = 2
+- tři = 3
+- čtyři = 4
+- pět = 5
+- šest = 6
+- sedm = 7
+- osm = 8
+- devět = 9
+- deset = 10
+# Eleven to twenty
+The teens end in **-náct**.
+- jedenáct = 11
+- dvanáct = 12
+- třináct = 13
+- čtrnáct = 14
+- patnáct = 15
+- šestnáct = 16
+- sedmnáct = 17
+- osmnáct = 18
+- devatenáct = 19
+- dvacet = 20
+# Tens and hundreds
+- třicet = 30
+- čtyřicet = 40
+- padesát = 50
+- šedesát = 60
+- sedmdesát = 70
+- osmdesát = 80
+- devadesát = 90
+- sto = 100
+- dvě stě = 200
+- tři sta = 300
+- pět set = 500
+- tisíc = 1000
+- dva tisíce = 2000
+- dvacet jedna = 21
+- třicet pět = 35
+- sto padesát = 150
+~ devět / deset
+~ dvanáct / dvacet
+~ tři / čtyři
+~ šest / sedm
+~ třináct / třicet
+
+## p5 | Survival | Prices and time | 💶 | 20
+# Money
+The currency is the {koruna}. As in Polish, the word changes with the number: 1 koruna, 2 to 4 koruny, 5 and up korun.
+- Kolik to stojí? = How much does it cost?
+- Kolik platím? = How much do I pay?
+- jedna koruna = 1 crown
+- dvě koruny = 2 crowns
+- pět korun = 5 crowns
+- sto korun = 100 crowns
+- dvě stě padesát korun = 250 crowns
+- To je drahé. = That is expensive.
+- To je levné. = That is cheap.
+- Můžu platit kartou? = Can I pay by card?
+- Kartou, nebo hotově? = Card or cash?
+- Kartou, prosím. = By card, please.
+- Hotově. = In cash.
+- Účtenku, prosím. = A receipt, please.
+- To je dobré. = Keep the change. ; literally "that's good"
+# Time
+- Kolik je hodin? = What time is it?
+- Je jedna hodina. = It is one o'clock.
+- Jsou dvě hodiny. = It is two o'clock.
+- Je pět hodin. = It is five o'clock.
+- V kolik hodin? = At what time?
+- V osm. = At eight.
+- V deset ráno. = At ten in the morning.
+- půl osmé = half past seven ; literally "half of the eighth"
+- ráno = in the morning
+- odpoledne = in the afternoon
+- večer = in the evening
+- v noci = at night
+- teď = now
+- potom = later, then
+- hned = right away
+- dnes = today
+- zítra = tomorrow
+- včera = yesterday
+- hodina = hour
+- minuta = minute
+# Days and months
+- pondělí = Monday
+- úterý = Tuesday
+- středa = Wednesday
+- čtvrtek = Thursday
+- pátek = Friday
+- sobota = Saturday
+- neděle = Sunday
+- v pondělí = on Monday
+- v sobotu = on Saturday
+- týden = week
+- měsíc = month
+- rok = year
+- prosinec = December
+- leden = January
+- v prosinci = in December
+- Vánoce = Christmas
+- Silvestr = New Year's Eve
+
+## p6 | Survival | Café and restaurant | ☕ | 25
+# The one phrase that orders anything
+{Dám si} plus the thing you want. It means "I'll have". {Prosím} plus the thing also works. The thing goes into the accusative case, the same idea as in Polish.
+- Dám si kávu. = I'll have a coffee.
+- Dám si čaj. = I'll have a tea.
+- Dám si vodu. = I'll have water.
+- Neperlivou vodu, prosím. = Still water, please.
+- Perlivou vodu, prosím. = Sparkling water, please.
+- Dám si pivo. = I'll have a beer.
+- Jedno pivo, prosím. = One beer, please.
+- Dám si skleničku vína. = I'll have a glass of wine.
+- Červené víno, prosím. = Red wine, please.
+- Bílé víno, prosím. = White wine, please.
+- Kávu s mlékem, prosím. = Coffee with milk, please.
+- Bez cukru, prosím. = Without sugar, please.
+- Dám si svíčkovou. = I'll have the svíčková.
+- Dám si guláš. = I'll have the goulash.
+- Tohle, prosím. = This one, please.
+- Ještě jedno, prosím. = One more, please.
+- Účet, prosím. = The bill, please.
+- Jídelní lístek, prosím. = The menu, please.
+- Chtěla bych kávu. = I would like a coffee. ; said by a woman
+- Svařené víno, prosím. = Mulled wine, please.
+# At the restaurant
+- Stůl pro dva, prosím. = A table for two, please.
+- Máte volný stůl? = Do you have a free table?
+- Mám rezervaci. = I have a reservation.
+- Máte jídelní lístek v angličtině? = Do you have a menu in English?
+- Co doporučujete? = What do you recommend?
+- Co je to? = What is this?
+- Je to pálivé? = Is it spicy?
+- Nejím maso. = I don't eat meat.
+- Jsem vegetariánka. = I'm a vegetarian. ; said by a woman
+- Bez cibule, prosím. = Without onion, please.
+- Bez ledu, prosím. = Without ice, please.
+- Tady, nebo s sebou? = For here or to go?
+- Tady. = For here.
+- S sebou. = To go.
+- Ještě něco? = Anything else?
+- To je všechno, děkuji. = That's all, thank you.
+- Bylo to výborné. = It was delicious.
+- Moc dobré! = Very good!
+- Kde je toaleta? = Where is the restroom?
+- Zaplatím, prosím. = I'd like to pay, please.
+- Dohromady, nebo zvlášť? = Together or separately?
+- Dohromady. = Together.
+# Food and drink words
+- chléb = bread
+- máslo = butter
+- sýr = cheese
+- vejce = egg
+- maso = meat
+- kuře = chicken
+- vepřové = pork
+- hovězí = beef
+- ryba = fish
+- polévka = soup
+- salát = salad
+- zelenina = vegetables
+- ovoce = fruit
+- brambory = potatoes
+- rýže = rice
+- houby = mushrooms
+- jablko = apple
+- dort = cake
+- zmrzlina = ice cream
+- sůl = salt
+- pepř = pepper
+- cukr = sugar
+- snídaně = breakfast
+- oběd = lunch
+- večeře = dinner
+- káva = coffee
+- čaj = tea
+- voda = water
+- džus = juice
+- mléko = milk
+- pivo = beer
+- víno = wine
+- horká čokoláda = hot chocolate
+- led = ice
+# Mini dialogue: ordering
+- Dobrý den. Co si dáte? = Hello. What will you have?
+- Dobrý den. Dám si guláš a knedlíky. = Hello. I'll have goulash and dumplings.
+- A k pití? = And to drink?
+- Jedno pivo a neperlivou vodu, prosím. = One beer and a still water, please.
+- Prosím. Dobrou chuť! = Here you are. Enjoy your meal!
+- Děkuji. Promiňte, účet, prosím. = Thank you. Excuse me, the bill, please.
+- Kartou, nebo hotově? = Card or cash?
+- Kartou. Děkuji, bylo to výborné. = Card. Thank you, it was delicious.
+
+## p7 | Survival | Getting around | 🧭 | 20
+# Where is
+- Kde je toaleta? = Where is the toilet?
+- Kde je nádraží? = Where is the train station?
+- Kde je zastávka? = Where is the stop?
+- Kde je bankomat? = Where is an ATM?
+- Kde je lékárna? = Where is a pharmacy?
+- Kde je centrum? = Where is the center?
+- Kde je nejbližší obchod? = Where is the nearest shop?
+- Jak se dostanu na náměstí? = How do I get to the square?
+- Jak se dostanu na letiště? = How do I get to the airport?
+- Je to daleko? = Is it far?
+- Je to blízko? = Is it near?
+- Hledám hotel. = I'm looking for the hotel.
+- Ztratila jsem se. = I am lost. ; said by a woman
+# Directions you will hear
+- rovně = straight ahead
+- doleva = to the left
+- doprava = to the right
+- tady = here
+- tam = there
+- blízko = near
+- daleko = far
+- na rohu = on the corner
+- vedle = next to
+- naproti = opposite
+- Jděte rovně. = Go straight.
+- Zahněte doleva. = Turn left.
+- Zahněte doprava. = Turn right.
+- Je to pět minut odsud. = It is five minutes from here.
+- vchod = entrance
+- východ = exit
+- otevřeno = open
+- zavřeno = closed
+- táhnout = pull
+- tlačit = push
+- pozor = caution
+# Transport
+- vlak = train
+- autobus = bus
+- tramvaj = tram
+- metro = subway
+- taxi = taxi
+- letadlo = airplane
+- auto = car
+- jízdenka = ticket (transport)
+- nástupiště = platform
+- letiště = airport
+- nádraží = station
+- zastávka = stop
+- Jednu jízdenku do Brna, prosím. = One ticket to Brno, please.
+- Dvě jízdenky, prosím. = Two tickets, please.
+- Jednosměrnou. = One way.
+- Zpáteční. = Round trip.
+- V kolik hodin jede vlak? = What time does the train leave?
+- Z kterého nástupiště? = From which platform?
+- Jede tento vlak do Prahy? = Does this train go to Prague?
+- Je tady volno? = Is this seat free?
+- Příští zastávka. = Next stop.
+- Zastavte tady, prosím. = Please stop here.
+- Na letiště, prosím. = To the airport, please.
+- Vystupuji tady. = I'm getting off here.
+- odjezdy = departures
+- příjezdy = arrivals
+- zpoždění = delay
+- pokladna = ticket office
+
+## p8 | Survival | Hotel and shopping | 🛍️ | 20
+# Hotel
+- Mám rezervaci na dvě noci. = I have a reservation for two nights.
+- Klíč, prosím. = The key, please.
+- pokoj = room
+- dvoulůžkový pokoj = double room
+- postel = bed
+- koupelna = bathroom
+- ručník = towel
+- snídaně = breakfast
+- V kolik hodin je snídaně? = What time is breakfast?
+- Jaké je heslo na wifi? = What is the wifi password?
+- Můžu si tady nechat zavazadla? = Can I leave my luggage here?
+- Nefunguje topení. = The heating doesn't work.
+- Je tu zima. = It is cold in here.
+- Je tu horko. = It is hot in here.
+- Chtěla bych se odhlásit. = I'd like to check out. ; said by a woman
+- na jednu noc = for one night
+- na tři noci = for three nights
+# Shopping
+- obchod = shop
+- trh = market
+- vánoční trh = Christmas market
+- Můžu se podívat? = May I have a look?
+- Můžu si to zkusit? = May I try it on?
+- Jen se dívám. = I'm just looking.
+- Hledám dárek. = I'm looking for a gift.
+- Máte jinou barvu? = Do you have another color?
+- Máte větší velikost? = Do you have a bigger size?
+- Máte menší velikost? = Do you have a smaller size?
+- Moc drahé. = Too expensive.
+- Vezmu si to. = I'll take it.
+- Tašku, prosím. = A bag, please.
+# Colors and sizes
+- bílý = white
+- černý = black
+- červený = red
+- modrý = blue
+- zelený = green
+- žlutý = yellow
+- hnědý = brown
+- šedý = gray
+- malý = small
+- velký = big
+- nový = new
+- starý = old
+- hezký = pretty, nice
+- krásný = beautiful
+- levný = cheap
+- drahý = expensive
+- dobrý = good
+- špatný = bad
+- teplý = warm
+- studený = cold
+
+## p9 | Survival | Help, health, weather | 🆘 | 15
+# Emergencies
+- Pomoc! = Help!
+- Pomozte mi, prosím. = Please help me.
+- Potřebuji lékaře. = I need a doctor.
+- Zavolejte sanitku! = Call an ambulance!
+- Zavolejte policii! = Call the police!
+- Kde je nemocnice? = Where is the hospital?
+- Ztratila jsem pas. = I lost my passport. ; said by a woman
+- Ztratila jsem telefon. = I lost my phone. ; said by a woman
+- Ukradli mi peněženku. = My wallet was stolen.
+- Je to naléhavé. = It is urgent.
+- Pozor! = Watch out!
+- Tísňové číslo je sto dvanáct. = The emergency number is 112.
+# Feeling unwell
+- Je mi špatně. = I feel unwell.
+- Bolí mě hlava. = My head hurts.
+- Bolí mě břicho. = My stomach hurts.
+- Bolí mě v krku. = My throat hurts.
+- Jsem nachlazená. = I have a cold. ; said by a woman
+- Mám horečku. = I have a fever.
+- Mám alergii na ořechy. = I am allergic to nuts.
+- Potřebuji léky. = I need medicine.
+- Máte něco na bolest hlavy? = Do you have something for a headache?
+- lékárna = pharmacy
+# Weather for a winter trip
+- Jaké je počasí? = What is the weather like?
+- Je zima. = It is cold.
+- Je velká zima. = It is very cold.
+- Je teplo. = It is warm.
+- Sněží. = It is snowing.
+- Prší. = It is raining.
+- Svítí slunce. = The sun is shining.
+- Klouže to. = It is slippery.
+- Je mi zima. = I am cold.
+- sníh = snow
+- mráz = frost
+- vítr = wind
+- čepice = hat
+- šála = scarf
+- rukavice = gloves
+- bunda = jacket
+
+## p10 | Survival | Small talk | 💬 | 15
+# Likes
+- Mám ráda kávu. = I like coffee. ; said by a woman
+- Nemám ráda zimu. = I don't like winter. ; said by a woman
+- Miluji Prahu. = I love Prague.
+- Líbí se mi to město. = I like this city.
+- To je krásné. = This is beautiful.
+- To je zajímavé. = This is interesting.
+- To je výborné. = This is delicious.
+- Ráda vařím. = I like cooking. ; said by a woman
+- Ráda cestuji. = I like traveling. ; said by a woman
+- Zajímám se o historii. = I am interested in history.
+# Useful little words
+- a = and
+- ale = but
+- nebo = or
+- protože = because
+- tak = so
+- taky = also
+- jen = only
+- velmi = very
+- moc = a lot; too
+- trochu = a little
+- hodně = a lot
+- málo = little, few
+- vždy = always
+- nikdy = never
+- často = often
+- někdy = sometimes
+- už = already
+- ještě = still, yet, more
+- možná = maybe
+- opravdu = really
+- tady = here
+- tam = there
+- teď = now
+- všechno = everything
+- nic = nothing
+- někdo = someone
+- nikdo = nobody
+- něco = something
+# Questions people will ask you
+- Jak se vám líbí Česko? = How do you like Czechia? ; formal
+- Moc se mi tu líbí. = I like it here a lot.
+- Na jak dlouho jste přijela? = How long are you here for? ; to a woman
+- Na týden. = For a week.
+- Jste v Praze poprvé? = Is it your first time in Prague? ; formal
+- Ano, poprvé. = Yes, the first time.
+- Kde jste se naučila česky? = Where did you learn Czech? ; to a woman
+- V letadle! = On the plane!

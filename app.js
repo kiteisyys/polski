@@ -5,7 +5,8 @@ const norm = s => s.trim().replace(/[.!]+$/, '').toLowerCase();
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
 const WORD = /[a-zA-ZąćęłńóśźżĄĆĘŁŃÓŚŹŻ]+/g;
 
-const LANGS = [['🇵🇱', 'Polski', 'Polish', './'], ['🇭🇺', 'Magyar', 'Hungarian', 'hu/']], CUR = 0;
+const CUR = 0;
+const LANGS = [['🇵🇱', 'Polski', 'Polish', ''], ['🇨🇿', 'Čeština', 'Czech', 'cs/'], ['🇭🇺', 'Magyar', 'Hungarian', 'hu/']].map(l => [l[0], l[1], l[2], (CUR ? '../' : '') + l[3] || './']);
 /* ---------- state ---------- */
 const S = Object.assign({ done: {}, xp: 0, missed: {}, speed: 1, card: {}, gym: { ok: 0, again: 0 }, ear: { ok: 0, n: 0 }, seenIntro: false }, JSON.parse(localStorage.getItem('polski') || '{}'));
 const save = () => { try { localStorage.setItem('polski', JSON.stringify(S)); } catch (e) { } };

@@ -1,0 +1,321 @@
+## g1 | Grammar | How Czech works, and how it differs from Polish | 🗺️ | 15
+# The big picture
+Czech and Polish are close cousins. If you did the Polish course, most of the ideas carry over.
+**No articles.** {káva} is coffee, a coffee, or the coffee.
+**Pronouns are optional.** {Jsem} means "I am".
+**Three genders.** Masculine, feminine, neuter. Adjectives must match.
+**Seven cases.** Nouns change their endings by their job in the sentence.
+**Verbs come in pairs.** Ongoing versus completed, exactly like Polish.
+# Czech versus Polish cheat sheet
+| Idea | Polish | Czech |
+| stress | second-to-last syllable | **first** syllable |
+| sh, ch, zh | sz, cz, ż | š, č, ž |
+| soft series ś ć ź | yes | no, only ď ť ň |
+| nasal vowels ą ę | yes | none |
+| long vowels | no | yes: á é í ó ú ů ý |
+| thank you | dziękuję | {děkuji} |
+| please | proszę | {prosím} |
+| good day | dzień dobry | {dobrý den} |
+| yes | tak | {ano} |
+| I am | jestem | {jsem} |
+| past tense "I was" (woman) | byłam | {byla jsem} |
+Watch for false friends. Czech {čerstvý} means fresh, but Polish "czerstwy" means stale. Czech {květen} is May, but Polish "kwiecień" is April.
+? Where is the stress in Czech words? :: first syllable | second-to-last syllable | last syllable ;; Czech always stresses the first syllable.
+? Which Polish feature does Czech NOT have? :: nasal vowels | cases | genders ;; Czech has no ą or ę.
+? What does Czech have that Polish does not? :: long vowels | cases | verb aspect ;; Vowel length (á, é, í...) is distinctive in Czech.
+
+## g2 | Grammar | I, you, and the verb to be | 🧍 | 15
+# Pronouns and být
+| Person | Pronoun | to be | Listen |
+| I | já | jsem | {já jsem} |
+| you (informal) | ty | jsi | {ty jsi} |
+| he, she, it | on, ona, ono | je | {on je} {ona je} |
+| we | my | jsme | {my jsme} |
+| you (plural or formal) | vy | jste | {vy jste} |
+| they | oni | jsou | {oni jsou} |
+The **j** in jsem, jsi, jsme, jste is barely heard in everyday speech.
+The negative is one word with **ne-**: {nejsem}, {nejsi}, {není}, {nejsme}, {nejste}, {nejsou}. Note the irregular {není} (is not).
+# Formal you is vy
+Unlike Polish pan/pani, Czech uses {vy} with the plural verb form to be polite, like French "vous".
+- Jsem Krystal. = I am Krystal.
+- Jsem v Praze. = I am in Prague.
+- Jsi unavený? = Are you tired? ; to a man
+- Jsi unavená? = Are you tired? ; to a woman
+- On je vysoký. = He is tall.
+- Ona je z Česka. = She is from Czechia.
+- To je dobré. = This is good.
+- Jsme v hotelu. = We are in the hotel.
+- Jste z Prahy? = Are you from Prague? ; formal
+- Oni jsou tady. = They are here.
+- Kde jsi? = Where are you?
+- Nejsem odsud. = I'm not from here.
+- To není moje. = This is not mine.
+? Já ___ Krystal. :: jsem | jsi | je ;; já → jsem
+? Ty ___ z Prahy? :: jsi | jsem | jsou ;; ty → jsi
+? Ona ___ v hotelu. :: je | jsou | jsi ;; ona → je
+? My ___ v Praze. :: jsme | jste | jsem ;; my → jsme
+? Oni ___ tady. :: jsou | je | jsme ;; oni → jsou
+? Formal: ___ z Ameriky? :: Jste | Jsi | Je ;; formal you = vy → jste
+? "It is not far." :: Není to daleko. | Nejsi to daleko. | Ne je to daleko. ;; negative of je is není
+
+## g3 | Grammar | Gender and adjectives | 🚻 | 15
+# Look at the last letter
+| Gender | Typical ending | Examples |
+| Masculine | a consonant | {hrad} {vlak} {hotel} {pes} |
+| Feminine | -a, -e | {káva} {voda} {žena} {ulice} |
+| Neuter | -o, -e, -í | {pivo} {město} {moře} {nádraží} |
+# Adjectives agree
+Masculine **-ý**, feminine **-á**, neuter **-é**.
+| Masculine | Feminine | Neuter |
+| {dobrý den} | {dobrá káva} | {dobré pivo} |
+| {nový hotel} | {nová kniha} | {nové auto} |
+| {velký dům} | {velká ulice} | {velké město} |
+| {český chléb} | {česká kuchyně} | {české pivo} |
+| {ten} | {ta} | {to} |
+| {můj} | {moje} | {moje} |
+| {jeden} | {jedna} | {jedno} |
+- studené pivo = cold beer
+- horký čaj = hot tea
+- staré město = old town
+- nový rok = new year
+- krásné počasí = beautiful weather
+- malý problém = a small problem
+- Ten hotel je drahý. = This hotel is expensive.
+- Ta káva je dobrá. = This coffee is good.
+- To pivo je studené. = This beer is cold.
+? ___ káva (good) :: dobrá | dobrý | dobré ;; káva is feminine → -á
+? ___ pivo (cold) :: studené | studený | studená ;; pivo is neuter → -é
+? ___ hotel (new) :: nový | nová | nové ;; hotel is masculine → -ý
+? ___ ulice (this) :: ta | ten | to ;; ulice is feminine
+? ___ město (this) :: to | ten | ta ;; město is neuter
+? ___ pivo (one) :: jedno | jeden | jedna ;; pivo is neuter
+
+## g4 | Grammar | Present tense | 🏃 | 20
+# Four families
+| Person | dělat (do) | mluvit (speak) | pracovat (work) | nést (carry) |
+| já | {dělám} | {mluvím} | {pracuji} | {nesu} |
+| ty | {děláš} | {mluvíš} | {pracuješ} | {neseš} |
+| on, ona | {dělá} | {mluví} | {pracuje} | {nese} |
+| my | {děláme} | {mluvíme} | {pracujeme} | {neseme} |
+| vy | {děláte} | {mluvíte} | {pracujete} | {nesete} |
+| oni | {dělají} | {mluví} | {pracují} | {nesou} |
+The you-form always ends in **-š**, the we-form in **-me**, the formal you in **-te**. In speech, -uji becomes -uju: {děkuju}, {pracuju}.
+# Key verbs
+| Verb | I | you | he, she |
+| mít (have) | {mám} | {máš} | {má} |
+| chtít (want) | {chci} | {chceš} | {chce} |
+| moct (can) | {můžu} | {můžeš} | {může} |
+| jít (go on foot) | {jdu} | {jdeš} | {jde} |
+| jet (go by vehicle) | {jedu} | {jedeš} | {jede} |
+| vědět (know) | {vím} | {víš} | {ví} |
+| jíst (eat) | {jím} | {jíš} | {jí} |
+| pít (drink) | {piju} | {piješ} | {pije} |
+Negation is **ne-** glued onto the verb: {nemám}, {nechci}, {nemůžu}, {nevím}, {nemluvím}.
+- Mám otázku. = I have a question.
+- Máš čas? = Do you have time?
+- Nemám čas. = I don't have time.
+- Mluvím anglicky. = I speak English.
+- Co děláš? = What are you doing?
+- Chci kávu. = I want coffee.
+- Můžu? = May I?
+- Nemůžu. = I can't.
+- Jdu do hotelu. = I'm walking to the hotel.
+- Jedu do Brna. = I'm traveling to Brno.
+- Pracuji v Americe. = I work in America.
+- Nevím. = I don't know.
+- Rozumíš? = Do you understand?
+- Piju čaj. = I'm drinking tea.
+- Čekám na autobus. = I'm waiting for the bus.
+- Hledám nádraží. = I'm looking for the station.
+- Miluji tě. = I love you.
+- Potřebuji pomoc. = I need help.
+? Já ___ otázku. (mít) :: mám | máš | má ;; já → mám
+? Ty ___ česky? (mluvit) :: mluvíš | mluvím | mluví ;; ty → -š
+? Ona ___ kávu. (chtít) :: chce | chci | chceš ;; she → chce
+? My ___ česky. (mluvit) :: mluvíme | mluvíte | mluví ;; my → -me
+? Já ___ ve firmě. (pracovat) :: pracuji | pracuje | pracuješ ;; -ovat → -uji
+? "I don't know." :: Nevím. | Ne vím. | Nevíš. ;; ne- is glued to the verb
+? "I can't." :: Nemůžu. | Nemůže. | Ne můžu. ;; ne- + můžu
+? Kam ___? (jít, ty) :: jdeš | jdu | jde ;; ty → jdeš
+
+## g5 | Grammar | Questions | ❓ | 10
+# Question words
+A yes or no question is just a statement with rising melody: {Mluvíte anglicky?}
+| Czech | English | Listen |
+| co | what | {co} |
+| kdo | who | {kdo} |
+| kde | where | {kde} |
+| kam | where to | {kam} |
+| odkud | where from | {odkud} |
+| kdy | when | {kdy} |
+| jak | how | {jak} |
+| proč | why | {proč} |
+| kolik | how much, how many | {kolik} |
+| který | which | {který} |
+| jaký | what kind of | {jaký} |
+- Co je to? = What is this?
+- Kdo je to? = Who is this?
+- Kde jsi? = Where are you?
+- Kam jdeš? = Where are you going?
+- Odkud jsi? = Where are you from?
+- Kdy jede vlak? = When does the train leave?
+- Proč ne? = Why not?
+- Kolik to stojí? = How much is it?
+- Jaké je počasí? = What is the weather like?
+Double negatives are required, as in Polish: {Nic nevím.} I know nothing. {Nikdy nepiju kávu.} I never drink coffee.
+? ___ jsi? // Where are you from? :: Odkud | Kam | Kdy ;; odkud = where from
+? ___ to stojí? // How much is it? :: Kolik | Kdo | Jak ;; kolik = how much
+? ___ je to? // Who is this? :: Kdo | Co | Kde ;; kdo = who
+? ___ jede vlak? // When does the train leave? :: Kdy | Proč | Kolik ;; kdy = when
+? Nic ___. // I know nothing. :: nevím | vím | není ;; double negative
+
+## g6 | Grammar | Cases: the four you need | 🧩 | 30
+# The map
+| Case | Job | Trigger | káva becomes |
+| Nominative | subject | {to je} | {káva} |
+| Accusative | direct object | {mám}, {dám si}, {chci} | {kávu} |
+| Genitive | of, from, to a place, without | {do}, {z}, {bez}, {od} | {kávy} |
+| Locative | location | {v}, {na}, {o} | {kávě} |
+| Instrumental | with, by | {s}, transport | {kávou} |
+# Accusative: the thing you want
+Feminine **-a → -u**. Neuter and masculine things do not change. Masculine people and animals add **-a**.
+- Dám si kávu. = I'll have a coffee.
+- Dám si vodu. = I'll have water.
+- Dám si polévku. = I'll have soup.
+- Dám si pivo. = I'll have a beer. ; neuter, no change
+- Mám rezervaci. = I have a reservation.
+- Mám bratra. = I have a brother.
+- Mám sestru. = I have a sister.
+- Hledám lékárnu. = I'm looking for a pharmacy.
+- Černou kávu, prosím. = A black coffee, please. ; adjective -á → -ou
+# Genitive: to, from, without
+Feminine **-a → -y**. Masculine things add **-u** (or **-a** for many places). Neuter **-o → -a**.
+- Jedu do Prahy. = I'm going to Prague.
+- Jedu do Brna. = I'm going to Brno.
+- Jdu do hotelu. = I'm going to the hotel.
+- Jdu do obchodu. = I'm going to the shop.
+- Jsem z Ameriky. = I'm from America.
+- Jsem z Prahy. = I'm from Prague.
+- Káva bez cukru. = Coffee without sugar.
+- Čaj bez mléka. = Tea without milk.
+- sklenička vína = a glass of wine
+- láhev vody = a bottle of water
+# Locative: where you are
+Mostly **-ě / -e** or **-u**. Learn the common places whole.
+- Jsem v Praze. = I'm in Prague.
+- Jsem v Brně. = I'm in Brno.
+- Jsem v Česku. = I'm in Czechia.
+- Jsem v hotelu. = I'm in the hotel.
+- Jsem v restauraci. = I'm in a restaurant.
+- Jsem na letišti. = I'm at the airport.
+- Jsem na nádraží. = I'm at the station.
+- Jsem na náměstí. = I'm on the square.
+- Bydlím v Americe. = I live in America.
+- Jsem doma. = I'm at home.
+# Instrumental: with and by
+Feminine **-a → -ou**. Masculine and neuter add **-em**.
+- Káva s mlékem. = Coffee with milk.
+- Čaj s citronem. = Tea with lemon.
+- Jsem tu s manželem. = I'm here with my husband.
+- Jsem tu s rodinou. = I'm here with my family.
+- Jedu vlakem. = I'm going by train.
+- Jedu autobusem. = I'm going by bus.
+- Jedu tramvají. = I'm going by tram.
+- Platím kartou. = I'm paying by card.
+# Going versus being
+| Going | Being |
+| {Jedu do Prahy.} | {Jsem v Praze.} |
+| {Jdu do hotelu.} | {Jsem v hotelu.} |
+| {Jedu na letiště.} | {Jsem na letišti.} |
+? Dám si ___. (káva) :: kávu | káva | kávy ;; accusative: -a → -u
+? Dám si ___. (pivo) :: pivo | pivu | piva ;; neuter does not change
+? Jedu do ___. (Praha) :: Prahy | Prahu | Praze ;; do + genitive: -a → -y
+? Jsem v ___. (Praha) :: Praze | Prahy | Prahu ;; v + locative: Praha → Praze
+? Káva s ___. (mléko) :: mlékem | mléka | mléko ;; s + instrumental: -em
+? Káva bez ___. (cukr) :: cukru | cukr | cukrem ;; bez + genitive
+? Jedu ___. (vlak) :: vlakem | vlaku | vlak ;; transport → instrumental
+? Platím ___. (karta) :: kartou | kartu | karty ;; instrumental: -a → -ou
+? Jsem z ___. (Amerika) :: Ameriky | Amerika | Americe ;; z + genitive
+? Jsem v ___. (hotel) :: hotelu | hotel | hotelem ;; locative -u
+? Mám ___. (rezervace) :: rezervaci | rezervace | rezervací ;; feminine -e → -i
+
+## g7 | Grammar | Past and future | ⏪ | 20
+# Past: the -l form plus jsem
+Drop **-t** from the infinitive and add **-l** (man), **-la** (woman), **-lo** (it), **-li** (plural). Then add {jsem}, {jsi}, {jsme}, {jste} for I, you, we. There is no helper in the he/she/they forms.
+| Person | Man | Woman |
+| I was | {byl jsem} | {byla jsem} |
+| you were | {byl jsi} | {byla jsi} |
+| he, she was | {byl} | {byla} |
+| it was | {bylo} | {bylo} |
+| we were | {byli jsme} | {byly jsme} |
+| they were | {byli} | {byly} |
+The helper {jsem} likes second position in the sentence: {Včera jsem byla v Praze.}
+- Byla jsem v Praze. = I was in Prague. ; woman speaking
+- Byl jsem v Praze. = I was in Prague. ; man speaking
+- Kde jsi byla? = Where were you? ; to a woman
+- Bylo to výborné. = It was delicious.
+- Bylo to moc hezké. = It was very nice.
+- Měla jsem rezervaci. = I had a reservation. ; woman speaking
+- Koupila jsem jízdenku. = I bought a ticket. ; woman speaking
+- Ztratila jsem telefon. = I lost my phone. ; woman speaking
+- Viděla jsem hrad. = I saw the castle. ; woman speaking
+- Nevěděla jsem. = I didn't know. ; woman speaking
+- Už jsem zaplatila. = I already paid. ; woman speaking
+- Zapomněla jsem. = I forgot. ; woman speaking
+- Přijela jsem včera. = I arrived yesterday. ; woman speaking
+- Sněžilo. = It was snowing.
+# Future
+The future of "to be" is {budu}, {budeš}, {bude}, {budeme}, {budete}, {budou}. Add an infinitive for an ongoing future. A completed-action verb with present endings is also future, as in Polish.
+- Zítra budu v Praze. = Tomorrow I will be in Prague.
+- Budu čekat. = I will be waiting.
+- Zítra bude zima. = Tomorrow it will be cold.
+- Zaplatím. = I will pay.
+- Koupím jízdenku. = I will buy a ticket.
+- Uvidíme. = We'll see.
+- Hned jsem zpátky. = I'll be right back.
+- Zítra pojedu do Brna. = Tomorrow I'll go to Brno.
+? Krystal says: Včera ___ v Praze. :: jsem byla | jsem byl | byla ;; woman, I → byla jsem (helper in second position)
+? To ___ výborné. // That was delicious. :: bylo | byl | byla ;; "to" is neuter
+? Krystal says: ___ jsem jízdenku. :: Koupila | Koupil | Koupím ;; woman → -la
+? Zítra ___ v Brně. // Tomorrow I will be in Brno. :: budu | byla jsem | jsem ;; future of být
+? "I will pay." :: Zaplatím. | Platím. | Zaplatila jsem. ;; completed verb + present endings = future
+? Zítra ___ zima. // Tomorrow it will be cold. :: bude | budu | bylo ;; it will be → bude
+
+## g8 | Grammar | Want, can, must, and polite requests | 🔮 | 15
+# Helpers
+| Verb | I | you | he, she | Listen |
+| chtít (want) | chci | chceš | chce | {chci} {chceš} {chce} |
+| moct (can) | můžu | můžeš | může | {můžu} {můžeš} {může} |
+| muset (must) | musím | musíš | musí | {musím} {musíš} {musí} |
+| umět (know how) | umím | umíš | umí | {umím} {umíš} {umí} |
+- Chci spát. = I want to sleep.
+- Chci vidět hrad. = I want to see the castle.
+- Můžu platit kartou? = Can I pay by card?
+- Můžete mi pomoct? = Can you help me? ; formal
+- Nemůžu najít hotel. = I can't find the hotel.
+- Musím jít. = I have to go.
+- Musím koupit dárek. = I have to buy a gift.
+- Umím plavat. = I can swim.
+# The polite would like
+{Chci} is blunt. Say {chtěla bych} (woman) or {chtěl bych} (man), or use {prosím}.
+- Chtěla bych si objednat. = I would like to order. ; woman speaking
+- Chtěla bych kávu. = I would like a coffee. ; woman speaking
+- Chtěla bych rezervovat stůl. = I would like to book a table. ; woman speaking
+- Chtěla bych jízdenku do Brna. = I would like a ticket to Brno. ; woman speaking
+- Chtěl bych zaplatit. = I would like to pay. ; man speaking
+# Numbers and nouns
+As in Polish: 1 takes the singular, 2 to 4 the plural, 5 and up the genitive plural.
+| 1 | 2 to 4 | 5 and up |
+| {jedno pivo} | {dvě piva} | {pět piv} |
+| {jedna káva} | {dvě kávy} | {pět káv} |
+| {jedna koruna} | {dvě koruny} | {pět korun} |
+| {jeden den} | {dva dny} | {pět dní} |
+- Dvě piva, prosím. = Two beers, please.
+- Pět piv, prosím. = Five beers, please.
+- Dvě kávy, prosím. = Two coffees, please.
+- Tři jízdenky, prosím. = Three tickets, please.
+? ___ jít. // I have to go. :: Musím | Můžu | Umím ;; muset = must
+? Krystal says politely: ___ kávu. :: Chtěla bych | Chtěl bych | Chceš ;; a woman says chtěla bych
+? ___ platit kartou? // Can I pay by card? :: Můžu | Musím | Chci ;; moct = can
+? Dvě ___, prosím. (pivo) :: piva | pivo | piv ;; 2 to 4 → plural
+? Pět ___, prosím. (pivo) :: piv | piva | pivo ;; 5 and up → genitive plural
