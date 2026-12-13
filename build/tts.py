@@ -5,11 +5,11 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 part,nparts=int(sys.argv[1]),int(sys.argv[2]); LANG=sys.argv[3] if len(sys.argv)>3 else 'pl'
 HU=LANG=='hu'
 L=json.load(open(ROOT+('/hu' if HU else '')+'/audio_list.json'))
-voice=PiperVoice.load('/home/claude/dl/anna/vits-piper-hu_HU-anna-medium/hu_HU-anna-medium.onnx' if HU else '/home/claude/dl/gosia/vits-piper-pl_PL-gosia-medium/pl_PL-gosia-medium.onnx')
+voice=PiperVoice.load('/home/claude/dl/berta/vits-piper-hu_HU-berta-medium/hu_HU-berta-medium.onnx' if HU else '/home/claude/dl/gosia/vits-piper-pl_PL-gosia-medium/pl_PL-gosia-medium.onnx')
 out='/home/claude/audio_hu' if HU else '/home/claude/audio'; os.makedirs(out+'/n',exist_ok=True); os.makedirs(out+'/s',exist_ok=True)
 SAY={'széchenyi':'Szécsényi','unicum':'Unikum','wifi':'vifi','krystal':'Krisztál','krystalnak':'Krisztálnak'} if HU else {'menu':'meni','wifi':'łifi'}
 EXTRA={'s':2,'ʃ':2,'ɕ':2,'f':2,'x':2,'z':1,'ʒ':1,'ʑ':1,'v':1}
-if HU: EXTRA={'f':1}
+if HU: EXTRA={'h':1}
 def synth(t,**kw):
     """Piper clips utterance-initial fricatives to ~20-40 ms. Repeating the first phoneme restores a natural onset."""
     out=[]
